@@ -1,0 +1,6 @@
+{
+  "name": "Scalenow Bd Dashboard",
+  "description": "Live preview of the Scalenow Bd seller dashboard from the dashboard-refactor branch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
