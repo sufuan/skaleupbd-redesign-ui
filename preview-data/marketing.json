@@ -1,0 +1,1117 @@
+{
+  "Marketing/Automation": {
+    "flows": [
+      {
+        "group": "home"
+      },
+      {
+        "group": "home"
+      },
+      {
+        "group": "home"
+      },
+      {
+        "group": "home"
+      },
+      {
+        "group": "home"
+      },
+      {
+        "group": "home"
+      },
+      {
+        "group": "home"
+      },
+      {
+        "group": "home"
+      },
+      {
+        "group": "home"
+      },
+      {
+        "group": "home"
+      },
+      {
+        "group": "home"
+      },
+      {
+        "group": "home"
+      }
+    ],
+    "templates": [
+      {
+        "id": 1000,
+        "key": "orders",
+        "name": "Rahim Uddin",
+        "body": "Customer confirmed on call, deliver after 4 PM.",
+        "standard": false
+      },
+      {
+        "id": 1007,
+        "key": "delivery",
+        "name": "Fatema Begum",
+        "body": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "standard": false
+      },
+      {
+        "id": 1014,
+        "key": "finance",
+        "name": "Karim Hossain",
+        "body": "Size L available ache, order confirm korbo?",
+        "standard": false
+      },
+      {
+        "id": 1021,
+        "key": "messages",
+        "name": "Nasrin Akter",
+        "body": "Please call before delivery.",
+        "standard": false
+      },
+      {
+        "id": 1028,
+        "key": "orders",
+        "name": "Tanvir Hasan",
+        "body": "Repeat customer, handle with care.",
+        "standard": false
+      },
+      {
+        "id": 1035,
+        "key": "delivery",
+        "name": "Sharmin Sultana",
+        "body": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "standard": false
+      },
+      {
+        "id": 1042,
+        "key": "finance",
+        "name": "Arif Chowdhury",
+        "body": "Customer confirmed on call, deliver after 4 PM.",
+        "standard": false
+      },
+      {
+        "id": 1049,
+        "key": "messages",
+        "name": "Mim Akter",
+        "body": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "standard": false
+      },
+      {
+        "id": 1056,
+        "key": "orders",
+        "name": "Sakib Rahman",
+        "body": "Size L available ache, order confirm korbo?",
+        "standard": false
+      },
+      {
+        "id": 1063,
+        "key": "delivery",
+        "name": "Rupa Das",
+        "body": "Please call before delivery.",
+        "standard": false
+      },
+      {
+        "id": 1070,
+        "key": "finance",
+        "name": "Imran Hossain",
+        "body": "Repeat customer, handle with care.",
+        "standard": false
+      },
+      {
+        "id": 1077,
+        "key": "messages",
+        "name": "Jannat Ferdous",
+        "body": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "standard": false
+      }
+    ],
+    "strip": {
+      "sent": 14,
+      "cost": 850,
+      "orders": [
+        [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ]
+      ],
+      "sales": 486250
+    }
+  },
+  "Marketing/Growth": {
+    "summary": {
+      "period": "month",
+      "reached": {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58
+      },
+      "stuck": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ],
+      "ordered": "17 Dec 2026",
+      "estimated": 8,
+      "data_check": 8,
+      "wrote": 8,
+      "prev": {
+        "wrote": 8,
+        "ordered": "17 Dec 2026",
+        "conversion_pct": 58.4
+      },
+      "conversion_pct": 58.4,
+      "low_data": false,
+      "step_pct": {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58
+      }
+    },
+    "tasks": [
+      {
+        "id": 1000,
+        "kind": "order",
+        "count": 6,
+        "est_value": true,
+        "status": "Pending",
+        "priority": 1
+      },
+      {
+        "id": 1007,
+        "kind": "delivery",
+        "count": 17,
+        "est_value": true,
+        "status": "Processing",
+        "priority": 2
+      },
+      {
+        "id": 1014,
+        "kind": "payment",
+        "count": 28,
+        "est_value": true,
+        "status": "Shipped",
+        "priority": 3
+      },
+      {
+        "id": 1021,
+        "kind": "stock",
+        "count": 39,
+        "est_value": true,
+        "status": "Delivered",
+        "priority": 4
+      },
+      {
+        "id": 1028,
+        "kind": "order",
+        "count": 50,
+        "est_value": false,
+        "status": "Delivered",
+        "priority": 1
+      },
+      {
+        "id": 1035,
+        "kind": "delivery",
+        "count": 61,
+        "est_value": true,
+        "status": "Processing",
+        "priority": 2
+      },
+      {
+        "id": 1042,
+        "kind": "payment",
+        "count": 72,
+        "est_value": true,
+        "status": "Shipped",
+        "priority": 3
+      },
+      {
+        "id": 1049,
+        "kind": "stock",
+        "count": 83,
+        "est_value": true,
+        "status": "Pending",
+        "priority": 4
+      },
+      {
+        "id": 1056,
+        "kind": "order",
+        "count": 94,
+        "est_value": true,
+        "status": "Delivered",
+        "priority": 1
+      },
+      {
+        "id": 1063,
+        "kind": "delivery",
+        "count": 105,
+        "est_value": false,
+        "status": "Returned",
+        "priority": 2
+      },
+      {
+        "id": 1070,
+        "kind": "payment",
+        "count": 116,
+        "est_value": true,
+        "status": "Cancelled",
+        "priority": 3
+      },
+      {
+        "id": 1077,
+        "kind": "stock",
+        "count": 127,
+        "est_value": true,
+        "status": "Delivered",
+        "priority": 4
+      }
+    ],
+    "can_revenue": true
+  },
+  "Marketing/Report": {
+    "rows": [
+      {
+        "type": "order",
+        "key": "orders",
+        "label": "New order received",
+        "sent": 14,
+        "orders": 6,
+        "sales": 486250,
+        "sms_cost": 850,
+        "profit": 486250
+      },
+      {
+        "type": "delivery",
+        "key": "delivery",
+        "label": "Delivery update",
+        "sent": 27,
+        "orders": 17,
+        "sales": 467500,
+        "sms_cost": 1220,
+        "profit": 467500
+      },
+      {
+        "type": "payment",
+        "key": "finance",
+        "label": "Low stock alert",
+        "sent": 40,
+        "orders": 28,
+        "sales": 448750,
+        "sms_cost": 1590,
+        "profit": 448750
+      },
+      {
+        "type": "stock",
+        "key": "messages",
+        "label": "Points top-up approved",
+        "sent": 53,
+        "orders": 39,
+        "sales": 430000,
+        "sms_cost": 1960,
+        "profit": 430000
+      },
+      {
+        "type": "order",
+        "key": "orders",
+        "label": "Missed call",
+        "sent": 66,
+        "orders": 50,
+        "sales": 411250,
+        "sms_cost": 2330,
+        "profit": 411250
+      },
+      {
+        "type": "delivery",
+        "key": "delivery",
+        "label": "Courier payment received",
+        "sent": 79,
+        "orders": 61,
+        "sales": 392500,
+        "sms_cost": 2700,
+        "profit": 392500
+      },
+      {
+        "type": "payment",
+        "key": "finance",
+        "label": "New order received",
+        "sent": 92,
+        "orders": 72,
+        "sales": 373750,
+        "sms_cost": 3070,
+        "profit": 373750
+      },
+      {
+        "type": "stock",
+        "key": "messages",
+        "label": "Delivery update",
+        "sent": 105,
+        "orders": 83,
+        "sales": 355000,
+        "sms_cost": 3440,
+        "profit": 355000
+      },
+      {
+        "type": "order",
+        "key": "orders",
+        "label": "Low stock alert",
+        "sent": 118,
+        "orders": 94,
+        "sales": 336250,
+        "sms_cost": 3810,
+        "profit": 336250
+      },
+      {
+        "type": "delivery",
+        "key": "delivery",
+        "label": "Points top-up approved",
+        "sent": 131,
+        "orders": 105,
+        "sales": 317500,
+        "sms_cost": 980,
+        "profit": 317500
+      },
+      {
+        "type": "payment",
+        "key": "finance",
+        "label": "Missed call",
+        "sent": 144,
+        "orders": 116,
+        "sales": 298750,
+        "sms_cost": 1350,
+        "profit": 298750
+      },
+      {
+        "type": "stock",
+        "key": "messages",
+        "label": "Courier payment received",
+        "sent": 157,
+        "orders": 127,
+        "sales": 280000,
+        "sms_cost": 1720,
+        "profit": 280000
+      },
+      {
+        "type": "order",
+        "key": "orders",
+        "label": "New order received",
+        "sent": 170,
+        "orders": 138,
+        "sales": 261250,
+        "sms_cost": 2090,
+        "profit": 261250
+      },
+      {
+        "type": "delivery",
+        "key": "delivery",
+        "label": "Delivery update",
+        "sent": 183,
+        "orders": 149,
+        "sales": 242500,
+        "sms_cost": 2460,
+        "profit": 242500
+      }
+    ],
+    "totals": {
+      "sent": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ],
+      "orders": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ],
+      "sales": 486250,
+      "sms_cost": 850,
+      "profit": 486250
+    },
+    "window_days": 6,
+    "preset": "month",
+    "from": "2026-12-01",
+    "to": "2026-12-17"
+  },
+  "Marketing/Sms": {
+    "balance": 486250,
+    "rate": 62.5,
+    "success_rate": 58.4,
+    "audiences": [
+      {
+        "key": "orders",
+        "label": "New order received",
+        "count": 6,
+        "sendable": 8
+      },
+      {
+        "key": "delivery",
+        "label": "Delivery update",
+        "count": 17,
+        "sendable": 25
+      },
+      {
+        "key": "finance",
+        "label": "Low stock alert",
+        "count": 28,
+        "sendable": 42
+      },
+      {
+        "key": "messages",
+        "label": "Points top-up approved",
+        "count": 39,
+        "sendable": 59
+      },
+      {
+        "key": "orders",
+        "label": "Missed call",
+        "count": 50,
+        "sendable": 76
+      },
+      {
+        "key": "delivery",
+        "label": "Courier payment received",
+        "count": 61,
+        "sendable": 93
+      },
+      {
+        "key": "finance",
+        "label": "New order received",
+        "count": 72,
+        "sendable": 110
+      },
+      {
+        "key": "messages",
+        "label": "Delivery update",
+        "count": 83,
+        "sendable": 127
+      },
+      {
+        "key": "orders",
+        "label": "Low stock alert",
+        "count": 94,
+        "sendable": 144
+      },
+      {
+        "key": "delivery",
+        "label": "Points top-up approved",
+        "count": 105,
+        "sendable": 161
+      },
+      {
+        "key": "finance",
+        "label": "Missed call",
+        "count": 116,
+        "sendable": 178
+      },
+      {
+        "key": "messages",
+        "label": "Courier payment received",
+        "count": 127,
+        "sendable": 195
+      },
+      {
+        "key": "orders",
+        "label": "New order received",
+        "count": 138,
+        "sendable": 212
+      },
+      {
+        "key": "delivery",
+        "label": "Delivery update",
+        "count": 149,
+        "sendable": 229
+      }
+    ],
+    "dnd_count": 14,
+    "templates": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "body": "Customer confirmed on call, deliver after 4 PM."
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "body": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "body": "Size L available ache, order confirm korbo?"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "body": "Please call before delivery."
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "body": "Repeat customer, handle with care."
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "body": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?"
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "body": "Customer confirmed on call, deliver after 4 PM."
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "body": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?"
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "body": "Size L available ache, order confirm korbo?"
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "body": "Please call before delivery."
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "body": "Repeat customer, handle with care."
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "body": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?"
+      }
+    ],
+    "campaigns": [
+      {
+        "id": 1000,
+        "name": "Winter Three Piece - Sales",
+        "date": "2026-12-17",
+        "recipients": 8,
+        "audience_label": "Sample",
+        "total_cost": 850,
+        "orders": 6,
+        "sales": 486250,
+        "profit": 486250
+      },
+      {
+        "id": 1007,
+        "name": "Eid Panjabi Collection",
+        "date": "2026-12-16",
+        "recipients": 25,
+        "audience_label": "Regular",
+        "total_cost": 1220,
+        "orders": 17,
+        "sales": 467500,
+        "profit": 467500
+      },
+      {
+        "id": 1014,
+        "name": "Jamdani Saree - Messages",
+        "date": "2026-12-15",
+        "recipients": 42,
+        "audience_label": "Standard",
+        "total_cost": 1590,
+        "orders": 28,
+        "sales": 448750,
+        "profit": 448750
+      },
+      {
+        "id": 1021,
+        "name": "Kids Combo Offer",
+        "date": "2026-12-14",
+        "recipients": 59,
+        "audience_label": "General",
+        "total_cost": 1960,
+        "orders": 39,
+        "sales": 430000,
+        "profit": 430000
+      },
+      {
+        "id": 1028,
+        "name": "Abaya New Arrival",
+        "date": "2026-12-13",
+        "recipients": 76,
+        "audience_label": "Sample",
+        "total_cost": 2330,
+        "orders": 50,
+        "sales": 411250,
+        "profit": 411250
+      },
+      {
+        "id": 1035,
+        "name": "Clearance Sale - 40% Off",
+        "date": "2026-12-12",
+        "recipients": 93,
+        "audience_label": "Regular",
+        "total_cost": 2700,
+        "orders": 61,
+        "sales": 392500,
+        "profit": 392500
+      },
+      {
+        "id": 1042,
+        "name": "Winter Three Piece - Sales",
+        "date": "2026-12-11",
+        "recipients": 110,
+        "audience_label": "Standard",
+        "total_cost": 3070,
+        "orders": 72,
+        "sales": 373750,
+        "profit": 373750
+      },
+      {
+        "id": 1049,
+        "name": "Eid Panjabi Collection",
+        "date": "2026-12-10",
+        "recipients": 127,
+        "audience_label": "General",
+        "total_cost": 3440,
+        "orders": 83,
+        "sales": 355000,
+        "profit": 355000
+      },
+      {
+        "id": 1056,
+        "name": "Jamdani Saree - Messages",
+        "date": "2026-12-09",
+        "recipients": 144,
+        "audience_label": "Sample",
+        "total_cost": 3810,
+        "orders": 94,
+        "sales": 336250,
+        "profit": 336250
+      },
+      {
+        "id": 1063,
+        "name": "Kids Combo Offer",
+        "date": "2026-12-08",
+        "recipients": 161,
+        "audience_label": "Regular",
+        "total_cost": 980,
+        "orders": 105,
+        "sales": 317500,
+        "profit": 317500
+      },
+      {
+        "id": 1070,
+        "name": "Abaya New Arrival",
+        "date": "2026-12-07",
+        "recipients": 178,
+        "audience_label": "Standard",
+        "total_cost": 1350,
+        "orders": 116,
+        "sales": 298750,
+        "profit": 298750
+      },
+      {
+        "id": 1077,
+        "name": "Clearance Sale - 40% Off",
+        "date": "2026-12-06",
+        "recipients": 195,
+        "audience_label": "General",
+        "total_cost": 1720,
+        "orders": 127,
+        "sales": 280000,
+        "profit": 280000
+      },
+      {
+        "id": 1084,
+        "name": "Winter Three Piece - Sales",
+        "date": "2026-12-05",
+        "recipients": 212,
+        "audience_label": "Sample",
+        "total_cost": 2090,
+        "orders": 138,
+        "sales": 261250,
+        "profit": 261250
+      },
+      {
+        "id": 1091,
+        "name": "Eid Panjabi Collection",
+        "date": "2026-12-04",
+        "recipients": 229,
+        "audience_label": "Regular",
+        "total_cost": 2460,
+        "orders": 149,
+        "sales": 242500,
+        "profit": 242500
+      }
+    ]
+  }
+}

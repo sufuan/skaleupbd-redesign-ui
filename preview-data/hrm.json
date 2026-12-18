@@ -1,0 +1,1395 @@
+{
+  "Hrm/Attendance": {
+    "tab": "all",
+    "can_checkin": true,
+    "my_record": {
+      "check_in": "Sample",
+      "check_out": "Sample",
+      "break_minutes": 480,
+      "on_break": true,
+      "work_minutes": 480,
+      "status": "Pending"
+    },
+    "today": [
+      {
+        "user_id": 1003,
+        "name": "Rahim Uddin",
+        "department": "Sales",
+        "shift": "Sample",
+        "check_in": "Sample",
+        "check_out": "Sample",
+        "status_key": "Sample",
+        "status_label": "Answered",
+        "late_minutes": 480,
+        "in_grace": true
+      },
+      {
+        "user_id": 1010,
+        "name": "Fatema Begum",
+        "department": "Delivery",
+        "shift": "Regular",
+        "check_in": "Regular",
+        "check_out": "Regular",
+        "status_key": "Regular",
+        "status_label": "Confirmed",
+        "late_minutes": 457,
+        "in_grace": true
+      },
+      {
+        "user_id": 1017,
+        "name": "Karim Hossain",
+        "department": "Accounts",
+        "shift": "Standard",
+        "check_in": "Standard",
+        "check_out": "Standard",
+        "status_key": "Standard",
+        "status_label": "No Answer",
+        "late_minutes": 434,
+        "in_grace": true
+      },
+      {
+        "user_id": 1024,
+        "name": "Nasrin Akter",
+        "department": "Customer Support",
+        "shift": "General",
+        "check_in": "General",
+        "check_out": "General",
+        "status_key": "General",
+        "status_label": "Delivered",
+        "late_minutes": 411,
+        "in_grace": true
+      },
+      {
+        "user_id": 1031,
+        "name": "Tanvir Hasan",
+        "department": "Warehouse",
+        "shift": "Sample",
+        "check_in": "Sample",
+        "check_out": "Sample",
+        "status_key": "Sample",
+        "status_label": "Answered",
+        "late_minutes": 388,
+        "in_grace": false
+      },
+      {
+        "user_id": 1038,
+        "name": "Sharmin Sultana",
+        "department": "Sales",
+        "shift": "Regular",
+        "check_in": "Regular",
+        "check_out": "Regular",
+        "status_key": "Regular",
+        "status_label": "Confirmed",
+        "late_minutes": 365,
+        "in_grace": true
+      },
+      {
+        "user_id": 1045,
+        "name": "Arif Chowdhury",
+        "department": "Delivery",
+        "shift": "Standard",
+        "check_in": "Standard",
+        "check_out": "Standard",
+        "status_key": "Standard",
+        "status_label": "No Answer",
+        "late_minutes": 342,
+        "in_grace": true
+      },
+      {
+        "user_id": 1052,
+        "name": "Mim Akter",
+        "department": "Accounts",
+        "shift": "General",
+        "check_in": "General",
+        "check_out": "General",
+        "status_key": "General",
+        "status_label": "Delivered",
+        "late_minutes": 319,
+        "in_grace": true
+      },
+      {
+        "user_id": 1059,
+        "name": "Sakib Rahman",
+        "department": "Customer Support",
+        "shift": "Sample",
+        "check_in": "Sample",
+        "check_out": "Sample",
+        "status_key": "Sample",
+        "status_label": "Answered",
+        "late_minutes": 296,
+        "in_grace": true
+      },
+      {
+        "user_id": 1066,
+        "name": "Rupa Das",
+        "department": "Warehouse",
+        "shift": "Regular",
+        "check_in": "Regular",
+        "check_out": "Regular",
+        "status_key": "Regular",
+        "status_label": "Confirmed",
+        "late_minutes": 273,
+        "in_grace": false
+      },
+      {
+        "user_id": 1073,
+        "name": "Imran Hossain",
+        "department": "Sales",
+        "shift": "Standard",
+        "check_in": "Standard",
+        "check_out": "Standard",
+        "status_key": "Standard",
+        "status_label": "No Answer",
+        "late_minutes": 250,
+        "in_grace": true
+      },
+      {
+        "user_id": 1080,
+        "name": "Jannat Ferdous",
+        "department": "Delivery",
+        "shift": "General",
+        "check_in": "General",
+        "check_out": "General",
+        "status_key": "General",
+        "status_label": "Delivered",
+        "late_minutes": 227,
+        "in_grace": true
+      }
+    ],
+    "pending_leaves": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 6,
+        "reason": "Customer did not answer"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 17,
+        "reason": "Wrong address"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 28,
+        "reason": "Customer changed mind"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 39,
+        "reason": "Price issue"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 50,
+        "reason": "Customer did not answer"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 61,
+        "reason": "Wrong address"
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 72,
+        "reason": "Customer changed mind"
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 83,
+        "reason": "Price issue"
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 94,
+        "reason": "Customer did not answer"
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 105,
+        "reason": "Wrong address"
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 116,
+        "reason": "Customer changed mind"
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 127,
+        "reason": "Price issue"
+      }
+    ],
+    "my_leaves": [
+      {
+        "id": 1000,
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 6,
+        "reason": "Customer did not answer",
+        "status": "Pending"
+      },
+      {
+        "id": 1007,
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 17,
+        "reason": "Wrong address",
+        "status": "Processing"
+      },
+      {
+        "id": 1014,
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 28,
+        "reason": "Customer changed mind",
+        "status": "Shipped"
+      },
+      {
+        "id": 1021,
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 39,
+        "reason": "Price issue",
+        "status": "Delivered"
+      },
+      {
+        "id": 1028,
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 50,
+        "reason": "Customer did not answer",
+        "status": "Delivered"
+      },
+      {
+        "id": 1035,
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 61,
+        "reason": "Wrong address",
+        "status": "Processing"
+      },
+      {
+        "id": 1042,
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 72,
+        "reason": "Customer changed mind",
+        "status": "Shipped"
+      },
+      {
+        "id": 1049,
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 83,
+        "reason": "Price issue",
+        "status": "Pending"
+      },
+      {
+        "id": 1056,
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 94,
+        "reason": "Customer did not answer",
+        "status": "Delivered"
+      },
+      {
+        "id": 1063,
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 105,
+        "reason": "Wrong address",
+        "status": "Returned"
+      },
+      {
+        "id": 1070,
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 116,
+        "reason": "Customer changed mind",
+        "status": "Cancelled"
+      },
+      {
+        "id": 1077,
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 127,
+        "reason": "Price issue",
+        "status": "Delivered"
+      }
+    ],
+    "report": {
+      "month": "2026-12",
+      "working_days": 6,
+      "rows": [
+        {
+          "name": "Rahim Uddin",
+          "present": 8,
+          "late": false,
+          "leave": 8,
+          "absent": 8,
+          "hours": 6
+        },
+        {
+          "name": "Fatema Begum",
+          "present": 25,
+          "late": false,
+          "leave": 25,
+          "absent": 25,
+          "hours": 17
+        },
+        {
+          "name": "Karim Hossain",
+          "present": 42,
+          "late": false,
+          "leave": 42,
+          "absent": 42,
+          "hours": 28
+        },
+        {
+          "name": "Nasrin Akter",
+          "present": 59,
+          "late": false,
+          "leave": 59,
+          "absent": 59,
+          "hours": 39
+        },
+        {
+          "name": "Tanvir Hasan",
+          "present": 76,
+          "late": false,
+          "leave": 76,
+          "absent": 76,
+          "hours": 50
+        },
+        {
+          "name": "Sharmin Sultana",
+          "present": 93,
+          "late": false,
+          "leave": 93,
+          "absent": 93,
+          "hours": 61
+        },
+        {
+          "name": "Arif Chowdhury",
+          "present": 110,
+          "late": false,
+          "leave": 110,
+          "absent": 110,
+          "hours": 72
+        },
+        {
+          "name": "Mim Akter",
+          "present": 127,
+          "late": false,
+          "leave": 127,
+          "absent": 127,
+          "hours": 83
+        },
+        {
+          "name": "Sakib Rahman",
+          "present": 144,
+          "late": false,
+          "leave": 144,
+          "absent": 144,
+          "hours": 94
+        },
+        {
+          "name": "Rupa Das",
+          "present": 161,
+          "late": false,
+          "leave": 161,
+          "absent": 161,
+          "hours": 105
+        },
+        {
+          "name": "Imran Hossain",
+          "present": 178,
+          "late": false,
+          "leave": 178,
+          "absent": 178,
+          "hours": 116
+        },
+        {
+          "name": "Jannat Ferdous",
+          "present": 195,
+          "late": false,
+          "leave": 195,
+          "absent": 195,
+          "hours": 127
+        }
+      ]
+    },
+    "shifts": [
+      {
+        "id": 1000
+      },
+      {
+        "id": 1007
+      },
+      {
+        "id": 1014
+      },
+      {
+        "id": 1021
+      },
+      {
+        "id": 1028
+      },
+      {
+        "id": 1035
+      },
+      {
+        "id": 1042
+      },
+      {
+        "id": 1049
+      },
+      {
+        "id": 1056
+      },
+      {
+        "id": 1063
+      },
+      {
+        "id": 1070
+      },
+      {
+        "id": 1077
+      }
+    ],
+    "staff_options": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury"
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter"
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman"
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das"
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain"
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous"
+      }
+    ],
+    "can_manage": true
+  },
+  "Hrm/Dashboard": {
+    "stats": {
+      "total": 96400,
+      "present": 8,
+      "leave": 8,
+      "late": false
+    },
+    "today": [
+      {
+        "user_id": 1003,
+        "name": "Rahim Uddin",
+        "department": "Sales",
+        "shift": "Sample",
+        "check_in": "Sample",
+        "check_out": "Sample",
+        "status_key": "Sample",
+        "status_label": "Answered",
+        "late_minutes": 480,
+        "in_grace": true
+      },
+      {
+        "user_id": 1010,
+        "name": "Fatema Begum",
+        "department": "Delivery",
+        "shift": "Regular",
+        "check_in": "Regular",
+        "check_out": "Regular",
+        "status_key": "Regular",
+        "status_label": "Confirmed",
+        "late_minutes": 457,
+        "in_grace": true
+      },
+      {
+        "user_id": 1017,
+        "name": "Karim Hossain",
+        "department": "Accounts",
+        "shift": "Standard",
+        "check_in": "Standard",
+        "check_out": "Standard",
+        "status_key": "Standard",
+        "status_label": "No Answer",
+        "late_minutes": 434,
+        "in_grace": true
+      },
+      {
+        "user_id": 1024,
+        "name": "Nasrin Akter",
+        "department": "Customer Support",
+        "shift": "General",
+        "check_in": "General",
+        "check_out": "General",
+        "status_key": "General",
+        "status_label": "Delivered",
+        "late_minutes": 411,
+        "in_grace": true
+      },
+      {
+        "user_id": 1031,
+        "name": "Tanvir Hasan",
+        "department": "Warehouse",
+        "shift": "Sample",
+        "check_in": "Sample",
+        "check_out": "Sample",
+        "status_key": "Sample",
+        "status_label": "Answered",
+        "late_minutes": 388,
+        "in_grace": false
+      },
+      {
+        "user_id": 1038,
+        "name": "Sharmin Sultana",
+        "department": "Sales",
+        "shift": "Regular",
+        "check_in": "Regular",
+        "check_out": "Regular",
+        "status_key": "Regular",
+        "status_label": "Confirmed",
+        "late_minutes": 365,
+        "in_grace": true
+      },
+      {
+        "user_id": 1045,
+        "name": "Arif Chowdhury",
+        "department": "Delivery",
+        "shift": "Standard",
+        "check_in": "Standard",
+        "check_out": "Standard",
+        "status_key": "Standard",
+        "status_label": "No Answer",
+        "late_minutes": 342,
+        "in_grace": true
+      },
+      {
+        "user_id": 1052,
+        "name": "Mim Akter",
+        "department": "Accounts",
+        "shift": "General",
+        "check_in": "General",
+        "check_out": "General",
+        "status_key": "General",
+        "status_label": "Delivered",
+        "late_minutes": 319,
+        "in_grace": true
+      },
+      {
+        "user_id": 1059,
+        "name": "Sakib Rahman",
+        "department": "Customer Support",
+        "shift": "Sample",
+        "check_in": "Sample",
+        "check_out": "Sample",
+        "status_key": "Sample",
+        "status_label": "Answered",
+        "late_minutes": 296,
+        "in_grace": true
+      },
+      {
+        "user_id": 1066,
+        "name": "Rupa Das",
+        "department": "Warehouse",
+        "shift": "Regular",
+        "check_in": "Regular",
+        "check_out": "Regular",
+        "status_key": "Regular",
+        "status_label": "Confirmed",
+        "late_minutes": 273,
+        "in_grace": false
+      },
+      {
+        "user_id": 1073,
+        "name": "Imran Hossain",
+        "department": "Sales",
+        "shift": "Standard",
+        "check_in": "Standard",
+        "check_out": "Standard",
+        "status_key": "Standard",
+        "status_label": "No Answer",
+        "late_minutes": 250,
+        "in_grace": true
+      },
+      {
+        "user_id": 1080,
+        "name": "Jannat Ferdous",
+        "department": "Delivery",
+        "shift": "General",
+        "check_in": "General",
+        "check_out": "General",
+        "status_key": "General",
+        "status_label": "Delivered",
+        "late_minutes": 227,
+        "in_grace": true
+      }
+    ],
+    "pending_leaves": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 6,
+        "reason": "Customer did not answer"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 17,
+        "reason": "Wrong address"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 28,
+        "reason": "Customer changed mind"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 39,
+        "reason": "Price issue"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 50,
+        "reason": "Customer did not answer"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 61,
+        "reason": "Wrong address"
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 72,
+        "reason": "Customer changed mind"
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 83,
+        "reason": "Price issue"
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 94,
+        "reason": "Customer did not answer"
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 105,
+        "reason": "Wrong address"
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 116,
+        "reason": "Customer changed mind"
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "from": "2026-12-01",
+        "to": "2026-12-17",
+        "days": 127,
+        "reason": "Price issue"
+      }
+    ],
+    "can_manage": true
+  },
+  "Hrm/Departments": {
+    "departments": [
+      {
+        "id": 1000,
+        "name": "Sales",
+        "head": {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        "members": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          }
+        ]
+      },
+      {
+        "id": 1007,
+        "name": "Customer Support",
+        "head": {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        "members": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          }
+        ]
+      },
+      {
+        "id": 1014,
+        "name": "Warehouse & Packing",
+        "head": {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        "members": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          }
+        ]
+      },
+      {
+        "id": 1021,
+        "name": "Delivery",
+        "head": {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        "members": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          }
+        ]
+      },
+      {
+        "id": 1028,
+        "name": "Accounts",
+        "head": {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        "members": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          }
+        ]
+      },
+      {
+        "id": 1035,
+        "name": "Marketing",
+        "head": {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        },
+        "members": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          }
+        ]
+      }
+    ],
+    "sops": [
+      {
+        "id": 1000,
+        "title": "Confirming a new order on call",
+        "department_id": 1000,
+        "department_name": "Sales",
+        "steps": [
+          "Open the pending order and check the success rate",
+          "Call the customer and confirm product, size and address",
+          "Read back the total including delivery charge",
+          "Mark Call Confirmed, or No Answer with a retry time"
+        ]
+      },
+      {
+        "id": 1007,
+        "title": "Packing a parcel",
+        "department_id": 1014,
+        "department_name": "Warehouse & Packing",
+        "steps": [
+          "Pick items by SKU and check size and colour",
+          "Check the product for damage",
+          "Pack with the invoice inside",
+          "Stick the courier label and scan it"
+        ]
+      },
+      {
+        "id": 1014,
+        "title": "Sending parcels to courier",
+        "department_id": 1021,
+        "department_name": "Delivery",
+        "steps": [
+          "Count parcels courier by courier",
+          "Hand over to the rider and take the receipt",
+          "Mark the batch sent in Ready to Ship"
+        ]
+      },
+      {
+        "id": 1021,
+        "title": "Handling a return",
+        "department_id": 1021,
+        "department_name": "Delivery",
+        "steps": [
+          "Check the returned product in front of the rider",
+          "Note the reason and condition",
+          "Put good stock back, damaged stock aside"
+        ]
+      },
+      {
+        "id": 1028,
+        "title": "Daily cash closing",
+        "department_id": 1028,
+        "department_name": "Accounts",
+        "steps": [
+          "Match COD received with the courier ledger",
+          "Record expenses with receipts",
+          "Close the day and note any difference"
+        ]
+      },
+      {
+        "id": 1035,
+        "title": "Replying to page messages",
+        "department_id": 1007,
+        "department_name": "Customer Support",
+        "steps": [
+          "Answer price and size first",
+          "Never promise stock without checking inventory",
+          "Take name, mobile and full address for an order"
+        ]
+      }
+    ],
+    "staff_options": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury"
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter"
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman"
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das"
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain"
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous"
+      }
+    ],
+    "can_manage": true
+  },
+  "Hrm/Payroll": {
+    "month": "2026-12",
+    "run": {
+      "id": 1000,
+      "status": "Pending",
+      "total": 850,
+      "items": [
+        {
+          "id": 1000,
+          "name": "Cotton Three Piece - Maroon",
+          "basic": 6,
+          "working_days": 6,
+          "absent_days": 6,
+          "absent_cut": 6,
+          "advance_cut": 850,
+          "other_adjust": 6,
+          "net": 18450
+        },
+        {
+          "id": 1007,
+          "name": "Men's Panjabi - White",
+          "basic": 17,
+          "working_days": 17,
+          "absent_days": 17,
+          "absent_cut": 17,
+          "advance_cut": 1220,
+          "other_adjust": 17,
+          "net": 23200
+        },
+        {
+          "id": 1014,
+          "name": "Women's Kurti - Floral",
+          "basic": 28,
+          "working_days": 28,
+          "absent_days": 28,
+          "absent_cut": 28,
+          "advance_cut": 1590,
+          "other_adjust": 28,
+          "net": 27950
+        },
+        {
+          "id": 1021,
+          "name": "Denim Pant - Slim Fit",
+          "basic": 39,
+          "working_days": 39,
+          "absent_days": 39,
+          "absent_cut": 39,
+          "advance_cut": 1960,
+          "other_adjust": 39,
+          "net": 32700
+        },
+        {
+          "id": 1028,
+          "name": "Saree - Jamdani Style",
+          "basic": 50,
+          "working_days": 50,
+          "absent_days": 50,
+          "absent_cut": 50,
+          "advance_cut": 2330,
+          "other_adjust": 50,
+          "net": 37450
+        },
+        {
+          "id": 1035,
+          "name": "Kids T-Shirt Pack of 3",
+          "basic": 61,
+          "working_days": 61,
+          "absent_days": 61,
+          "absent_cut": 61,
+          "advance_cut": 2700,
+          "other_adjust": 61,
+          "net": 42200
+        },
+        {
+          "id": 1042,
+          "name": "Hoodie - Winter Edition",
+          "basic": 72,
+          "working_days": 72,
+          "absent_days": 72,
+          "absent_cut": 72,
+          "advance_cut": 3070,
+          "other_adjust": 72,
+          "net": 46950
+        },
+        {
+          "id": 1049,
+          "name": "Leather Sandal",
+          "basic": 83,
+          "working_days": 83,
+          "absent_days": 83,
+          "absent_cut": 83,
+          "advance_cut": 3440,
+          "other_adjust": 83,
+          "net": 51700
+        },
+        {
+          "id": 1056,
+          "name": "Premium Polo Shirt",
+          "basic": 94,
+          "working_days": 94,
+          "absent_days": 94,
+          "absent_cut": 94,
+          "advance_cut": 3810,
+          "other_adjust": 94,
+          "net": 56450
+        },
+        {
+          "id": 1063,
+          "name": "Abaya - Black",
+          "basic": 105,
+          "working_days": 105,
+          "absent_days": 105,
+          "absent_cut": 105,
+          "advance_cut": 980,
+          "other_adjust": 105,
+          "net": 18450
+        },
+        {
+          "id": 1070,
+          "name": "Linen Shirt - Sky Blue",
+          "basic": 116,
+          "working_days": 116,
+          "absent_days": 116,
+          "absent_cut": 116,
+          "advance_cut": 1350,
+          "other_adjust": 116,
+          "net": 23200
+        },
+        {
+          "id": 1077,
+          "name": "Georgette Hijab",
+          "basic": 127,
+          "working_days": 127,
+          "absent_days": 127,
+          "absent_cut": 127,
+          "advance_cut": 1720,
+          "other_adjust": 127,
+          "net": 27950
+        }
+      ]
+    },
+    "runs": [
+      {
+        "month": "2026-12",
+        "total": 850,
+        "status": "Pending"
+      },
+      {
+        "month": "2026-12",
+        "total": 1220,
+        "status": "Processing"
+      },
+      {
+        "month": "2026-12",
+        "total": 1590,
+        "status": "Shipped"
+      },
+      {
+        "month": "2026-12",
+        "total": 1960,
+        "status": "Delivered"
+      },
+      {
+        "month": "2026-12",
+        "total": 2330,
+        "status": "Delivered"
+      },
+      {
+        "month": "2026-12",
+        "total": 2700,
+        "status": "Processing"
+      },
+      {
+        "month": "2026-12",
+        "total": 3070,
+        "status": "Shipped"
+      },
+      {
+        "month": "2026-12",
+        "total": 3440,
+        "status": "Pending"
+      },
+      {
+        "month": "2026-12",
+        "total": 3810,
+        "status": "Delivered"
+      },
+      {
+        "month": "2026-12",
+        "total": 980,
+        "status": "Returned"
+      },
+      {
+        "month": "2026-12",
+        "total": 1350,
+        "status": "Cancelled"
+      },
+      {
+        "month": "2026-12",
+        "total": 1720,
+        "status": "Delivered"
+      }
+    ],
+    "accounts": [
+      {
+        "id": 1000,
+        "name": "Cash in Hand"
+      },
+      {
+        "id": 1007,
+        "name": "bKash Merchant"
+      },
+      {
+        "id": 1014,
+        "name": "Nagad"
+      },
+      {
+        "id": 1021,
+        "name": "DBBL Bank - Mirpur"
+      },
+      {
+        "id": 1028,
+        "name": "COD Receivable"
+      },
+      {
+        "id": 1035,
+        "name": "Petty Cash"
+      },
+      {
+        "id": 1042,
+        "name": "Cash in Hand"
+      },
+      {
+        "id": 1049,
+        "name": "bKash Merchant"
+      },
+      {
+        "id": 1056,
+        "name": "Nagad"
+      },
+      {
+        "id": 1063,
+        "name": "DBBL Bank - Mirpur"
+      },
+      {
+        "id": 1070,
+        "name": "COD Receivable"
+      },
+      {
+        "id": 1077,
+        "name": "Petty Cash"
+      }
+    ],
+    "can_manage": true
+  },
+  "Hrm/Settings": {
+    "settings": {
+      "late_grace": 6,
+      "max_break": 6,
+      "weekly_off": "Friday",
+      "require_checkin": true,
+      "auto_checkout": true,
+      "payroll_enabled": true
+    },
+    "holidays": [
+      {
+        "id": 1000,
+        "date": "2026-12-17",
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "date": "2026-12-16",
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "date": "2026-12-15",
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "date": "2026-12-14",
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "date": "2026-12-13",
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "date": "2026-12-12",
+        "name": "Sharmin Sultana"
+      },
+      {
+        "id": 1042,
+        "date": "2026-12-11",
+        "name": "Arif Chowdhury"
+      },
+      {
+        "id": 1049,
+        "date": "2026-12-10",
+        "name": "Mim Akter"
+      },
+      {
+        "id": 1056,
+        "date": "2026-12-09",
+        "name": "Sakib Rahman"
+      },
+      {
+        "id": 1063,
+        "date": "2026-12-08",
+        "name": "Rupa Das"
+      },
+      {
+        "id": 1070,
+        "date": "2026-12-07",
+        "name": "Imran Hossain"
+      },
+      {
+        "id": 1077,
+        "date": "2026-12-06",
+        "name": "Jannat Ferdous"
+      },
+      {
+        "id": 1084,
+        "date": "2026-12-05",
+        "name": "Mahmudul Hasan"
+      },
+      {
+        "id": 1091,
+        "date": "2026-12-04",
+        "name": "Sumaiya Islam"
+      }
+    ],
+    "can_manage": true
+  }
+}

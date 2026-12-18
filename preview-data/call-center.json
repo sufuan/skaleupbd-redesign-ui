@@ -1,0 +1,1820 @@
+{
+  "CallCenter/Dashboard": {
+    "shell": {
+      "is_owner": true,
+      "actor_id": 1003,
+      "actor_name": "Rahim Uddin",
+      "setup_done": true,
+      "fee_overdue": true,
+      "package_name": "Growth",
+      "package_price": 2999,
+      "minutes": 480,
+      "low_balance": true,
+      "block_reason": null,
+      "telephony_mode": "live",
+      "payment_numbers": {
+        "bKash": "01700000011",
+        "Nagad": "01700000011"
+      },
+      "pending_renewal": {
+        "id": 1000,
+        "kind": "outgoing",
+        "title": "New order received",
+        "amount": 850,
+        "method": "bKash",
+        "from_number": "01700000000",
+        "trx_id": 1003,
+        "status": "Answered",
+        "reject_reason": "Customer did not answer",
+        "meta": {}
+      }
+    },
+    "stats": {
+      "calls_today": 26,
+      "answered_pct": 58.4,
+      "confirmed_today": 26,
+      "not_called": 8,
+      "late": false,
+      "with_owner": 8,
+      "minutes": 480,
+      "low_balance": false,
+      "callbacks_due": 26
+    },
+    "hours": [
+      {
+        "hour": "9 AM",
+        "count": 6,
+        "peak": false,
+        "label": "New order received"
+      },
+      {
+        "hour": "10 AM",
+        "count": 17,
+        "peak": false,
+        "label": "Delivery update"
+      },
+      {
+        "hour": "11 AM",
+        "count": 28,
+        "peak": false,
+        "label": "Low stock alert"
+      },
+      {
+        "hour": "12 PM",
+        "count": 39,
+        "peak": false,
+        "label": "Points top-up approved"
+      },
+      {
+        "hour": "1 PM",
+        "count": 50,
+        "peak": false,
+        "label": "Missed call"
+      },
+      {
+        "hour": "2 PM",
+        "count": 61,
+        "peak": false,
+        "label": "Courier payment received"
+      },
+      {
+        "hour": "3 PM",
+        "count": 72,
+        "peak": false,
+        "label": "New order received"
+      },
+      {
+        "hour": "4 PM",
+        "count": 83,
+        "peak": false,
+        "label": "Delivery update"
+      },
+      {
+        "hour": "5 PM",
+        "count": 94,
+        "peak": false,
+        "label": "Low stock alert"
+      },
+      {
+        "hour": "6 PM",
+        "count": 105,
+        "peak": false,
+        "label": "Points top-up approved"
+      },
+      {
+        "hour": "7 PM",
+        "count": 116,
+        "peak": false,
+        "label": "Missed call"
+      },
+      {
+        "hour": "8 PM",
+        "count": 127,
+        "peak": false,
+        "label": "Courier payment received"
+      },
+      {
+        "hour": "9 AM",
+        "count": 138,
+        "peak": false,
+        "label": "New order received"
+      },
+      {
+        "hour": "10 AM",
+        "count": 149,
+        "peak": false,
+        "label": "Delivery update"
+      }
+    ],
+    "callbacks_preview": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ]
+  },
+  "CallCenter/History": {
+    "shell": {
+      "is_owner": true,
+      "actor_id": 1003,
+      "actor_name": "Rahim Uddin",
+      "setup_done": true,
+      "fee_overdue": true,
+      "package_name": "Growth",
+      "package_price": 2999,
+      "minutes": 480,
+      "low_balance": true,
+      "block_reason": null,
+      "telephony_mode": "live",
+      "payment_numbers": {
+        "bKash": "01700000011",
+        "Nagad": "01700000011"
+      },
+      "pending_renewal": {
+        "id": 1000,
+        "kind": "outgoing",
+        "title": "New order received",
+        "amount": 850,
+        "method": "bKash",
+        "from_number": "01700000000",
+        "trx_id": 1003,
+        "status": "Answered",
+        "reject_reason": "Customer did not answer",
+        "meta": {}
+      }
+    },
+    "filters": {
+      "status": "All",
+      "staff": ""
+    },
+    "staff_options": [
+      {
+        "value": 850,
+        "label": "04 Dec"
+      },
+      {
+        "value": 1220,
+        "label": "05 Dec"
+      },
+      {
+        "value": 1590,
+        "label": "06 Dec"
+      },
+      {
+        "value": 1960,
+        "label": "07 Dec"
+      },
+      {
+        "value": 2330,
+        "label": "08 Dec"
+      },
+      {
+        "value": 2700,
+        "label": "09 Dec"
+      },
+      {
+        "value": 3070,
+        "label": "10 Dec"
+      },
+      {
+        "value": 3440,
+        "label": "11 Dec"
+      },
+      {
+        "value": 3810,
+        "label": "12 Dec"
+      },
+      {
+        "value": 980,
+        "label": "13 Dec"
+      },
+      {
+        "value": 1350,
+        "label": "14 Dec"
+      },
+      {
+        "value": 1720,
+        "label": "15 Dec"
+      },
+      {
+        "value": 2090,
+        "label": "16 Dec"
+      },
+      {
+        "value": 2460,
+        "label": "17 Dec"
+      }
+    ],
+    "rows": [
+      {
+        "id": 1000,
+        "customer_name": "Rahim Uddin",
+        "customer_phone": "01700000000",
+        "invoice": "INV-26000",
+        "staff_name": "Rahim Uddin",
+        "direction": "outgoing",
+        "ago_minutes": 480,
+        "duration_seconds": 45,
+        "status": "Answered",
+        "recording_url": "https://example.com/sample"
+      },
+      {
+        "id": 1007,
+        "customer_name": "Fatema Begum",
+        "customer_phone": "01700000013",
+        "invoice": "INV-26017",
+        "staff_name": "Fatema Begum",
+        "direction": "incoming",
+        "ago_minutes": 457,
+        "duration_seconds": 82,
+        "status": "Missed",
+        "recording_url": "https://example.com/sample"
+      },
+      {
+        "id": 1014,
+        "customer_name": "Karim Hossain",
+        "customer_phone": "01700000026",
+        "invoice": "INV-26034",
+        "staff_name": "Karim Hossain",
+        "direction": "outgoing",
+        "ago_minutes": 434,
+        "duration_seconds": 119,
+        "status": "Answered",
+        "recording_url": "https://example.com/sample"
+      },
+      {
+        "id": 1021,
+        "customer_name": "Nasrin Akter",
+        "customer_phone": "01700000039",
+        "invoice": "INV-26051",
+        "staff_name": "Nasrin Akter",
+        "direction": "incoming",
+        "ago_minutes": 411,
+        "duration_seconds": 156,
+        "status": "No Answer",
+        "recording_url": "https://example.com/sample"
+      },
+      {
+        "id": 1028,
+        "customer_name": "Tanvir Hasan",
+        "customer_phone": "01700000042",
+        "invoice": "INV-26068",
+        "staff_name": "Tanvir Hasan",
+        "direction": "outgoing",
+        "ago_minutes": 388,
+        "duration_seconds": 193,
+        "status": "Busy",
+        "recording_url": "https://example.com/sample"
+      },
+      {
+        "id": 1035,
+        "customer_name": "Sharmin Sultana",
+        "customer_phone": "01700000055",
+        "invoice": "INV-26085",
+        "staff_name": "Sharmin Sultana",
+        "direction": "incoming",
+        "ago_minutes": 365,
+        "duration_seconds": 230,
+        "status": "Answered",
+        "recording_url": "https://example.com/sample"
+      },
+      {
+        "id": 1042,
+        "customer_name": "Arif Chowdhury",
+        "customer_phone": "01700000068",
+        "invoice": "INV-26102",
+        "staff_name": "Arif Chowdhury",
+        "direction": "outgoing",
+        "ago_minutes": 342,
+        "duration_seconds": 267,
+        "status": "Missed",
+        "recording_url": "https://example.com/sample"
+      },
+      {
+        "id": 1049,
+        "customer_name": "Mim Akter",
+        "customer_phone": "01700000071",
+        "invoice": "INV-26119",
+        "staff_name": "Mim Akter",
+        "direction": "incoming",
+        "ago_minutes": 319,
+        "duration_seconds": 304,
+        "status": "Answered",
+        "recording_url": "https://example.com/sample"
+      },
+      {
+        "id": 1056,
+        "customer_name": "Sakib Rahman",
+        "customer_phone": "01700000084",
+        "invoice": "INV-26136",
+        "staff_name": "Sakib Rahman",
+        "direction": "outgoing",
+        "ago_minutes": 296,
+        "duration_seconds": 81,
+        "status": "No Answer",
+        "recording_url": "https://example.com/sample"
+      },
+      {
+        "id": 1063,
+        "customer_name": "Rupa Das",
+        "customer_phone": "01700000097",
+        "invoice": "INV-26153",
+        "staff_name": "Rupa Das",
+        "direction": "incoming",
+        "ago_minutes": 273,
+        "duration_seconds": 118,
+        "status": "Busy",
+        "recording_url": "https://example.com/sample"
+      },
+      {
+        "id": 1070,
+        "customer_name": "Imran Hossain",
+        "customer_phone": "01700000000",
+        "invoice": "INV-26170",
+        "staff_name": "Imran Hossain",
+        "direction": "outgoing",
+        "ago_minutes": 250,
+        "duration_seconds": 155,
+        "status": "Answered",
+        "recording_url": "https://example.com/sample"
+      },
+      {
+        "id": 1077,
+        "customer_name": "Jannat Ferdous",
+        "customer_phone": "01700000013",
+        "invoice": "INV-26187",
+        "staff_name": "Jannat Ferdous",
+        "direction": "incoming",
+        "ago_minutes": 227,
+        "duration_seconds": 192,
+        "status": "Missed",
+        "recording_url": "https://example.com/sample"
+      }
+    ],
+    "pagination": {
+      "current": 1,
+      "last": 9,
+      "total": 850
+    }
+  },
+  "CallCenter/Inactive": {},
+  "CallCenter/Missed": {
+    "shell": {
+      "is_owner": true,
+      "actor_id": 1003,
+      "actor_name": "Rahim Uddin",
+      "setup_done": true,
+      "fee_overdue": true,
+      "package_name": "Growth",
+      "package_price": 2999,
+      "minutes": 480,
+      "low_balance": true,
+      "block_reason": null,
+      "telephony_mode": "live",
+      "payment_numbers": {
+        "bKash": "01700000011",
+        "Nagad": "01700000011"
+      },
+      "pending_renewal": {
+        "id": 1000,
+        "kind": "outgoing",
+        "title": "New order received",
+        "amount": 850,
+        "method": "bKash",
+        "from_number": "01700000000",
+        "trx_id": 1003,
+        "status": "Answered",
+        "reject_reason": "Customer did not answer",
+        "meta": {}
+      }
+    },
+    "rows": [
+      {
+        "id": 1000,
+        "phone": "01700000000",
+        "name": "Rahim Uddin",
+        "tries": 14,
+        "ago_minutes": 480,
+        "invoice": "INV-26000",
+        "order_id": 1003
+      },
+      {
+        "id": 1007,
+        "phone": "01700000013",
+        "name": "Fatema Begum",
+        "tries": 27,
+        "ago_minutes": 457,
+        "invoice": "INV-26017",
+        "order_id": 1010
+      },
+      {
+        "id": 1014,
+        "phone": "01700000026",
+        "name": "Karim Hossain",
+        "tries": 40,
+        "ago_minutes": 434,
+        "invoice": "INV-26034",
+        "order_id": 1017
+      },
+      {
+        "id": 1021,
+        "phone": "01700000039",
+        "name": "Nasrin Akter",
+        "tries": 53,
+        "ago_minutes": 411,
+        "invoice": "INV-26051",
+        "order_id": 1024
+      },
+      {
+        "id": 1028,
+        "phone": "01700000042",
+        "name": "Tanvir Hasan",
+        "tries": 66,
+        "ago_minutes": 388,
+        "invoice": "INV-26068",
+        "order_id": 1031
+      },
+      {
+        "id": 1035,
+        "phone": "01700000055",
+        "name": "Sharmin Sultana",
+        "tries": 79,
+        "ago_minutes": 365,
+        "invoice": "INV-26085",
+        "order_id": 1038
+      },
+      {
+        "id": 1042,
+        "phone": "01700000068",
+        "name": "Arif Chowdhury",
+        "tries": 92,
+        "ago_minutes": 342,
+        "invoice": "INV-26102",
+        "order_id": 1045
+      },
+      {
+        "id": 1049,
+        "phone": "01700000071",
+        "name": "Mim Akter",
+        "tries": 105,
+        "ago_minutes": 319,
+        "invoice": "INV-26119",
+        "order_id": 1052
+      },
+      {
+        "id": 1056,
+        "phone": "01700000084",
+        "name": "Sakib Rahman",
+        "tries": 118,
+        "ago_minutes": 296,
+        "invoice": "INV-26136",
+        "order_id": 1059
+      },
+      {
+        "id": 1063,
+        "phone": "01700000097",
+        "name": "Rupa Das",
+        "tries": 131,
+        "ago_minutes": 273,
+        "invoice": "INV-26153",
+        "order_id": 1066
+      },
+      {
+        "id": 1070,
+        "phone": "01700000000",
+        "name": "Imran Hossain",
+        "tries": 144,
+        "ago_minutes": 250,
+        "invoice": "INV-26170",
+        "order_id": 1073
+      },
+      {
+        "id": 1077,
+        "phone": "01700000013",
+        "name": "Jannat Ferdous",
+        "tries": 157,
+        "ago_minutes": 227,
+        "invoice": "INV-26187",
+        "order_id": 1080
+      }
+    ]
+  },
+  "CallCenter/Orders": {
+    "shell": {
+      "is_owner": true,
+      "actor_id": 1003,
+      "actor_name": "Rahim Uddin",
+      "setup_done": true,
+      "fee_overdue": true,
+      "package_name": "Growth",
+      "package_price": 2999,
+      "minutes": 480,
+      "low_balance": true,
+      "block_reason": null,
+      "telephony_mode": "live",
+      "payment_numbers": {
+        "bKash": "01700000011",
+        "Nagad": "01700000011"
+      },
+      "pending_renewal": {
+        "id": 1000,
+        "kind": "outgoing",
+        "title": "New order received",
+        "amount": 850,
+        "method": "bKash",
+        "from_number": "01700000000",
+        "trx_id": 1003,
+        "status": "Answered",
+        "reject_reason": "Customer did not answer",
+        "meta": {}
+      }
+    },
+    "initial_tab": "all",
+    "initial_filter": "all",
+    "orders": [
+      {
+        "state": "Answered",
+        "category": "Women's Fashion",
+        "late": false
+      },
+      {
+        "state": "Missed",
+        "category": "Men's Fashion",
+        "late": false
+      },
+      {
+        "state": "Answered",
+        "category": "Kids",
+        "late": false
+      },
+      {
+        "state": "No Answer",
+        "category": "Footwear",
+        "late": false
+      },
+      {
+        "state": "Busy",
+        "category": "Accessories",
+        "late": false
+      },
+      {
+        "state": "Answered",
+        "category": "Women's Fashion",
+        "late": false
+      },
+      {
+        "state": "Missed",
+        "category": "Men's Fashion",
+        "late": false
+      },
+      {
+        "state": "Answered",
+        "category": "Kids",
+        "late": false
+      },
+      {
+        "state": "No Answer",
+        "category": "Footwear",
+        "late": false
+      },
+      {
+        "state": "Busy",
+        "category": "Accessories",
+        "late": false
+      },
+      {
+        "state": "Answered",
+        "category": "Women's Fashion",
+        "late": false
+      },
+      {
+        "state": "Missed",
+        "category": "Men's Fashion",
+        "late": false
+      }
+    ],
+    "auto": {
+      "enabled": true,
+      "key1_action": "confirm",
+      "key2_action": "cancel",
+      "announcement": "আসসালামু আলাইকুম, আপনার অর্ডারটি কনফার্ম করতে ১ চাপুন।",
+      "today_report": {
+        "total": 850,
+        "talked": 14,
+        "confirmed": 8,
+        "retry": 8
+      }
+    }
+  },
+  "CallCenter/Report": {
+    "shell": {
+      "is_owner": true,
+      "actor_id": 1003,
+      "actor_name": "Rahim Uddin",
+      "setup_done": true,
+      "fee_overdue": true,
+      "package_name": "Growth",
+      "package_price": 2999,
+      "minutes": 480,
+      "low_balance": true,
+      "block_reason": null,
+      "telephony_mode": "live",
+      "payment_numbers": {
+        "bKash": "01700000011",
+        "Nagad": "01700000011"
+      },
+      "pending_renewal": {
+        "id": 1000,
+        "kind": "outgoing",
+        "title": "New order received",
+        "amount": 850,
+        "method": "bKash",
+        "from_number": "01700000000",
+        "trx_id": 1003,
+        "status": "Answered",
+        "reject_reason": "Customer did not answer",
+        "meta": {}
+      }
+    },
+    "report": {
+      "is_owner": true,
+      "late_minutes": 480,
+      "summary": {
+        "total_calls": 96400,
+        "answered_pct": 58.4,
+        "confirmed_orders": 6,
+        "avg_delay": 6
+      },
+      "rows": [
+        {
+          "staff_name": "Rahim Uddin",
+          "calls": 14,
+          "answered": 14,
+          "confirmed": 8,
+          "no_answer": 8,
+          "avg_delay": 6,
+          "is_late": true
+        },
+        {
+          "staff_name": "Fatema Begum",
+          "calls": 27,
+          "answered": 27,
+          "confirmed": 25,
+          "no_answer": 25,
+          "avg_delay": 17,
+          "is_late": true
+        },
+        {
+          "staff_name": "Karim Hossain",
+          "calls": 40,
+          "answered": 40,
+          "confirmed": 42,
+          "no_answer": 42,
+          "avg_delay": 28,
+          "is_late": true
+        },
+        {
+          "staff_name": "Nasrin Akter",
+          "calls": 53,
+          "answered": 53,
+          "confirmed": 59,
+          "no_answer": 59,
+          "avg_delay": 39,
+          "is_late": true
+        },
+        {
+          "staff_name": "Tanvir Hasan",
+          "calls": 66,
+          "answered": 66,
+          "confirmed": 76,
+          "no_answer": 76,
+          "avg_delay": 50,
+          "is_late": false
+        },
+        {
+          "staff_name": "Sharmin Sultana",
+          "calls": 79,
+          "answered": 79,
+          "confirmed": 93,
+          "no_answer": 93,
+          "avg_delay": 61,
+          "is_late": true
+        },
+        {
+          "staff_name": "Arif Chowdhury",
+          "calls": 92,
+          "answered": 92,
+          "confirmed": 110,
+          "no_answer": 110,
+          "avg_delay": 72,
+          "is_late": true
+        },
+        {
+          "staff_name": "Mim Akter",
+          "calls": 105,
+          "answered": 105,
+          "confirmed": 127,
+          "no_answer": 127,
+          "avg_delay": 83,
+          "is_late": true
+        },
+        {
+          "staff_name": "Sakib Rahman",
+          "calls": 118,
+          "answered": 118,
+          "confirmed": 144,
+          "no_answer": 144,
+          "avg_delay": 94,
+          "is_late": true
+        },
+        {
+          "staff_name": "Rupa Das",
+          "calls": 131,
+          "answered": 131,
+          "confirmed": 161,
+          "no_answer": 161,
+          "avg_delay": 105,
+          "is_late": false
+        },
+        {
+          "staff_name": "Imran Hossain",
+          "calls": 144,
+          "answered": 144,
+          "confirmed": 178,
+          "no_answer": 178,
+          "avg_delay": 116,
+          "is_late": true
+        },
+        {
+          "staff_name": "Jannat Ferdous",
+          "calls": 157,
+          "answered": 157,
+          "confirmed": 195,
+          "no_answer": 195,
+          "avg_delay": 127,
+          "is_late": true
+        }
+      ],
+      "talked_calls": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ]
+    },
+    "review_tags": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ]
+  },
+  "CallCenter/Setup": {
+    "shell": {
+      "is_owner": true,
+      "actor_id": 1003,
+      "actor_name": "Rahim Uddin",
+      "setup_done": true,
+      "fee_overdue": true,
+      "package_name": "Growth",
+      "package_price": 2999,
+      "minutes": 480,
+      "low_balance": true,
+      "block_reason": null,
+      "telephony_mode": "live",
+      "payment_numbers": {
+        "bKash": "01700000011",
+        "Nagad": "01700000011"
+      },
+      "pending_renewal": {
+        "id": 1000,
+        "kind": "outgoing",
+        "title": "New order received",
+        "amount": 850,
+        "method": "bKash",
+        "from_number": "01700000000",
+        "trx_id": 1003,
+        "status": "Answered",
+        "reject_reason": "Customer did not answer",
+        "meta": {}
+      }
+    },
+    "setup": {
+      "steps": [
+        {
+          "Pending": 86,
+          "Processing": 142,
+          "Shipped": 118,
+          "Delivered": 764,
+          "Returned": 58
+        },
+        {
+          "Pending": 86,
+          "Processing": 142,
+          "Shipped": 118,
+          "Delivered": 764,
+          "Returned": 58
+        },
+        {
+          "Pending": 86,
+          "Processing": 142,
+          "Shipped": 118,
+          "Delivered": 764,
+          "Returned": 58
+        },
+        {
+          "Pending": 86,
+          "Processing": 142,
+          "Shipped": 118,
+          "Delivered": 764,
+          "Returned": 58
+        },
+        {
+          "Pending": 86,
+          "Processing": 142,
+          "Shipped": 118,
+          "Delivered": 764,
+          "Returned": 58
+        },
+        {
+          "Pending": 86,
+          "Processing": 142,
+          "Shipped": 118,
+          "Delivered": 764,
+          "Returned": 58
+        },
+        {
+          "Pending": 86,
+          "Processing": 142,
+          "Shipped": 118,
+          "Delivered": 764,
+          "Returned": 58
+        },
+        {
+          "Pending": 86,
+          "Processing": 142,
+          "Shipped": 118,
+          "Delivered": 764,
+          "Returned": 58
+        },
+        {
+          "Pending": 86,
+          "Processing": 142,
+          "Shipped": 118,
+          "Delivered": 764,
+          "Returned": 58
+        },
+        {
+          "Pending": 86,
+          "Processing": 142,
+          "Shipped": 118,
+          "Delivered": 764,
+          "Returned": 58
+        },
+        {
+          "Pending": 86,
+          "Processing": 142,
+          "Shipped": 118,
+          "Delivered": 764,
+          "Returned": 58
+        },
+        {
+          "Pending": 86,
+          "Processing": 142,
+          "Shipped": 118,
+          "Delivered": 764,
+          "Returned": 58
+        }
+      ],
+      "current_step": true,
+      "done": true,
+      "left": 8,
+      "done_count": 14
+    },
+    "account": {
+      "package_id": 1003,
+      "package_key": "Growth",
+      "package_name": "Growth",
+      "package_price": 2999,
+      "staff_limit": 6,
+      "number_mode": "live",
+      "own_number": true,
+      "late_minutes": 480,
+      "fee_overdue": true
+    },
+    "packages": [
+      {
+        "id": 1000,
+        "key": "orders",
+        "name": "Startup Lite",
+        "price_monthly": 850,
+        "staff_limit": 6,
+        "features": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "is_contact_only": true,
+        "is_popular": true
+      },
+      {
+        "id": 1007,
+        "key": "delivery",
+        "name": "Startup Max",
+        "price_monthly": 1220,
+        "staff_limit": 17,
+        "features": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "is_contact_only": true,
+        "is_popular": true
+      },
+      {
+        "id": 1014,
+        "key": "finance",
+        "name": "Growth",
+        "price_monthly": 1590,
+        "staff_limit": 28,
+        "features": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "is_contact_only": true,
+        "is_popular": true
+      },
+      {
+        "id": 1021,
+        "key": "messages",
+        "name": "Enterprise",
+        "price_monthly": 1960,
+        "staff_limit": 39,
+        "features": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "is_contact_only": true,
+        "is_popular": true
+      },
+      {
+        "id": 1028,
+        "key": "orders",
+        "name": "Startup Lite",
+        "price_monthly": 2330,
+        "staff_limit": 50,
+        "features": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "is_contact_only": false,
+        "is_popular": false
+      },
+      {
+        "id": 1035,
+        "key": "delivery",
+        "name": "Startup Max",
+        "price_monthly": 2700,
+        "staff_limit": 61,
+        "features": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "is_contact_only": true,
+        "is_popular": true
+      },
+      {
+        "id": 1042,
+        "key": "finance",
+        "name": "Growth",
+        "price_monthly": 3070,
+        "staff_limit": 72,
+        "features": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "is_contact_only": true,
+        "is_popular": true
+      },
+      {
+        "id": 1049,
+        "key": "messages",
+        "name": "Enterprise",
+        "price_monthly": 3440,
+        "staff_limit": 83,
+        "features": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "is_contact_only": true,
+        "is_popular": true
+      },
+      {
+        "id": 1056,
+        "key": "orders",
+        "name": "Startup Lite",
+        "price_monthly": 3810,
+        "staff_limit": 94,
+        "features": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "is_contact_only": true,
+        "is_popular": true
+      },
+      {
+        "id": 1063,
+        "key": "delivery",
+        "name": "Startup Max",
+        "price_monthly": 980,
+        "staff_limit": 105,
+        "features": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "is_contact_only": false,
+        "is_popular": false
+      },
+      {
+        "id": 1070,
+        "key": "finance",
+        "name": "Growth",
+        "price_monthly": 1350,
+        "staff_limit": 116,
+        "features": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "is_contact_only": true,
+        "is_popular": true
+      },
+      {
+        "id": 1077,
+        "key": "messages",
+        "name": "Enterprise",
+        "price_monthly": 1720,
+        "staff_limit": 127,
+        "features": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "is_contact_only": true,
+        "is_popular": true
+      }
+    ],
+    "available_numbers": [
+      {
+        "id": 1000,
+        "number": "01700000000",
+        "fee": 60
+      },
+      {
+        "id": 1007,
+        "number": "01700000013",
+        "fee": 80
+      },
+      {
+        "id": 1014,
+        "number": "01700000026",
+        "fee": 120
+      },
+      {
+        "id": 1021,
+        "number": "01700000039",
+        "fee": 130
+      },
+      {
+        "id": 1028,
+        "number": "01700000042",
+        "fee": 150
+      },
+      {
+        "id": 1035,
+        "number": "01700000055",
+        "fee": 60
+      },
+      {
+        "id": 1042,
+        "number": "01700000068",
+        "fee": 80
+      },
+      {
+        "id": 1049,
+        "number": "01700000071",
+        "fee": 120
+      },
+      {
+        "id": 1056,
+        "number": "01700000084",
+        "fee": 130
+      },
+      {
+        "id": 1063,
+        "number": "01700000097",
+        "fee": 150
+      },
+      {
+        "id": 1070,
+        "number": "01700000000",
+        "fee": 60
+      },
+      {
+        "id": 1077,
+        "number": "01700000013",
+        "fee": 80
+      }
+    ],
+    "install_fee": 60,
+    "shared_number": "09612000001",
+    "staff": [
+      {
+        "id": 1000,
+        "user_id": 1003,
+        "name": "Rahim Uddin",
+        "phone": "01700000000"
+      },
+      {
+        "id": 1007,
+        "user_id": 1010,
+        "name": "Fatema Begum",
+        "phone": "01700000013"
+      },
+      {
+        "id": 1014,
+        "user_id": 1017,
+        "name": "Karim Hossain",
+        "phone": "01700000026"
+      },
+      {
+        "id": 1021,
+        "user_id": 1024,
+        "name": "Nasrin Akter",
+        "phone": "01700000039"
+      },
+      {
+        "id": 1028,
+        "user_id": 1031,
+        "name": "Tanvir Hasan",
+        "phone": "01700000042"
+      },
+      {
+        "id": 1035,
+        "user_id": 1038,
+        "name": "Sharmin Sultana",
+        "phone": "01700000055"
+      },
+      {
+        "id": 1042,
+        "user_id": 1045,
+        "name": "Arif Chowdhury",
+        "phone": "01700000068"
+      },
+      {
+        "id": 1049,
+        "user_id": 1052,
+        "name": "Mim Akter",
+        "phone": "01700000071"
+      },
+      {
+        "id": 1056,
+        "user_id": 1059,
+        "name": "Sakib Rahman",
+        "phone": "01700000084"
+      },
+      {
+        "id": 1063,
+        "user_id": 1066,
+        "name": "Rupa Das",
+        "phone": "01700000097"
+      },
+      {
+        "id": 1070,
+        "user_id": 1073,
+        "name": "Imran Hossain",
+        "phone": "01700000000"
+      },
+      {
+        "id": 1077,
+        "user_id": 1080,
+        "name": "Jannat Ferdous",
+        "phone": "01700000013"
+      }
+    ],
+    "hrm_candidates": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "role": "admin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "role": "manager"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "role": "staff"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "role": "accountant"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "role": "admin"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "role": "manager"
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "role": "staff"
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "role": "accountant"
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "role": "admin"
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "role": "manager"
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "role": "staff"
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "role": "accountant"
+      }
+    ],
+    "minute_packs": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "amount": 850,
+        "minutes": 480,
+        "is_featured": true
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "amount": 1220,
+        "minutes": 457,
+        "is_featured": true
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "amount": 1590,
+        "minutes": 434,
+        "is_featured": true
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "amount": 1960,
+        "minutes": 411,
+        "is_featured": true
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "amount": 2330,
+        "minutes": 388,
+        "is_featured": false
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "amount": 2700,
+        "minutes": 365,
+        "is_featured": true
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "amount": 3070,
+        "minutes": 342,
+        "is_featured": true
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "amount": 3440,
+        "minutes": 319,
+        "is_featured": true
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "amount": 3810,
+        "minutes": 296,
+        "is_featured": true
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "amount": 980,
+        "minutes": 273,
+        "is_featured": false
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "amount": 1350,
+        "minutes": 250,
+        "is_featured": true
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "amount": 1720,
+        "minutes": 227,
+        "is_featured": true
+      }
+    ],
+    "rate": 62.5,
+    "pending_payments": [
+      {
+        "package": "Growth",
+        "number": "01700000000",
+        "minutes": 480
+      },
+      {
+        "package": "Startup Max",
+        "number": "01700000013",
+        "minutes": 457
+      },
+      {
+        "package": "Enterprise",
+        "number": "01700000026",
+        "minutes": 434
+      },
+      {
+        "package": "Startup Lite",
+        "number": "01700000039",
+        "minutes": 411
+      },
+      {
+        "package": "Growth",
+        "number": "01700000042",
+        "minutes": 388
+      },
+      {
+        "package": "Startup Max",
+        "number": "01700000055",
+        "minutes": 365
+      },
+      {
+        "package": "Enterprise",
+        "number": "01700000068",
+        "minutes": 342
+      },
+      {
+        "package": "Startup Lite",
+        "number": "01700000071",
+        "minutes": 319
+      },
+      {
+        "package": "Growth",
+        "number": "01700000084",
+        "minutes": 296
+      },
+      {
+        "package": "Startup Max",
+        "number": "01700000097",
+        "minutes": 273
+      },
+      {
+        "package": "Enterprise",
+        "number": "01700000000",
+        "minutes": 250
+      },
+      {
+        "package": "Startup Lite",
+        "number": "01700000013",
+        "minutes": 227
+      }
+    ],
+    "rejected_payments": [
+      {
+        "package": "Growth",
+        "number": "01700000000",
+        "minutes": 480
+      },
+      {
+        "package": "Startup Max",
+        "number": "01700000013",
+        "minutes": 457
+      },
+      {
+        "package": "Enterprise",
+        "number": "01700000026",
+        "minutes": 434
+      },
+      {
+        "package": "Startup Lite",
+        "number": "01700000039",
+        "minutes": 411
+      },
+      {
+        "package": "Growth",
+        "number": "01700000042",
+        "minutes": 388
+      },
+      {
+        "package": "Startup Max",
+        "number": "01700000055",
+        "minutes": 365
+      },
+      {
+        "package": "Enterprise",
+        "number": "01700000068",
+        "minutes": 342
+      },
+      {
+        "package": "Startup Lite",
+        "number": "01700000071",
+        "minutes": 319
+      },
+      {
+        "package": "Growth",
+        "number": "01700000084",
+        "minutes": 296
+      },
+      {
+        "package": "Startup Max",
+        "number": "01700000097",
+        "minutes": 273
+      },
+      {
+        "package": "Enterprise",
+        "number": "01700000000",
+        "minutes": 250
+      },
+      {
+        "package": "Startup Lite",
+        "number": "01700000013",
+        "minutes": 227
+      }
+    ],
+    "just_done": true
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "Customers/Index": {
+    "customers": [
+      {
+        "orders": 6,
+        "delivered": 14,
+        "success_rate": 58.4,
+        "spent": 18450,
+        "last_order": "2026-12-17T10:00:00+06:00",
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "blacklisted": false,
+        "address": "House 12, Road 3, Mirpur 10, Dhaka",
+        "district": "Dhaka",
+        "phone": "01700000000"
+      },
+      {
+        "orders": 17,
+        "delivered": 27,
+        "success_rate": 67.4,
+        "spent": 23200,
+        "last_order": "2026-12-16T11:13:00+06:00",
+        "id": 1007,
+        "name": "Fatema Begum",
+        "blacklisted": false,
+        "address": "House 13, Road 4, Uttara Sector 7, Chattogram",
+        "district": "Chattogram",
+        "phone": "01700000013"
+      },
+      {
+        "orders": 28,
+        "delivered": 40,
+        "success_rate": 76.4,
+        "spent": 27950,
+        "last_order": "2026-12-15T12:26:00+06:00",
+        "id": 1014,
+        "name": "Karim Hossain",
+        "blacklisted": false,
+        "address": "House 14, Road 5, Dhanmondi 27, Khulna",
+        "district": "Khulna",
+        "phone": "01700000026"
+      },
+      {
+        "orders": 39,
+        "delivered": 53,
+        "success_rate": 85.4,
+        "spent": 32700,
+        "last_order": "2026-12-14T13:39:00+06:00",
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "blacklisted": false,
+        "address": "House 15, Road 6, Mohammadpur, Rajshahi",
+        "district": "Rajshahi",
+        "phone": "01700000039"
+      },
+      {
+        "orders": 50,
+        "delivered": 66,
+        "success_rate": 94.4,
+        "spent": 37450,
+        "last_order": "2026-12-13T14:52:00+06:00",
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "blacklisted": false,
+        "address": "House 16, Road 7, Badda, Sylhet",
+        "district": "Sylhet",
+        "phone": "01700000042"
+      },
+      {
+        "orders": 61,
+        "delivered": 79,
+        "success_rate": 65.4,
+        "spent": 42200,
+        "last_order": "2026-12-12T15:05:00+06:00",
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "blacklisted": false,
+        "address": "House 17, Road 8, Agrabad, Barishal",
+        "district": "Barishal",
+        "phone": "01700000055"
+      },
+      {
+        "orders": 72,
+        "delivered": 92,
+        "success_rate": 74.4,
+        "spent": 46950,
+        "last_order": "2026-12-11T16:18:00+06:00",
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "blacklisted": false,
+        "address": "House 18, Road 9, Sonadanga, Rangpur",
+        "district": "Rangpur",
+        "phone": "01700000068"
+      },
+      {
+        "orders": 83,
+        "delivered": 105,
+        "success_rate": 83.4,
+        "spent": 51700,
+        "last_order": "2026-12-10T17:31:00+06:00",
+        "id": 1049,
+        "name": "Mim Akter",
+        "blacklisted": false,
+        "address": "House 19, Road 10, Shaheb Bazar, Cumilla",
+        "district": "Cumilla",
+        "phone": "01700000071"
+      },
+      {
+        "orders": 94,
+        "delivered": 118,
+        "success_rate": 92.4,
+        "spent": 56450,
+        "last_order": "2026-12-09T18:44:00+06:00",
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "blacklisted": false,
+        "address": "House 20, Road 11, Zindabazar, Narayanganj",
+        "district": "Narayanganj",
+        "phone": "01700000084"
+      },
+      {
+        "orders": 105,
+        "delivered": 131,
+        "success_rate": 63.4,
+        "spent": 18450,
+        "last_order": "2026-12-08T19:57:00+06:00",
+        "id": 1063,
+        "name": "Rupa Das",
+        "blacklisted": false,
+        "address": "House 21, Road 3, Nathullabad, Gazipur",
+        "district": "Gazipur",
+        "phone": "01700000097"
+      },
+      {
+        "orders": 116,
+        "delivered": 144,
+        "success_rate": 72.4,
+        "spent": 23200,
+        "last_order": "2026-12-07T10:10:00+06:00",
+        "id": 1070,
+        "name": "Imran Hossain",
+        "blacklisted": false,
+        "address": "House 22, Road 4, Dhap, Mymensingh",
+        "district": "Mymensingh",
+        "phone": "01700000000"
+      },
+      {
+        "orders": 127,
+        "delivered": 157,
+        "success_rate": 81.4,
+        "spent": 27950,
+        "last_order": "2026-12-06T11:23:00+06:00",
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "blacklisted": false,
+        "address": "House 23, Road 5, Kandirpar, Bogura",
+        "district": "Bogura",
+        "phone": "01700000013"
+      }
+    ],
+    "q": "",
+    "stats": {
+      "total": 96400,
+      "aov": 96400,
+      "clv": 6
+    }
+  },
+  "Customers/Show": {
+    "customer": {
+      "name": "Rahim Uddin",
+      "address": "House 12, Road 3, Mirpur 10, Dhaka",
+      "district": "Dhaka",
+      "area": "Mirpur 10",
+      "email": "seller1@example.com",
+      "id": 1000,
+      "blacklisted": false,
+      "orders": 6,
+      "delivered": 14,
+      "success_rate": 58.4,
+      "spent": 18450,
+      "since": "17 Dec 2026",
+      "last_order": "2026-12-17T10:00:00+06:00",
+      "phone": "01700000000"
+    },
+    "orders": [
+      {
+        "id": 1000,
+        "invoice": "INV-26000",
+        "status": "Pending",
+        "total": 850,
+        "date": "2026-12-17"
+      },
+      {
+        "id": 1007,
+        "invoice": "INV-26017",
+        "status": "Processing",
+        "total": 1220,
+        "date": "2026-12-16"
+      },
+      {
+        "id": 1014,
+        "invoice": "INV-26034",
+        "status": "Shipped",
+        "total": 1590,
+        "date": "2026-12-15"
+      },
+      {
+        "id": 1021,
+        "invoice": "INV-26051",
+        "status": "Delivered",
+        "total": 1960,
+        "date": "2026-12-14"
+      },
+      {
+        "id": 1028,
+        "invoice": "INV-26068",
+        "status": "Delivered",
+        "total": 2330,
+        "date": "2026-12-13"
+      },
+      {
+        "id": 1035,
+        "invoice": "INV-26085",
+        "status": "Processing",
+        "total": 2700,
+        "date": "2026-12-12"
+      },
+      {
+        "id": 1042,
+        "invoice": "INV-26102",
+        "status": "Shipped",
+        "total": 3070,
+        "date": "2026-12-11"
+      },
+      {
+        "id": 1049,
+        "invoice": "INV-26119",
+        "status": "Pending",
+        "total": 3440,
+        "date": "2026-12-10"
+      },
+      {
+        "id": 1056,
+        "invoice": "INV-26136",
+        "status": "Delivered",
+        "total": 3810,
+        "date": "2026-12-09"
+      },
+      {
+        "id": 1063,
+        "invoice": "INV-26153",
+        "status": "Returned",
+        "total": 980,
+        "date": "2026-12-08"
+      },
+      {
+        "id": 1070,
+        "invoice": "INV-26170",
+        "status": "Cancelled",
+        "total": 1350,
+        "date": "2026-12-07"
+      },
+      {
+        "id": 1077,
+        "invoice": "INV-26187",
+        "status": "Delivered",
+        "total": 1720,
+        "date": "2026-12-06"
+      },
+      {
+        "id": 1084,
+        "invoice": "INV-26204",
+        "status": "Pending",
+        "total": 2090,
+        "date": "2026-12-05"
+      },
+      {
+        "id": 1091,
+        "invoice": "INV-26221",
+        "status": "Processing",
+        "total": 2460,
+        "date": "2026-12-04"
+      }
+    ],
+    "ordersTotal": 850
+  },
+  "Customers/Upload": {
+    "history": [
+      {
+        "id": 1000,
+        "file": "customers-december.csv",
+        "imported": 8,
+        "skipped": 8,
+        "status": "Pending",
+        "date": "2026-12-17"
+      },
+      {
+        "id": 1007,
+        "file": "courier-invoice-pathao.xlsx",
+        "imported": 25,
+        "skipped": 25,
+        "status": "Processing",
+        "date": "2026-12-16"
+      },
+      {
+        "id": 1014,
+        "file": "old-customer-list.csv",
+        "imported": 42,
+        "skipped": 42,
+        "status": "Shipped",
+        "date": "2026-12-15"
+      },
+      {
+        "id": 1021,
+        "file": "customers-december.csv",
+        "imported": 59,
+        "skipped": 59,
+        "status": "Delivered",
+        "date": "2026-12-14"
+      },
+      {
+        "id": 1028,
+        "file": "courier-invoice-pathao.xlsx",
+        "imported": 76,
+        "skipped": 76,
+        "status": "Delivered",
+        "date": "2026-12-13"
+      },
+      {
+        "id": 1035,
+        "file": "old-customer-list.csv",
+        "imported": 93,
+        "skipped": 93,
+        "status": "Processing",
+        "date": "2026-12-12"
+      },
+      {
+        "id": 1042,
+        "file": "customers-december.csv",
+        "imported": 110,
+        "skipped": 110,
+        "status": "Shipped",
+        "date": "2026-12-11"
+      },
+      {
+        "id": 1049,
+        "file": "courier-invoice-pathao.xlsx",
+        "imported": 127,
+        "skipped": 127,
+        "status": "Pending",
+        "date": "2026-12-10"
+      },
+      {
+        "id": 1056,
+        "file": "old-customer-list.csv",
+        "imported": 144,
+        "skipped": 144,
+        "status": "Delivered",
+        "date": "2026-12-09"
+      },
+      {
+        "id": 1063,
+        "file": "customers-december.csv",
+        "imported": 161,
+        "skipped": 161,
+        "status": "Returned",
+        "date": "2026-12-08"
+      },
+      {
+        "id": 1070,
+        "file": "courier-invoice-pathao.xlsx",
+        "imported": 178,
+        "skipped": 178,
+        "status": "Cancelled",
+        "date": "2026-12-07"
+      },
+      {
+        "id": 1077,
+        "file": "old-customer-list.csv",
+        "imported": 195,
+        "skipped": 195,
+        "status": "Delivered",
+        "date": "2026-12-06"
+      },
+      {
+        "id": 1084,
+        "file": "customers-december.csv",
+        "imported": 212,
+        "skipped": 212,
+        "status": "Pending",
+        "date": "2026-12-05"
+      },
+      {
+        "id": 1091,
+        "file": "courier-invoice-pathao.xlsx",
+        "imported": 229,
+        "skipped": 229,
+        "status": "Processing",
+        "date": "2026-12-04"
+      }
+    ]
+  }
+}

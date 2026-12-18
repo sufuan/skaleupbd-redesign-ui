@@ -1,0 +1,526 @@
+{
+  "Reports/Call": {
+    "preset": "month",
+    "kpis": {
+      "total": 1842,
+      "answered_pct": 71,
+      "orders": 1126,
+      "avg": "2 min 14 sec"
+    },
+    "best_slot": "4 PM - 6 PM"
+  },
+  "Reports/Courier": {
+    "preset": "month",
+    "word": "This month",
+    "courier": "Pathao",
+    "sent": 14,
+    "delivered_pct": 58.4,
+    "return_pct": 58.4,
+    "avg_days": 6,
+    "rows": [
+      {
+        "courier": "Pathao",
+        "sent": 14,
+        "delivered_pct": 58.4,
+        "return_pct": 58.4,
+        "avg_days": 6
+      },
+      {
+        "courier": "Steadfast",
+        "sent": 27,
+        "delivered_pct": 67.4,
+        "return_pct": 67.4,
+        "avg_days": 17
+      },
+      {
+        "courier": "Paperfly",
+        "sent": 40,
+        "delivered_pct": 76.4,
+        "return_pct": 76.4,
+        "avg_days": 28
+      },
+      {
+        "courier": "Carrybee",
+        "sent": 53,
+        "delivered_pct": 85.4,
+        "return_pct": 85.4,
+        "avg_days": 39
+      },
+      {
+        "courier": "Pathao",
+        "sent": 66,
+        "delivered_pct": 94.4,
+        "return_pct": 94.4,
+        "avg_days": 50
+      },
+      {
+        "courier": "Steadfast",
+        "sent": 79,
+        "delivered_pct": 65.4,
+        "return_pct": 65.4,
+        "avg_days": 61
+      },
+      {
+        "courier": "Paperfly",
+        "sent": 92,
+        "delivered_pct": 74.4,
+        "return_pct": 74.4,
+        "avg_days": 72
+      },
+      {
+        "courier": "Carrybee",
+        "sent": 105,
+        "delivered_pct": 83.4,
+        "return_pct": 83.4,
+        "avg_days": 83
+      },
+      {
+        "courier": "Pathao",
+        "sent": 118,
+        "delivered_pct": 92.4,
+        "return_pct": 92.4,
+        "avg_days": 94
+      },
+      {
+        "courier": "Steadfast",
+        "sent": 131,
+        "delivered_pct": 63.4,
+        "return_pct": 63.4,
+        "avg_days": 105
+      },
+      {
+        "courier": "Paperfly",
+        "sent": 144,
+        "delivered_pct": 72.4,
+        "return_pct": 72.4,
+        "avg_days": 116
+      },
+      {
+        "courier": "Carrybee",
+        "sent": 157,
+        "delivered_pct": 81.4,
+        "return_pct": 81.4,
+        "avg_days": 127
+      }
+    ],
+    "best": "Pathao"
+  },
+  "Reports/Customer": {
+    "preset": "month",
+    "kpis": {
+      "total": 96400,
+      "new": 8,
+      "repeat_pct": 58.4,
+      "avg_value": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "name": "Rahim Uddin",
+        "orders": 6,
+        "spent": 18450
+      },
+      {
+        "name": "Fatema Begum",
+        "orders": 17,
+        "spent": 23200
+      },
+      {
+        "name": "Karim Hossain",
+        "orders": 28,
+        "spent": 27950
+      },
+      {
+        "name": "Nasrin Akter",
+        "orders": 39,
+        "spent": 32700
+      },
+      {
+        "name": "Tanvir Hasan",
+        "orders": 50,
+        "spent": 37450
+      },
+      {
+        "name": "Sharmin Sultana",
+        "orders": 61,
+        "spent": 42200
+      },
+      {
+        "name": "Arif Chowdhury",
+        "orders": 72,
+        "spent": 46950
+      },
+      {
+        "name": "Mim Akter",
+        "orders": 83,
+        "spent": 51700
+      },
+      {
+        "name": "Sakib Rahman",
+        "orders": 94,
+        "spent": 56450
+      },
+      {
+        "name": "Rupa Das",
+        "orders": 105,
+        "spent": 18450
+      },
+      {
+        "name": "Imran Hossain",
+        "orders": 116,
+        "spent": 23200
+      },
+      {
+        "name": "Jannat Ferdous",
+        "orders": 127,
+        "spent": 27950
+      }
+    ]
+  },
+  "Reports/Employee": {
+    "preset": "month",
+    "name": "Rahim Uddin",
+    "processed": 14,
+    "delivered_pct": 58.4,
+    "return_pct": 58.4,
+    "rows": [
+      {
+        "name": "Rahim Uddin",
+        "processed": 14,
+        "delivered_pct": 58.4,
+        "return_pct": 58.4
+      },
+      {
+        "name": "Fatema Begum",
+        "processed": 27,
+        "delivered_pct": 67.4,
+        "return_pct": 67.4
+      },
+      {
+        "name": "Karim Hossain",
+        "processed": 40,
+        "delivered_pct": 76.4,
+        "return_pct": 76.4
+      },
+      {
+        "name": "Nasrin Akter",
+        "processed": 53,
+        "delivered_pct": 85.4,
+        "return_pct": 85.4
+      },
+      {
+        "name": "Tanvir Hasan",
+        "processed": 66,
+        "delivered_pct": 94.4,
+        "return_pct": 94.4
+      },
+      {
+        "name": "Sharmin Sultana",
+        "processed": 79,
+        "delivered_pct": 65.4,
+        "return_pct": 65.4
+      },
+      {
+        "name": "Arif Chowdhury",
+        "processed": 92,
+        "delivered_pct": 74.4,
+        "return_pct": 74.4
+      },
+      {
+        "name": "Mim Akter",
+        "processed": 105,
+        "delivered_pct": 83.4,
+        "return_pct": 83.4
+      },
+      {
+        "name": "Sakib Rahman",
+        "processed": 118,
+        "delivered_pct": 92.4,
+        "return_pct": 92.4
+      },
+      {
+        "name": "Rupa Das",
+        "processed": 131,
+        "delivered_pct": 63.4,
+        "return_pct": 63.4
+      },
+      {
+        "name": "Imran Hossain",
+        "processed": 144,
+        "delivered_pct": 72.4,
+        "return_pct": 72.4
+      },
+      {
+        "name": "Jannat Ferdous",
+        "processed": 157,
+        "delivered_pct": 81.4,
+        "return_pct": 81.4
+      }
+    ]
+  },
+  "Reports/Limits": {},
+  "Reports/Order": {
+    "preset": "month",
+    "source": "Facebook",
+    "orders": 6,
+    "delivered_pct": 58.4,
+    "returned_pct": 58.4,
+    "sales": 486250,
+    "kpis": {
+      "total": 96400,
+      "delivered_pct": 58.4,
+      "returned_pct": 58.4,
+      "cancelled_pct": 58.4
+    },
+    "rows": [
+      {
+        "source": "Facebook",
+        "orders": 6,
+        "delivered_pct": 58.4,
+        "returned_pct": 58.4,
+        "sales": 486250
+      },
+      {
+        "source": "Website",
+        "orders": 17,
+        "delivered_pct": 67.4,
+        "returned_pct": 67.4,
+        "sales": 467500
+      },
+      {
+        "source": "WhatsApp",
+        "orders": 28,
+        "delivered_pct": 76.4,
+        "returned_pct": 76.4,
+        "sales": 448750
+      },
+      {
+        "source": "Manual",
+        "orders": 39,
+        "delivered_pct": 85.4,
+        "returned_pct": 85.4,
+        "sales": 430000
+      },
+      {
+        "source": "Facebook",
+        "orders": 50,
+        "delivered_pct": 94.4,
+        "returned_pct": 94.4,
+        "sales": 411250
+      },
+      {
+        "source": "Website",
+        "orders": 61,
+        "delivered_pct": 65.4,
+        "returned_pct": 65.4,
+        "sales": 392500
+      },
+      {
+        "source": "POS",
+        "orders": 72,
+        "delivered_pct": 74.4,
+        "returned_pct": 74.4,
+        "sales": 373750
+      },
+      {
+        "source": "Messenger",
+        "orders": 83,
+        "delivered_pct": 83.4,
+        "returned_pct": 83.4,
+        "sales": 355000
+      },
+      {
+        "source": "Facebook",
+        "orders": 94,
+        "delivered_pct": 92.4,
+        "returned_pct": 92.4,
+        "sales": 336250
+      },
+      {
+        "source": "Website",
+        "orders": 105,
+        "delivered_pct": 63.4,
+        "returned_pct": 63.4,
+        "sales": 317500
+      },
+      {
+        "source": "WhatsApp",
+        "orders": 116,
+        "delivered_pct": 72.4,
+        "returned_pct": 72.4,
+        "sales": 298750
+      },
+      {
+        "source": "Manual",
+        "orders": 127,
+        "delivered_pct": 81.4,
+        "returned_pct": 81.4,
+        "sales": 280000
+      }
+    ]
+  },
+  "Reports/Pl": {
+    "preset": "month",
+    "kpis": {
+      "sales": 1286450,
+      "profit": 312480,
+      "margin": 24,
+      "per_order": 409
+    },
+    "rows": [
+      {
+        "label": "Total sales",
+        "amount": 1286450
+      },
+      {
+        "label": "Other income",
+        "amount": 18400
+      },
+      {
+        "label": "Product cost",
+        "amount": -742300
+      },
+      {
+        "label": "Delivery cost",
+        "amount": -58620
+      },
+      {
+        "label": "Ad cost",
+        "amount": -96450
+      },
+      {
+        "label": "Other expenses (rent, packaging, SMS)",
+        "amount": -78200
+      },
+      {
+        "label": "Return loss",
+        "amount": -16800
+      },
+      {
+        "label": "Net profit",
+        "amount": 312480,
+        "total": true
+      }
+    ],
+    "estimate_enabled": true,
+    "estimate": {
+      "orders": 6,
+      "rate": 62.5,
+      "amount": 850
+    }
+  },
+  "Reports/Product": {
+    "preset": "month",
+    "rows": [
+      {
+        "product": "Cotton Three Piece - Maroon",
+        "qty": 4,
+        "revenue": 486250,
+        "profit": 486250,
+        "margin": 62.5
+      },
+      {
+        "product": "Men's Panjabi - White",
+        "qty": 13,
+        "revenue": 467500,
+        "profit": 467500,
+        "margin": 69.5
+      },
+      {
+        "product": "Women's Kurti - Floral",
+        "qty": 22,
+        "revenue": 448750,
+        "profit": 448750,
+        "margin": 76.5
+      },
+      {
+        "product": "Denim Pant - Slim Fit",
+        "qty": 31,
+        "revenue": 430000,
+        "profit": 430000,
+        "margin": 83.5
+      },
+      {
+        "product": "Saree - Jamdani Style",
+        "qty": 40,
+        "revenue": 411250,
+        "profit": 411250,
+        "margin": 90.5
+      },
+      {
+        "product": "Kids T-Shirt Pack of 3",
+        "qty": 49,
+        "revenue": 392500,
+        "profit": 392500,
+        "margin": 63.5
+      },
+      {
+        "product": "Hoodie - Winter Edition",
+        "qty": 58,
+        "revenue": 373750,
+        "profit": 373750,
+        "margin": 70.5
+      },
+      {
+        "product": "Leather Sandal",
+        "qty": 67,
+        "revenue": 355000,
+        "profit": 355000,
+        "margin": 77.5
+      },
+      {
+        "product": "Premium Polo Shirt",
+        "qty": 76,
+        "revenue": 336250,
+        "profit": 336250,
+        "margin": 84.5
+      },
+      {
+        "product": "Abaya - Black",
+        "qty": 85,
+        "revenue": 317500,
+        "profit": 317500,
+        "margin": 91.5
+      },
+      {
+        "product": "Linen Shirt - Sky Blue",
+        "qty": 94,
+        "revenue": 298750,
+        "profit": 298750,
+        "margin": 64.5
+      },
+      {
+        "product": "Georgette Hijab",
+        "qty": 103,
+        "revenue": 280000,
+        "profit": 280000,
+        "margin": 71.5
+      }
+    ],
+    "worst": "Sample"
+  }
+}

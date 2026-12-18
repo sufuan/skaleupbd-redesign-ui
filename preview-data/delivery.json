@@ -1,0 +1,2517 @@
+{
+  "Delivery/InvoiceUpload": {
+    "methods": [
+      {
+        "id": 1000,
+        "label": "New order received",
+        "class": "Sample"
+      },
+      {
+        "id": 1007,
+        "label": "Delivery update",
+        "class": "Regular"
+      },
+      {
+        "id": 1014,
+        "label": "Low stock alert",
+        "class": "Standard"
+      },
+      {
+        "id": 1021,
+        "label": "Points top-up approved",
+        "class": "General"
+      },
+      {
+        "id": 1028,
+        "label": "Missed call",
+        "class": "Sample"
+      },
+      {
+        "id": 1035,
+        "label": "Courier payment received",
+        "class": "Regular"
+      },
+      {
+        "id": 1042,
+        "label": "New order received",
+        "class": "Standard"
+      },
+      {
+        "id": 1049,
+        "label": "Delivery update",
+        "class": "General"
+      },
+      {
+        "id": 1056,
+        "label": "Low stock alert",
+        "class": "Sample"
+      },
+      {
+        "id": 1063,
+        "label": "Points top-up approved",
+        "class": "Regular"
+      },
+      {
+        "id": 1070,
+        "label": "Missed call",
+        "class": "Standard"
+      },
+      {
+        "id": 1077,
+        "label": "Courier payment received",
+        "class": "General"
+      }
+    ],
+    "history": [
+      {
+        "id": 1000,
+        "courier": "Pathao",
+        "payment_id": 1003,
+        "amount": 850,
+        "method": "bKash",
+        "reference": "INV-26000",
+        "source": "Facebook",
+        "status_label": "Answered",
+        "date": "2026-12-17",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1007,
+        "courier": "Steadfast",
+        "payment_id": 1010,
+        "amount": 1220,
+        "method": "Nagad",
+        "reference": "INV-26017",
+        "source": "Website",
+        "status_label": "Confirmed",
+        "date": "2026-12-16",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1014,
+        "courier": "Paperfly",
+        "payment_id": 1017,
+        "amount": 1590,
+        "method": "Cash on Delivery",
+        "reference": "INV-26034",
+        "source": "WhatsApp",
+        "status_label": "No Answer",
+        "date": "2026-12-15",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1021,
+        "courier": "Carrybee",
+        "payment_id": 1024,
+        "amount": 1960,
+        "method": "Bank Transfer",
+        "reference": "INV-26051",
+        "source": "Manual",
+        "status_label": "Delivered",
+        "date": "2026-12-14",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1028,
+        "courier": "Pathao",
+        "payment_id": 1031,
+        "amount": 2330,
+        "method": "bKash",
+        "reference": "INV-26068",
+        "source": "Facebook",
+        "status_label": "Answered",
+        "date": "2026-12-13",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1035,
+        "courier": "Steadfast",
+        "payment_id": 1038,
+        "amount": 2700,
+        "method": "Nagad",
+        "reference": "INV-26085",
+        "source": "Website",
+        "status_label": "Confirmed",
+        "date": "2026-12-12",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1042,
+        "courier": "Paperfly",
+        "payment_id": 1045,
+        "amount": 3070,
+        "method": "Cash on Delivery",
+        "reference": "INV-26102",
+        "source": "POS",
+        "status_label": "No Answer",
+        "date": "2026-12-11",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1049,
+        "courier": "Carrybee",
+        "payment_id": 1052,
+        "amount": 3440,
+        "method": "Bank Transfer",
+        "reference": "INV-26119",
+        "source": "Messenger",
+        "status_label": "Delivered",
+        "date": "2026-12-10",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1056,
+        "courier": "Pathao",
+        "payment_id": 1059,
+        "amount": 3810,
+        "method": "bKash",
+        "reference": "INV-26136",
+        "source": "Facebook",
+        "status_label": "Answered",
+        "date": "2026-12-09",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1063,
+        "courier": "Steadfast",
+        "payment_id": 1066,
+        "amount": 980,
+        "method": "Nagad",
+        "reference": "INV-26153",
+        "source": "Website",
+        "status_label": "Confirmed",
+        "date": "2026-12-08",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1070,
+        "courier": "Paperfly",
+        "payment_id": 1073,
+        "amount": 1350,
+        "method": "Cash on Delivery",
+        "reference": "INV-26170",
+        "source": "WhatsApp",
+        "status_label": "No Answer",
+        "date": "2026-12-07",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1077,
+        "courier": "Carrybee",
+        "payment_id": 1080,
+        "amount": 1720,
+        "method": "Bank Transfer",
+        "reference": "INV-26187",
+        "source": "Manual",
+        "status_label": "Delivered",
+        "date": "2026-12-06",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1084,
+        "courier": "Pathao",
+        "payment_id": 1087,
+        "amount": 2090,
+        "method": "bKash",
+        "reference": "INV-26204",
+        "source": "Facebook",
+        "status_label": "Answered",
+        "date": "2026-12-05",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      },
+      {
+        "id": 1091,
+        "courier": "Steadfast",
+        "payment_id": 1094,
+        "amount": 2460,
+        "method": "Nagad",
+        "reference": "INV-26221",
+        "source": "Website",
+        "status_label": "Confirmed",
+        "date": "2026-12-04",
+        "parcels": [
+          {
+            "invoice": "INV-26000",
+            "amount": 850,
+            "allocation_id": 1003,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26017",
+            "amount": 1220,
+            "allocation_id": 1010,
+            "disputed": false
+          },
+          {
+            "invoice": "INV-26034",
+            "amount": 1590,
+            "allocation_id": 1017,
+            "disputed": false
+          }
+        ]
+      }
+    ],
+    "payments": [
+      {
+        "id": 1000,
+        "courier": "Pathao",
+        "amount": 850,
+        "date": "2026-12-17",
+        "reference": "INV-26000",
+        "deposit_account": 6,
+        "status": "Approved"
+      },
+      {
+        "id": 1007,
+        "courier": "Steadfast",
+        "amount": 1220,
+        "date": "2026-12-16",
+        "reference": "INV-26017",
+        "deposit_account": 17,
+        "status": "Pending"
+      },
+      {
+        "id": 1014,
+        "courier": "Paperfly",
+        "amount": 1590,
+        "date": "2026-12-15",
+        "reference": "INV-26034",
+        "deposit_account": 28,
+        "status": "Approved"
+      },
+      {
+        "id": 1021,
+        "courier": "Carrybee",
+        "amount": 1960,
+        "date": "2026-12-14",
+        "reference": "INV-26051",
+        "deposit_account": 39,
+        "status": "Approved"
+      },
+      {
+        "id": 1028,
+        "courier": "Pathao",
+        "amount": 2330,
+        "date": "2026-12-13",
+        "reference": "INV-26068",
+        "deposit_account": 50,
+        "status": "Pending"
+      },
+      {
+        "id": 1035,
+        "courier": "Steadfast",
+        "amount": 2700,
+        "date": "2026-12-12",
+        "reference": "INV-26085",
+        "deposit_account": 61,
+        "status": "Approved"
+      },
+      {
+        "id": 1042,
+        "courier": "Paperfly",
+        "amount": 3070,
+        "date": "2026-12-11",
+        "reference": "INV-26102",
+        "deposit_account": 72,
+        "status": "Pending"
+      },
+      {
+        "id": 1049,
+        "courier": "Carrybee",
+        "amount": 3440,
+        "date": "2026-12-10",
+        "reference": "INV-26119",
+        "deposit_account": 83,
+        "status": "Approved"
+      },
+      {
+        "id": 1056,
+        "courier": "Pathao",
+        "amount": 3810,
+        "date": "2026-12-09",
+        "reference": "INV-26136",
+        "deposit_account": 94,
+        "status": "Approved"
+      },
+      {
+        "id": 1063,
+        "courier": "Steadfast",
+        "amount": 980,
+        "date": "2026-12-08",
+        "reference": "INV-26153",
+        "deposit_account": 105,
+        "status": "Pending"
+      },
+      {
+        "id": 1070,
+        "courier": "Paperfly",
+        "amount": 1350,
+        "date": "2026-12-07",
+        "reference": "INV-26170",
+        "deposit_account": 116,
+        "status": "Approved"
+      },
+      {
+        "id": 1077,
+        "courier": "Carrybee",
+        "amount": 1720,
+        "date": "2026-12-06",
+        "reference": "INV-26187",
+        "deposit_account": 127,
+        "status": "Pending"
+      },
+      {
+        "id": 1084,
+        "courier": "Pathao",
+        "amount": 2090,
+        "date": "2026-12-05",
+        "reference": "INV-26204",
+        "deposit_account": 138,
+        "status": "Approved"
+      },
+      {
+        "id": 1091,
+        "courier": "Steadfast",
+        "amount": 2460,
+        "date": "2026-12-04",
+        "reference": "INV-26221",
+        "deposit_account": 149,
+        "status": "Approved"
+      }
+    ],
+    "receivables": [
+      {
+        "invoice": "INV-26000",
+        "unsettled": 18450,
+        "expected": 18450,
+        "courier": "Pathao"
+      },
+      {
+        "invoice": "INV-26017",
+        "unsettled": 23200,
+        "expected": 23200,
+        "courier": "Steadfast"
+      },
+      {
+        "invoice": "INV-26034",
+        "unsettled": 27950,
+        "expected": 27950,
+        "courier": "Paperfly"
+      },
+      {
+        "invoice": "INV-26051",
+        "unsettled": 32700,
+        "expected": 32700,
+        "courier": "Carrybee"
+      },
+      {
+        "invoice": "INV-26068",
+        "unsettled": 37450,
+        "expected": 37450,
+        "courier": "Pathao"
+      },
+      {
+        "invoice": "INV-26085",
+        "unsettled": 42200,
+        "expected": 42200,
+        "courier": "Steadfast"
+      },
+      {
+        "invoice": "INV-26102",
+        "unsettled": 46950,
+        "expected": 46950,
+        "courier": "Paperfly"
+      },
+      {
+        "invoice": "INV-26119",
+        "unsettled": 51700,
+        "expected": 51700,
+        "courier": "Carrybee"
+      },
+      {
+        "invoice": "INV-26136",
+        "unsettled": 56450,
+        "expected": 56450,
+        "courier": "Pathao"
+      },
+      {
+        "invoice": "INV-26153",
+        "unsettled": 18450,
+        "expected": 18450,
+        "courier": "Steadfast"
+      },
+      {
+        "invoice": "INV-26170",
+        "unsettled": 23200,
+        "expected": 23200,
+        "courier": "Paperfly"
+      },
+      {
+        "invoice": "INV-26187",
+        "unsettled": 27950,
+        "expected": 27950,
+        "courier": "Carrybee"
+      }
+    ]
+  },
+  "Delivery/Ledger": {
+    "rows": [
+      {
+        "courier": "Pathao",
+        "class": "Sample",
+        "company": "Pathao",
+        "manual": true,
+        "delivered": 14,
+        "collected": 18450,
+        "settled": 18450,
+        "charges": 60,
+        "still": 18450
+      },
+      {
+        "courier": "Steadfast",
+        "class": "Regular",
+        "company": "Steadfast",
+        "manual": true,
+        "delivered": 27,
+        "collected": 23200,
+        "settled": 23200,
+        "charges": 80,
+        "still": 23200
+      },
+      {
+        "courier": "Paperfly",
+        "class": "Standard",
+        "company": "Paperfly",
+        "manual": true,
+        "delivered": 40,
+        "collected": 27950,
+        "settled": 27950,
+        "charges": 120,
+        "still": 27950
+      },
+      {
+        "courier": "Carrybee",
+        "class": "General",
+        "company": "Carrybee",
+        "manual": true,
+        "delivered": 53,
+        "collected": 32700,
+        "settled": 32700,
+        "charges": 130,
+        "still": 32700
+      },
+      {
+        "courier": "Pathao",
+        "class": "Sample",
+        "company": "Pathao",
+        "manual": false,
+        "delivered": 66,
+        "collected": 37450,
+        "settled": 37450,
+        "charges": 150,
+        "still": 37450
+      },
+      {
+        "courier": "Steadfast",
+        "class": "Regular",
+        "company": "Steadfast",
+        "manual": true,
+        "delivered": 79,
+        "collected": 42200,
+        "settled": 42200,
+        "charges": 60,
+        "still": 42200
+      },
+      {
+        "courier": "Paperfly",
+        "class": "Standard",
+        "company": "Paperfly",
+        "manual": true,
+        "delivered": 92,
+        "collected": 46950,
+        "settled": 46950,
+        "charges": 80,
+        "still": 46950
+      },
+      {
+        "courier": "Carrybee",
+        "class": "General",
+        "company": "Carrybee",
+        "manual": true,
+        "delivered": 105,
+        "collected": 51700,
+        "settled": 51700,
+        "charges": 120,
+        "still": 51700
+      },
+      {
+        "courier": "Pathao",
+        "class": "Sample",
+        "company": "Pathao",
+        "manual": true,
+        "delivered": 118,
+        "collected": 56450,
+        "settled": 56450,
+        "charges": 130,
+        "still": 56450
+      },
+      {
+        "courier": "Steadfast",
+        "class": "Regular",
+        "company": "Steadfast",
+        "manual": false,
+        "delivered": 131,
+        "collected": 18450,
+        "settled": 18450,
+        "charges": 150,
+        "still": 18450
+      },
+      {
+        "courier": "Paperfly",
+        "class": "Standard",
+        "company": "Paperfly",
+        "manual": true,
+        "delivered": 144,
+        "collected": 23200,
+        "settled": 23200,
+        "charges": 60,
+        "still": 23200
+      },
+      {
+        "courier": "Carrybee",
+        "class": "General",
+        "company": "Carrybee",
+        "manual": true,
+        "delivered": 157,
+        "collected": 27950,
+        "settled": 27950,
+        "charges": 80,
+        "still": 27950
+      }
+    ],
+    "total": {
+      "collected": 18450,
+      "settled": 18450,
+      "charges": 60,
+      "still": 18450
+    },
+    "ratecard": [
+      {
+        "id": 1000,
+        "label": "New order received",
+        "class": "Sample",
+        "charge_inside": 60,
+        "charge_outside": 60
+      },
+      {
+        "id": 1007,
+        "label": "Delivery update",
+        "class": "Regular",
+        "charge_inside": 80,
+        "charge_outside": 80
+      },
+      {
+        "id": 1014,
+        "label": "Low stock alert",
+        "class": "Standard",
+        "charge_inside": 120,
+        "charge_outside": 120
+      },
+      {
+        "id": 1021,
+        "label": "Points top-up approved",
+        "class": "General",
+        "charge_inside": 130,
+        "charge_outside": 130
+      },
+      {
+        "id": 1028,
+        "label": "Missed call",
+        "class": "Sample",
+        "charge_inside": 150,
+        "charge_outside": 150
+      },
+      {
+        "id": 1035,
+        "label": "Courier payment received",
+        "class": "Regular",
+        "charge_inside": 60,
+        "charge_outside": 60
+      },
+      {
+        "id": 1042,
+        "label": "New order received",
+        "class": "Standard",
+        "charge_inside": 80,
+        "charge_outside": 80
+      },
+      {
+        "id": 1049,
+        "label": "Delivery update",
+        "class": "General",
+        "charge_inside": 120,
+        "charge_outside": 120
+      },
+      {
+        "id": 1056,
+        "label": "Low stock alert",
+        "class": "Sample",
+        "charge_inside": 130,
+        "charge_outside": 130
+      },
+      {
+        "id": 1063,
+        "label": "Points top-up approved",
+        "class": "Regular",
+        "charge_inside": 150,
+        "charge_outside": 150
+      },
+      {
+        "id": 1070,
+        "label": "Missed call",
+        "class": "Standard",
+        "charge_inside": 60,
+        "charge_outside": 60
+      },
+      {
+        "id": 1077,
+        "label": "Courier payment received",
+        "class": "General",
+        "charge_inside": 80,
+        "charge_outside": 80
+      }
+    ],
+    "receivables": [
+      {
+        "courier": "Pathao",
+        "expected": 18450,
+        "settled": 18450,
+        "invoice": "INV-26000",
+        "cod": 850,
+        "committed_charge": 60,
+        "difference": 18450,
+        "bucket": "0-3 days"
+      },
+      {
+        "courier": "Steadfast",
+        "expected": 23200,
+        "settled": 23200,
+        "invoice": "INV-26017",
+        "cod": 1220,
+        "committed_charge": 80,
+        "difference": 23200,
+        "bucket": "4-7 days"
+      },
+      {
+        "courier": "Paperfly",
+        "expected": 27950,
+        "settled": 27950,
+        "invoice": "INV-26034",
+        "cod": 1590,
+        "committed_charge": 120,
+        "difference": 27950,
+        "bucket": "8-15 days"
+      },
+      {
+        "courier": "Carrybee",
+        "expected": 32700,
+        "settled": 32700,
+        "invoice": "INV-26051",
+        "cod": 1960,
+        "committed_charge": 130,
+        "difference": 32700,
+        "bucket": "0-3 days"
+      },
+      {
+        "courier": "Pathao",
+        "expected": 37450,
+        "settled": 37450,
+        "invoice": "INV-26068",
+        "cod": 2330,
+        "committed_charge": 150,
+        "difference": 37450,
+        "bucket": "4-7 days"
+      },
+      {
+        "courier": "Steadfast",
+        "expected": 42200,
+        "settled": 42200,
+        "invoice": "INV-26085",
+        "cod": 2700,
+        "committed_charge": 60,
+        "difference": 42200,
+        "bucket": "8-15 days"
+      },
+      {
+        "courier": "Paperfly",
+        "expected": 46950,
+        "settled": 46950,
+        "invoice": "INV-26102",
+        "cod": 3070,
+        "committed_charge": 80,
+        "difference": 46950,
+        "bucket": "0-3 days"
+      },
+      {
+        "courier": "Carrybee",
+        "expected": 51700,
+        "settled": 51700,
+        "invoice": "INV-26119",
+        "cod": 3440,
+        "committed_charge": 120,
+        "difference": 51700,
+        "bucket": "4-7 days"
+      },
+      {
+        "courier": "Pathao",
+        "expected": 56450,
+        "settled": 56450,
+        "invoice": "INV-26136",
+        "cod": 3810,
+        "committed_charge": 130,
+        "difference": 56450,
+        "bucket": "8-15 days"
+      },
+      {
+        "courier": "Steadfast",
+        "expected": 18450,
+        "settled": 18450,
+        "invoice": "INV-26153",
+        "cod": 980,
+        "committed_charge": 150,
+        "difference": 18450,
+        "bucket": "0-3 days"
+      },
+      {
+        "courier": "Paperfly",
+        "expected": 23200,
+        "settled": 23200,
+        "invoice": "INV-26170",
+        "cod": 1350,
+        "committed_charge": 60,
+        "difference": 23200,
+        "bucket": "4-7 days"
+      },
+      {
+        "courier": "Carrybee",
+        "expected": 27950,
+        "settled": 27950,
+        "invoice": "INV-26187",
+        "cod": 1720,
+        "committed_charge": 80,
+        "difference": 27950,
+        "bucket": "8-15 days"
+      }
+    ],
+    "buckets": {
+      "Pending": 86,
+      "Processing": 142,
+      "Shipped": 118,
+      "Delivered": 764,
+      "Returned": 58,
+      "Cancelled": 71,
+      "Incomplete": 24,
+      "Pending Return": 9,
+      "Pending Cancel": 6,
+      "Lost": 3,
+      "0–7": 6,
+      "8–15": 6,
+      "16–30": 6,
+      "31+": 6
+    },
+    "differences": [
+      {
+        "type": "order",
+        "courier": "Pathao",
+        "invoice": "INV-26000",
+        "severity": "Sample",
+        "expected": 18450,
+        "actual": "Sample",
+        "difference": 18450,
+        "state": "Pending"
+      },
+      {
+        "type": "delivery",
+        "courier": "Steadfast",
+        "invoice": "INV-26017",
+        "severity": "Regular",
+        "expected": 23200,
+        "actual": "Regular",
+        "difference": 23200,
+        "state": "Processing"
+      },
+      {
+        "type": "payment",
+        "courier": "Paperfly",
+        "invoice": "INV-26034",
+        "severity": "Standard",
+        "expected": 27950,
+        "actual": "Standard",
+        "difference": 27950,
+        "state": "Shipped"
+      },
+      {
+        "type": "stock",
+        "courier": "Carrybee",
+        "invoice": "INV-26051",
+        "severity": "General",
+        "expected": 32700,
+        "actual": "General",
+        "difference": 32700,
+        "state": "Delivered"
+      },
+      {
+        "type": "order",
+        "courier": "Pathao",
+        "invoice": "INV-26068",
+        "severity": "Sample",
+        "expected": 37450,
+        "actual": "Sample",
+        "difference": 37450,
+        "state": "Delivered"
+      },
+      {
+        "type": "delivery",
+        "courier": "Steadfast",
+        "invoice": "INV-26085",
+        "severity": "Regular",
+        "expected": 42200,
+        "actual": "Regular",
+        "difference": 42200,
+        "state": "Processing"
+      },
+      {
+        "type": "payment",
+        "courier": "Paperfly",
+        "invoice": "INV-26102",
+        "severity": "Standard",
+        "expected": 46950,
+        "actual": "Standard",
+        "difference": 46950,
+        "state": "Shipped"
+      },
+      {
+        "type": "stock",
+        "courier": "Carrybee",
+        "invoice": "INV-26119",
+        "severity": "General",
+        "expected": 51700,
+        "actual": "General",
+        "difference": 51700,
+        "state": "Pending"
+      },
+      {
+        "type": "order",
+        "courier": "Pathao",
+        "invoice": "INV-26136",
+        "severity": "Sample",
+        "expected": 56450,
+        "actual": "Sample",
+        "difference": 56450,
+        "state": "Delivered"
+      },
+      {
+        "type": "delivery",
+        "courier": "Steadfast",
+        "invoice": "INV-26153",
+        "severity": "Regular",
+        "expected": 18450,
+        "actual": "Regular",
+        "difference": 18450,
+        "state": "Returned"
+      },
+      {
+        "type": "payment",
+        "courier": "Paperfly",
+        "invoice": "INV-26170",
+        "severity": "Standard",
+        "expected": 23200,
+        "actual": "Standard",
+        "difference": 23200,
+        "state": "Cancelled"
+      },
+      {
+        "type": "stock",
+        "courier": "Carrybee",
+        "invoice": "INV-26187",
+        "severity": "General",
+        "expected": 27950,
+        "actual": "General",
+        "difference": 27950,
+        "state": "Delivered"
+      }
+    ]
+  },
+  "Delivery/Parcels": {
+    "parcels": [
+      {
+        "id": 1000,
+        "invoice": "INV-26000",
+        "customer_name": "Rahim Uddin",
+        "customer_phone": "01700000000",
+        "address": "House 12, Road 3, Mirpur 10, Dhaka",
+        "tags": [
+          "VIP"
+        ],
+        "product_name": "Cotton Three Piece - Maroon",
+        "product_sku": "SKU-2400",
+        "courier": "Pathao",
+        "courier_label": "Pathao",
+        "tracking_id": "PTH8841200",
+        "consignment_id": 1003,
+        "status": "Pending",
+        "courier_status": "In Transit",
+        "cod": 850,
+        "call_slot": "4 PM - 6 PM",
+        "call_status": "Answered",
+        "in_charge": "Rahim Uddin",
+        "return_tag": null,
+        "claim_status": null,
+        "claim_amount": null,
+        "shipped_at": "2026-12-17T10:00:00+06:00",
+        "district": "Dhaka",
+        "age_days": 6,
+        "day_tag": "Day 6"
+      },
+      {
+        "id": 1007,
+        "invoice": "INV-26017",
+        "customer_name": "Fatema Begum",
+        "customer_phone": "01700000013",
+        "address": "House 13, Road 4, Uttara Sector 7, Chattogram",
+        "tags": [
+          "Call before delivery"
+        ],
+        "product_name": "Men's Panjabi - White",
+        "product_sku": "SKU-2411",
+        "courier": "Steadfast",
+        "courier_label": "Steadfast",
+        "tracking_id": "PTH8841337",
+        "consignment_id": 1010,
+        "status": "Processing",
+        "courier_status": "Assigned for Delivery",
+        "cod": 1220,
+        "call_slot": "12 PM - 2 PM",
+        "call_status": "Confirmed",
+        "in_charge": "Fatema Begum",
+        "return_tag": null,
+        "claim_status": null,
+        "claim_amount": null,
+        "shipped_at": "2026-12-16T11:13:00+06:00",
+        "district": "Chattogram",
+        "age_days": 17,
+        "day_tag": "Day 17"
+      },
+      {
+        "id": 1014,
+        "invoice": "INV-26034",
+        "customer_name": "Karim Hossain",
+        "customer_phone": "01700000026",
+        "address": "House 14, Road 5, Dhanmondi 27, Khulna",
+        "tags": [],
+        "product_name": "Women's Kurti - Floral",
+        "product_sku": "SKU-2422",
+        "courier": "Paperfly",
+        "courier_label": "Paperfly",
+        "tracking_id": "PTH8841474",
+        "consignment_id": 1017,
+        "status": "Shipped",
+        "courier_status": "Pending Entry",
+        "cod": 1590,
+        "call_slot": "7 PM - 9 PM",
+        "call_status": "No Answer",
+        "in_charge": "Karim Hossain",
+        "return_tag": null,
+        "claim_status": null,
+        "claim_amount": null,
+        "shipped_at": "2026-12-15T12:26:00+06:00",
+        "district": "Khulna",
+        "age_days": 28,
+        "day_tag": "Day 28"
+      },
+      {
+        "id": 1021,
+        "invoice": "INV-26051",
+        "customer_name": "Nasrin Akter",
+        "customer_phone": "01700000039",
+        "address": "House 15, Road 6, Mohammadpur, Rajshahi",
+        "tags": [
+          "Advance paid"
+        ],
+        "product_name": "Denim Pant - Slim Fit",
+        "product_sku": "SKU-2433",
+        "courier": "Carrybee",
+        "courier_label": "Carrybee",
+        "tracking_id": "PTH8841611",
+        "consignment_id": 1024,
+        "status": "Delivered",
+        "courier_status": "In Transit",
+        "cod": 1960,
+        "call_slot": "4 PM - 6 PM",
+        "call_status": "Delivered",
+        "in_charge": "Nasrin Akter",
+        "return_tag": null,
+        "claim_status": null,
+        "claim_amount": null,
+        "shipped_at": "2026-12-14T13:39:00+06:00",
+        "district": "Rajshahi",
+        "age_days": 39,
+        "day_tag": "Day 39"
+      },
+      {
+        "id": 1028,
+        "invoice": "INV-26068",
+        "customer_name": "Tanvir Hasan",
+        "customer_phone": "01700000042",
+        "address": "House 16, Road 7, Badda, Sylhet",
+        "tags": [
+          "Fragile"
+        ],
+        "product_name": "Saree - Jamdani Style",
+        "product_sku": "SKU-2444",
+        "courier": "Pathao",
+        "courier_label": "Pathao",
+        "tracking_id": "PTH8841748",
+        "consignment_id": 1031,
+        "status": "Delivered",
+        "courier_status": "Delivered",
+        "cod": 2330,
+        "call_slot": "12 PM - 2 PM",
+        "call_status": "Answered",
+        "in_charge": "Rahim Uddin",
+        "return_tag": null,
+        "claim_status": null,
+        "claim_amount": null,
+        "shipped_at": "2026-12-13T14:52:00+06:00",
+        "district": "Sylhet",
+        "age_days": 50,
+        "day_tag": "Day 50"
+      },
+      {
+        "id": 1035,
+        "invoice": "INV-26085",
+        "customer_name": "Sharmin Sultana",
+        "customer_phone": "01700000055",
+        "address": "House 17, Road 8, Agrabad, Barishal",
+        "tags": [],
+        "product_name": "Kids T-Shirt Pack of 3",
+        "product_sku": "SKU-2455",
+        "courier": "Steadfast",
+        "courier_label": "Steadfast",
+        "tracking_id": "PTH8841885",
+        "consignment_id": 1038,
+        "status": "Processing",
+        "courier_status": "Return Pending",
+        "cod": 2700,
+        "call_slot": "7 PM - 9 PM",
+        "call_status": "Confirmed",
+        "in_charge": "Fatema Begum",
+        "return_tag": null,
+        "claim_status": null,
+        "claim_amount": null,
+        "shipped_at": "2026-12-12T15:05:00+06:00",
+        "district": "Barishal",
+        "age_days": 61,
+        "day_tag": "Day 61"
+      },
+      {
+        "id": 1042,
+        "invoice": "INV-26102",
+        "customer_name": "Arif Chowdhury",
+        "customer_phone": "01700000068",
+        "address": "House 18, Road 9, Sonadanga, Rangpur",
+        "tags": [
+          "Repeat customer"
+        ],
+        "product_name": "Hoodie - Winter Edition",
+        "product_sku": "SKU-2466",
+        "courier": "Paperfly",
+        "courier_label": "Paperfly",
+        "tracking_id": "PTH8842022",
+        "consignment_id": 1045,
+        "status": "Shipped",
+        "courier_status": "In Transit",
+        "cod": 3070,
+        "call_slot": "4 PM - 6 PM",
+        "call_status": "No Answer",
+        "in_charge": "Karim Hossain",
+        "return_tag": null,
+        "claim_status": null,
+        "claim_amount": null,
+        "shipped_at": "2026-12-11T16:18:00+06:00",
+        "district": "Rangpur",
+        "age_days": 72,
+        "day_tag": "Day 72"
+      },
+      {
+        "id": 1049,
+        "invoice": "INV-26119",
+        "customer_name": "Mim Akter",
+        "customer_phone": "01700000071",
+        "address": "House 19, Road 10, Shaheb Bazar, Cumilla",
+        "tags": [
+          "Evening delivery"
+        ],
+        "product_name": "Leather Sandal",
+        "product_sku": "SKU-2477",
+        "courier": "Carrybee",
+        "courier_label": "Carrybee",
+        "tracking_id": "PTH8842159",
+        "consignment_id": 1052,
+        "status": "Pending",
+        "courier_status": "Assigned for Delivery",
+        "cod": 3440,
+        "call_slot": "12 PM - 2 PM",
+        "call_status": "Delivered",
+        "in_charge": "Nasrin Akter",
+        "return_tag": null,
+        "claim_status": null,
+        "claim_amount": null,
+        "shipped_at": "2026-12-10T17:31:00+06:00",
+        "district": "Cumilla",
+        "age_days": 83,
+        "day_tag": "Day 83"
+      },
+      {
+        "id": 1056,
+        "invoice": "INV-26136",
+        "customer_name": "Sakib Rahman",
+        "customer_phone": "01700000084",
+        "address": "House 20, Road 11, Zindabazar, Narayanganj",
+        "tags": [],
+        "product_name": "Premium Polo Shirt",
+        "product_sku": "SKU-2488",
+        "courier": "Pathao",
+        "courier_label": "Pathao",
+        "tracking_id": "PTH8842296",
+        "consignment_id": 1059,
+        "status": "Delivered",
+        "courier_status": "Pending Entry",
+        "cod": 3810,
+        "call_slot": "7 PM - 9 PM",
+        "call_status": "Answered",
+        "in_charge": "Rahim Uddin",
+        "return_tag": null,
+        "claim_status": null,
+        "claim_amount": null,
+        "shipped_at": "2026-12-09T18:44:00+06:00",
+        "district": "Narayanganj",
+        "age_days": 94,
+        "day_tag": "Day 94"
+      },
+      {
+        "id": 1063,
+        "invoice": "INV-26153",
+        "customer_name": "Rupa Das",
+        "customer_phone": "01700000097",
+        "address": "House 21, Road 3, Nathullabad, Gazipur",
+        "tags": [
+          "VIP",
+          "Advance paid"
+        ],
+        "product_name": "Abaya - Black",
+        "product_sku": "SKU-2499",
+        "courier": "Steadfast",
+        "courier_label": "Steadfast",
+        "tracking_id": "PTH8842433",
+        "consignment_id": 1066,
+        "status": "Returned",
+        "courier_status": "In Transit",
+        "cod": 980,
+        "call_slot": "4 PM - 6 PM",
+        "call_status": "Confirmed",
+        "in_charge": "Fatema Begum",
+        "return_tag": null,
+        "claim_status": null,
+        "claim_amount": null,
+        "shipped_at": "2026-12-08T19:57:00+06:00",
+        "district": "Gazipur",
+        "age_days": 105,
+        "day_tag": "Day 105"
+      },
+      {
+        "id": 1070,
+        "invoice": "INV-26170",
+        "customer_name": "Imran Hossain",
+        "customer_phone": "01700000000",
+        "address": "House 22, Road 4, Dhap, Mymensingh",
+        "tags": [],
+        "product_name": "Linen Shirt - Sky Blue",
+        "product_sku": "SKU-2510",
+        "courier": "Paperfly",
+        "courier_label": "Paperfly",
+        "tracking_id": "PTH8842570",
+        "consignment_id": 1073,
+        "status": "Cancelled",
+        "courier_status": "Delivered",
+        "cod": 1350,
+        "call_slot": "12 PM - 2 PM",
+        "call_status": "No Answer",
+        "in_charge": "Karim Hossain",
+        "return_tag": null,
+        "claim_status": null,
+        "claim_amount": null,
+        "shipped_at": "2026-12-07T10:10:00+06:00",
+        "district": "Mymensingh",
+        "age_days": 116,
+        "day_tag": "Day 116"
+      },
+      {
+        "id": 1077,
+        "invoice": "INV-26187",
+        "customer_name": "Jannat Ferdous",
+        "customer_phone": "01700000013",
+        "address": "House 23, Road 5, Kandirpar, Bogura",
+        "tags": [
+          "Call before delivery"
+        ],
+        "product_name": "Georgette Hijab",
+        "product_sku": "SKU-2521",
+        "courier": "Carrybee",
+        "courier_label": "Carrybee",
+        "tracking_id": "PTH8842707",
+        "consignment_id": 1080,
+        "status": "Delivered",
+        "courier_status": "Return Pending",
+        "cod": 1720,
+        "call_slot": "7 PM - 9 PM",
+        "call_status": "Delivered",
+        "in_charge": "Nasrin Akter",
+        "return_tag": null,
+        "claim_status": null,
+        "claim_amount": null,
+        "shipped_at": "2026-12-06T11:23:00+06:00",
+        "district": "Bogura",
+        "age_days": 127,
+        "day_tag": "Day 127"
+      }
+    ],
+    "counts": {
+      "Pending": 86,
+      "Processing": 142,
+      "Shipped": 118,
+      "Delivered": 14,
+      "Returned": 14,
+      "Cancelled": 14,
+      "Incomplete": 24,
+      "Pending Return": 9,
+      "Pending Cancel": 6,
+      "Lost": 3,
+      "In Transit": 6,
+      "Assigned for Delivery": 6,
+      "Pending Entry": 6,
+      "Return Pending": 6,
+      "Damage & Lost": 6,
+      "All Parcels": 6
+    },
+    "status": "Pending",
+    "analysis": [
+      {
+        "courier": "Pathao",
+        "delivered": 14,
+        "returned": 14,
+        "return_rate": 58.4
+      },
+      {
+        "courier": "Steadfast",
+        "delivered": 27,
+        "returned": 27,
+        "return_rate": 67.4
+      },
+      {
+        "courier": "Paperfly",
+        "delivered": 40,
+        "returned": 40,
+        "return_rate": 76.4
+      },
+      {
+        "courier": "Carrybee",
+        "delivered": 53,
+        "returned": 53,
+        "return_rate": 85.4
+      },
+      {
+        "courier": "Pathao",
+        "delivered": 66,
+        "returned": 66,
+        "return_rate": 94.4
+      },
+      {
+        "courier": "Steadfast",
+        "delivered": 79,
+        "returned": 79,
+        "return_rate": 65.4
+      },
+      {
+        "courier": "Paperfly",
+        "delivered": 92,
+        "returned": 92,
+        "return_rate": 74.4
+      },
+      {
+        "courier": "Carrybee",
+        "delivered": 105,
+        "returned": 105,
+        "return_rate": 83.4
+      },
+      {
+        "courier": "Pathao",
+        "delivered": 118,
+        "returned": 118,
+        "return_rate": 92.4
+      },
+      {
+        "courier": "Steadfast",
+        "delivered": 131,
+        "returned": 131,
+        "return_rate": 63.4
+      },
+      {
+        "courier": "Paperfly",
+        "delivered": 144,
+        "returned": 144,
+        "return_rate": 72.4
+      },
+      {
+        "courier": "Carrybee",
+        "delivered": 157,
+        "returned": 157,
+        "return_rate": 81.4
+      }
+    ],
+    "entries": [
+      {
+        "id": 1000,
+        "invoice": "INV-26000",
+        "courier": "Pathao",
+        "mode": "hosted",
+        "booking_status": "booked",
+        "tracking_id": "PTH8841200",
+        "error": "Sample",
+        "at": "17 Dec 2026"
+      },
+      {
+        "id": 1007,
+        "invoice": "INV-26017",
+        "courier": "Steadfast",
+        "mode": "hosted",
+        "booking_status": "booked",
+        "tracking_id": "PTH8841337",
+        "error": "Regular",
+        "at": "01 Dec 2026"
+      },
+      {
+        "id": 1014,
+        "invoice": "INV-26034",
+        "courier": "Paperfly",
+        "mode": "hosted",
+        "booking_status": "pending",
+        "tracking_id": "PTH8841474",
+        "error": "Standard",
+        "at": "30 Nov 2026"
+      },
+      {
+        "id": 1021,
+        "invoice": "INV-26051",
+        "courier": "Carrybee",
+        "mode": "hosted",
+        "booking_status": "booked",
+        "tracking_id": "PTH8841611",
+        "error": "General",
+        "at": "17 Dec 2026"
+      },
+      {
+        "id": 1028,
+        "invoice": "INV-26068",
+        "courier": "Pathao",
+        "mode": "hosted",
+        "booking_status": "booked",
+        "tracking_id": "PTH8841748",
+        "error": "Sample",
+        "at": "01 Dec 2026"
+      },
+      {
+        "id": 1035,
+        "invoice": "INV-26085",
+        "courier": "Steadfast",
+        "mode": "hosted",
+        "booking_status": "booked",
+        "tracking_id": "PTH8841885",
+        "error": "Regular",
+        "at": "30 Nov 2026"
+      },
+      {
+        "id": 1042,
+        "invoice": "INV-26102",
+        "courier": "Paperfly",
+        "mode": "hosted",
+        "booking_status": "pending",
+        "tracking_id": "PTH8842022",
+        "error": "Standard",
+        "at": "17 Dec 2026"
+      },
+      {
+        "id": 1049,
+        "invoice": "INV-26119",
+        "courier": "Carrybee",
+        "mode": "hosted",
+        "booking_status": "booked",
+        "tracking_id": "PTH8842159",
+        "error": "General",
+        "at": "01 Dec 2026"
+      },
+      {
+        "id": 1056,
+        "invoice": "INV-26136",
+        "courier": "Pathao",
+        "mode": "hosted",
+        "booking_status": "booked",
+        "tracking_id": "PTH8842296",
+        "error": "Sample",
+        "at": "30 Nov 2026"
+      },
+      {
+        "id": 1063,
+        "invoice": "INV-26153",
+        "courier": "Steadfast",
+        "mode": "hosted",
+        "booking_status": "booked",
+        "tracking_id": "PTH8842433",
+        "error": "Regular",
+        "at": "17 Dec 2026"
+      },
+      {
+        "id": 1070,
+        "invoice": "INV-26170",
+        "courier": "Paperfly",
+        "mode": "hosted",
+        "booking_status": "pending",
+        "tracking_id": "PTH8842570",
+        "error": "Standard",
+        "at": "01 Dec 2026"
+      },
+      {
+        "id": 1077,
+        "invoice": "INV-26187",
+        "courier": "Carrybee",
+        "mode": "hosted",
+        "booking_status": "booked",
+        "tracking_id": "PTH8842707",
+        "error": "General",
+        "at": "30 Nov 2026"
+      }
+    ],
+    "filters": {
+      "search": "",
+      "courier": "",
+      "age_from": "",
+      "age_to": "",
+      "tag": "",
+      "in_charge": ""
+    },
+    "couriers": [
+      {
+        "value": "pathao",
+        "label": "Pathao"
+      },
+      {
+        "value": "steadfast",
+        "label": "Steadfast"
+      },
+      {
+        "value": "paperfly",
+        "label": "Paperfly"
+      },
+      {
+        "value": "carrybee",
+        "label": "Carrybee"
+      }
+    ],
+    "incharges": [
+      "Rahim Uddin",
+      "Fatema Begum",
+      "Karim Hossain",
+      "Nasrin Akter"
+    ]
+  },
+  "Delivery/ReadyToShip": {
+    "orders": [
+      {
+        "id": 1000,
+        "invoice": "INV-26000",
+        "date": "2026-12-17",
+        "customer_name": "Rahim Uddin",
+        "customer_phone": "01700000000",
+        "zone": "Inside Dhaka",
+        "district": "Dhaka",
+        "items_count": 14,
+        "items_label": 6,
+        "cod": 850,
+        "booking_status": "booked",
+        "last_error": "2026-12-17T10:00:00+06:00",
+        "status": "Pending",
+        "waiting": "Sample"
+      },
+      {
+        "id": 1007,
+        "invoice": "INV-26017",
+        "date": "2026-12-16",
+        "customer_name": "Fatema Begum",
+        "customer_phone": "01700000013",
+        "zone": "Outside Dhaka",
+        "district": "Chattogram",
+        "items_count": 27,
+        "items_label": 17,
+        "cod": 1220,
+        "booking_status": "booked",
+        "last_error": "2026-12-16T11:13:00+06:00",
+        "status": "Processing",
+        "waiting": "Regular"
+      },
+      {
+        "id": 1014,
+        "invoice": "INV-26034",
+        "date": "2026-12-15",
+        "customer_name": "Karim Hossain",
+        "customer_phone": "01700000026",
+        "zone": "Inside Dhaka",
+        "district": "Khulna",
+        "items_count": 40,
+        "items_label": 28,
+        "cod": 1590,
+        "booking_status": "pending",
+        "last_error": "2026-12-15T12:26:00+06:00",
+        "status": "Shipped",
+        "waiting": "Standard"
+      },
+      {
+        "id": 1021,
+        "invoice": "INV-26051",
+        "date": "2026-12-14",
+        "customer_name": "Nasrin Akter",
+        "customer_phone": "01700000039",
+        "zone": "Outside Dhaka",
+        "district": "Rajshahi",
+        "items_count": 53,
+        "items_label": 39,
+        "cod": 1960,
+        "booking_status": "booked",
+        "last_error": "2026-12-14T13:39:00+06:00",
+        "status": "Delivered",
+        "waiting": "General"
+      },
+      {
+        "id": 1028,
+        "invoice": "INV-26068",
+        "date": "2026-12-13",
+        "customer_name": "Tanvir Hasan",
+        "customer_phone": "01700000042",
+        "zone": "Inside Dhaka",
+        "district": "Sylhet",
+        "items_count": 66,
+        "items_label": 50,
+        "cod": 2330,
+        "booking_status": "booked",
+        "last_error": "2026-12-13T14:52:00+06:00",
+        "status": "Delivered",
+        "waiting": "Sample"
+      },
+      {
+        "id": 1035,
+        "invoice": "INV-26085",
+        "date": "2026-12-12",
+        "customer_name": "Sharmin Sultana",
+        "customer_phone": "01700000055",
+        "zone": "Outside Dhaka",
+        "district": "Barishal",
+        "items_count": 79,
+        "items_label": 61,
+        "cod": 2700,
+        "booking_status": "booked",
+        "last_error": "2026-12-12T15:05:00+06:00",
+        "status": "Processing",
+        "waiting": "Regular"
+      },
+      {
+        "id": 1042,
+        "invoice": "INV-26102",
+        "date": "2026-12-11",
+        "customer_name": "Arif Chowdhury",
+        "customer_phone": "01700000068",
+        "zone": "Inside Dhaka",
+        "district": "Rangpur",
+        "items_count": 92,
+        "items_label": 72,
+        "cod": 3070,
+        "booking_status": "pending",
+        "last_error": "2026-12-11T16:18:00+06:00",
+        "status": "Shipped",
+        "waiting": "Standard"
+      },
+      {
+        "id": 1049,
+        "invoice": "INV-26119",
+        "date": "2026-12-10",
+        "customer_name": "Mim Akter",
+        "customer_phone": "01700000071",
+        "zone": "Outside Dhaka",
+        "district": "Cumilla",
+        "items_count": 105,
+        "items_label": 83,
+        "cod": 3440,
+        "booking_status": "booked",
+        "last_error": "2026-12-10T17:31:00+06:00",
+        "status": "Pending",
+        "waiting": "General"
+      },
+      {
+        "id": 1056,
+        "invoice": "INV-26136",
+        "date": "2026-12-09",
+        "customer_name": "Sakib Rahman",
+        "customer_phone": "01700000084",
+        "zone": "Inside Dhaka",
+        "district": "Narayanganj",
+        "items_count": 118,
+        "items_label": 94,
+        "cod": 3810,
+        "booking_status": "booked",
+        "last_error": "2026-12-09T18:44:00+06:00",
+        "status": "Delivered",
+        "waiting": "Sample"
+      },
+      {
+        "id": 1063,
+        "invoice": "INV-26153",
+        "date": "2026-12-08",
+        "customer_name": "Rupa Das",
+        "customer_phone": "01700000097",
+        "zone": "Outside Dhaka",
+        "district": "Gazipur",
+        "items_count": 131,
+        "items_label": 105,
+        "cod": 980,
+        "booking_status": "booked",
+        "last_error": "2026-12-08T19:57:00+06:00",
+        "status": "Returned",
+        "waiting": "Regular"
+      },
+      {
+        "id": 1070,
+        "invoice": "INV-26170",
+        "date": "2026-12-07",
+        "customer_name": "Imran Hossain",
+        "customer_phone": "01700000000",
+        "zone": "Inside Dhaka",
+        "district": "Mymensingh",
+        "items_count": 144,
+        "items_label": 116,
+        "cod": 1350,
+        "booking_status": "pending",
+        "last_error": "2026-12-07T10:10:00+06:00",
+        "status": "Cancelled",
+        "waiting": "Standard"
+      },
+      {
+        "id": 1077,
+        "invoice": "INV-26187",
+        "date": "2026-12-06",
+        "customer_name": "Jannat Ferdous",
+        "customer_phone": "01700000013",
+        "zone": "Outside Dhaka",
+        "district": "Bogura",
+        "items_count": 157,
+        "items_label": 127,
+        "cod": 1720,
+        "booking_status": "booked",
+        "last_error": "2026-12-06T11:23:00+06:00",
+        "status": "Delivered",
+        "waiting": "General"
+      }
+    ],
+    "methods": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "label": "New order received",
+        "type": "order",
+        "class": "Sample",
+        "booking_mode": "live",
+        "charge": 60,
+        "charge_inside": 60,
+        "charge_outside": 60,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Dhaka Dress Point",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Noor Collection",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "label": "Delivery update",
+        "type": "delivery",
+        "class": "Regular",
+        "booking_mode": "shared",
+        "charge": 80,
+        "charge_inside": 80,
+        "charge_outside": 80,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Dhaka Dress Point",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Noor Collection",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "label": "Low stock alert",
+        "type": "payment",
+        "class": "Standard",
+        "booking_mode": "api",
+        "charge": 120,
+        "charge_inside": 120,
+        "charge_outside": 120,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Dhaka Dress Point",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Noor Collection",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "label": "Points top-up approved",
+        "type": "stock",
+        "class": "General",
+        "booking_mode": "live",
+        "charge": 130,
+        "charge_inside": 130,
+        "charge_outside": 130,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Dhaka Dress Point",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Noor Collection",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "label": "Missed call",
+        "type": "order",
+        "class": "Sample",
+        "booking_mode": "shared",
+        "charge": 150,
+        "charge_inside": 150,
+        "charge_outside": 150,
+        "is_default": false,
+        "is_preferred": false,
+        "has_store_id": false,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Dhaka Dress Point",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Noor Collection",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "label": "Courier payment received",
+        "type": "delivery",
+        "class": "Regular",
+        "booking_mode": "api",
+        "charge": 60,
+        "charge_inside": 60,
+        "charge_outside": 60,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Dhaka Dress Point",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Noor Collection",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "label": "New order received",
+        "type": "payment",
+        "class": "Standard",
+        "booking_mode": "live",
+        "charge": 80,
+        "charge_inside": 80,
+        "charge_outside": 80,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Dhaka Dress Point",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Noor Collection",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "label": "Delivery update",
+        "type": "stock",
+        "class": "General",
+        "booking_mode": "shared",
+        "charge": 120,
+        "charge_inside": 120,
+        "charge_outside": 120,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Dhaka Dress Point",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Noor Collection",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "label": "Low stock alert",
+        "type": "order",
+        "class": "Sample",
+        "booking_mode": "api",
+        "charge": 130,
+        "charge_inside": 130,
+        "charge_outside": 130,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Dhaka Dress Point",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Noor Collection",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "label": "Points top-up approved",
+        "type": "delivery",
+        "class": "Regular",
+        "booking_mode": "live",
+        "charge": 150,
+        "charge_inside": 150,
+        "charge_outside": 150,
+        "is_default": false,
+        "is_preferred": false,
+        "has_store_id": false,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Dhaka Dress Point",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Noor Collection",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "label": "Missed call",
+        "type": "payment",
+        "class": "Standard",
+        "booking_mode": "shared",
+        "charge": 60,
+        "charge_inside": 60,
+        "charge_outside": 60,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Dhaka Dress Point",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Noor Collection",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "label": "Courier payment received",
+        "type": "stock",
+        "class": "General",
+        "booking_mode": "api",
+        "charge": 80,
+        "charge_inside": 80,
+        "charge_outside": 80,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Dhaka Dress Point",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Noor Collection",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "unconnectedCouriers": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "search": ""
+  },
+  "Delivery/Scan": {
+    "todayEvents": [
+      {
+        "id": 1000,
+        "type": "order",
+        "result": "Answered",
+        "code": "INV-26000",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "at": "17 Dec 2026"
+      },
+      {
+        "id": 1007,
+        "type": "delivery",
+        "result": "Confirmed",
+        "code": "INV-26017",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "at": "01 Dec 2026"
+      },
+      {
+        "id": 1014,
+        "type": "payment",
+        "result": "No Answer",
+        "code": "INV-26034",
+        "note": "Size L available ache, order confirm korbo?",
+        "at": "30 Nov 2026"
+      },
+      {
+        "id": 1021,
+        "type": "stock",
+        "result": "Delivered",
+        "code": "INV-26051",
+        "note": "Please call before delivery.",
+        "at": "17 Dec 2026"
+      },
+      {
+        "id": 1028,
+        "type": "order",
+        "result": "Answered",
+        "code": "INV-26068",
+        "note": "Repeat customer, handle with care.",
+        "at": "01 Dec 2026"
+      },
+      {
+        "id": 1035,
+        "type": "delivery",
+        "result": "Confirmed",
+        "code": "INV-26085",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "at": "30 Nov 2026"
+      },
+      {
+        "id": 1042,
+        "type": "payment",
+        "result": "No Answer",
+        "code": "INV-26102",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "at": "17 Dec 2026"
+      },
+      {
+        "id": 1049,
+        "type": "stock",
+        "result": "Delivered",
+        "code": "INV-26119",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "at": "01 Dec 2026"
+      },
+      {
+        "id": 1056,
+        "type": "order",
+        "result": "Answered",
+        "code": "INV-26136",
+        "note": "Size L available ache, order confirm korbo?",
+        "at": "30 Nov 2026"
+      },
+      {
+        "id": 1063,
+        "type": "delivery",
+        "result": "Confirmed",
+        "code": "INV-26153",
+        "note": "Please call before delivery.",
+        "at": "17 Dec 2026"
+      },
+      {
+        "id": 1070,
+        "type": "payment",
+        "result": "No Answer",
+        "code": "INV-26170",
+        "note": "Repeat customer, handle with care.",
+        "at": "01 Dec 2026"
+      },
+      {
+        "id": 1077,
+        "type": "stock",
+        "result": "Delivered",
+        "code": "INV-26187",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "at": "30 Nov 2026"
+      }
+    ]
+  }
+}

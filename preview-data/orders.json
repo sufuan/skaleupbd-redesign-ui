@@ -1,0 +1,3327 @@
+{
+  "Orders/AutoCall": {
+    "stats": {
+      "calls_today": 26,
+      "verified": 6,
+      "failed": 6,
+      "minutes": 480,
+      "waiting": 6,
+      "balance": 486250
+    },
+    "waitingOrders": [
+      {
+        "id": 1000,
+        "invoice": "INV-26000",
+        "name": "Rahim Uddin",
+        "phone": "01700000000",
+        "total": 850
+      },
+      {
+        "id": 1007,
+        "invoice": "INV-26017",
+        "name": "Fatema Begum",
+        "phone": "01700000013",
+        "total": 1220
+      },
+      {
+        "id": 1014,
+        "invoice": "INV-26034",
+        "name": "Karim Hossain",
+        "phone": "01700000026",
+        "total": 1590
+      },
+      {
+        "id": 1021,
+        "invoice": "INV-26051",
+        "name": "Nasrin Akter",
+        "phone": "01700000039",
+        "total": 1960
+      },
+      {
+        "id": 1028,
+        "invoice": "INV-26068",
+        "name": "Tanvir Hasan",
+        "phone": "01700000042",
+        "total": 2330
+      },
+      {
+        "id": 1035,
+        "invoice": "INV-26085",
+        "name": "Sharmin Sultana",
+        "phone": "01700000055",
+        "total": 2700
+      },
+      {
+        "id": 1042,
+        "invoice": "INV-26102",
+        "name": "Arif Chowdhury",
+        "phone": "01700000068",
+        "total": 3070
+      },
+      {
+        "id": 1049,
+        "invoice": "INV-26119",
+        "name": "Mim Akter",
+        "phone": "01700000071",
+        "total": 3440
+      },
+      {
+        "id": 1056,
+        "invoice": "INV-26136",
+        "name": "Sakib Rahman",
+        "phone": "01700000084",
+        "total": 3810
+      },
+      {
+        "id": 1063,
+        "invoice": "INV-26153",
+        "name": "Rupa Das",
+        "phone": "01700000097",
+        "total": 980
+      },
+      {
+        "id": 1070,
+        "invoice": "INV-26170",
+        "name": "Imran Hossain",
+        "phone": "01700000000",
+        "total": 1350
+      },
+      {
+        "id": 1077,
+        "invoice": "INV-26187",
+        "name": "Jannat Ferdous",
+        "phone": "01700000013",
+        "total": 1720
+      }
+    ],
+    "logs": [
+      {
+        "phone": "01700000000",
+        "staff": "Rahim Uddin",
+        "outcome": "Answered",
+        "minutes": 480,
+        "time": "12 minutes ago"
+      },
+      {
+        "phone": "01700000013",
+        "staff": "Fatema Begum",
+        "outcome": "Confirmed",
+        "minutes": 457,
+        "time": "1 hour ago"
+      },
+      {
+        "phone": "01700000026",
+        "staff": "Karim Hossain",
+        "outcome": "No Answer",
+        "minutes": 434,
+        "time": "3 hours ago"
+      },
+      {
+        "phone": "01700000039",
+        "staff": "Nasrin Akter",
+        "outcome": "Delivered",
+        "minutes": 411,
+        "time": "Yesterday"
+      },
+      {
+        "phone": "01700000042",
+        "staff": "Tanvir Hasan",
+        "outcome": "Answered",
+        "minutes": 388,
+        "time": "2 days ago"
+      },
+      {
+        "phone": "01700000055",
+        "staff": "Sharmin Sultana",
+        "outcome": "Confirmed",
+        "minutes": 365,
+        "time": "12 minutes ago"
+      },
+      {
+        "phone": "01700000068",
+        "staff": "Arif Chowdhury",
+        "outcome": "No Answer",
+        "minutes": 342,
+        "time": "1 hour ago"
+      },
+      {
+        "phone": "01700000071",
+        "staff": "Mim Akter",
+        "outcome": "Delivered",
+        "minutes": 319,
+        "time": "3 hours ago"
+      },
+      {
+        "phone": "01700000084",
+        "staff": "Sakib Rahman",
+        "outcome": "Answered",
+        "minutes": 296,
+        "time": "Yesterday"
+      },
+      {
+        "phone": "01700000097",
+        "staff": "Rupa Das",
+        "outcome": "Confirmed",
+        "minutes": 273,
+        "time": "2 days ago"
+      },
+      {
+        "phone": "01700000000",
+        "staff": "Imran Hossain",
+        "outcome": "No Answer",
+        "minutes": 250,
+        "time": "12 minutes ago"
+      },
+      {
+        "phone": "01700000013",
+        "staff": "Jannat Ferdous",
+        "outcome": "Delivered",
+        "minutes": 227,
+        "time": "1 hour ago"
+      }
+    ]
+  },
+  "Orders/AutoPick": {
+    "queues": [
+      {
+        "status": "Pending",
+        "count": 6
+      },
+      {
+        "status": "Processing",
+        "count": 17
+      },
+      {
+        "status": "Shipped",
+        "count": 28
+      },
+      {
+        "status": "Delivered",
+        "count": 39
+      },
+      {
+        "status": "Delivered",
+        "count": 50
+      },
+      {
+        "status": "Processing",
+        "count": 61
+      },
+      {
+        "status": "Shipped",
+        "count": 72
+      },
+      {
+        "status": "Pending",
+        "count": 83
+      },
+      {
+        "status": "Delivered",
+        "count": 94
+      },
+      {
+        "status": "Returned",
+        "count": 105
+      },
+      {
+        "status": "Cancelled",
+        "count": 116
+      },
+      {
+        "status": "Delivered",
+        "count": 127
+      }
+    ],
+    "autoOpen": true,
+    "myToday": 6
+  },
+  "Orders/BlockList": {
+    "blocks": [
+      {
+        "id": 1000,
+        "type": "order",
+        "value": 850,
+        "reason": "Customer did not answer",
+        "added_by": "Rahim Uddin",
+        "blocked_at": "2026-12-17T10:00:00+06:00",
+        "expires": "2026-12-17T10:00:00+06:00",
+        "expired": "Sample"
+      },
+      {
+        "id": 1007,
+        "type": "delivery",
+        "value": 1220,
+        "reason": "Wrong address",
+        "added_by": "Fatema Begum",
+        "blocked_at": "2026-12-16T11:13:00+06:00",
+        "expires": "2026-12-16T11:13:00+06:00",
+        "expired": "Regular"
+      },
+      {
+        "id": 1014,
+        "type": "payment",
+        "value": 1590,
+        "reason": "Customer changed mind",
+        "added_by": "Karim Hossain",
+        "blocked_at": "2026-12-15T12:26:00+06:00",
+        "expires": "2026-12-15T12:26:00+06:00",
+        "expired": "Standard"
+      },
+      {
+        "id": 1021,
+        "type": "stock",
+        "value": 1960,
+        "reason": "Price issue",
+        "added_by": "Nasrin Akter",
+        "blocked_at": "2026-12-14T13:39:00+06:00",
+        "expires": "2026-12-14T13:39:00+06:00",
+        "expired": "General"
+      },
+      {
+        "id": 1028,
+        "type": "order",
+        "value": 2330,
+        "reason": "Customer did not answer",
+        "added_by": "Tanvir Hasan",
+        "blocked_at": "2026-12-13T14:52:00+06:00",
+        "expires": "2026-12-13T14:52:00+06:00",
+        "expired": "Sample"
+      },
+      {
+        "id": 1035,
+        "type": "delivery",
+        "value": 2700,
+        "reason": "Wrong address",
+        "added_by": "Sharmin Sultana",
+        "blocked_at": "2026-12-12T15:05:00+06:00",
+        "expires": "2026-12-12T15:05:00+06:00",
+        "expired": "Regular"
+      },
+      {
+        "id": 1042,
+        "type": "payment",
+        "value": 3070,
+        "reason": "Customer changed mind",
+        "added_by": "Arif Chowdhury",
+        "blocked_at": "2026-12-11T16:18:00+06:00",
+        "expires": "2026-12-11T16:18:00+06:00",
+        "expired": "Standard"
+      },
+      {
+        "id": 1049,
+        "type": "stock",
+        "value": 3440,
+        "reason": "Price issue",
+        "added_by": "Mim Akter",
+        "blocked_at": "2026-12-10T17:31:00+06:00",
+        "expires": "2026-12-10T17:31:00+06:00",
+        "expired": "General"
+      },
+      {
+        "id": 1056,
+        "type": "order",
+        "value": 3810,
+        "reason": "Customer did not answer",
+        "added_by": "Sakib Rahman",
+        "blocked_at": "2026-12-09T18:44:00+06:00",
+        "expires": "2026-12-09T18:44:00+06:00",
+        "expired": "Sample"
+      },
+      {
+        "id": 1063,
+        "type": "delivery",
+        "value": 980,
+        "reason": "Wrong address",
+        "added_by": "Rupa Das",
+        "blocked_at": "2026-12-08T19:57:00+06:00",
+        "expires": "2026-12-08T19:57:00+06:00",
+        "expired": "Regular"
+      },
+      {
+        "id": 1070,
+        "type": "payment",
+        "value": 1350,
+        "reason": "Customer changed mind",
+        "added_by": "Imran Hossain",
+        "blocked_at": "2026-12-07T10:10:00+06:00",
+        "expires": "2026-12-07T10:10:00+06:00",
+        "expired": "Standard"
+      },
+      {
+        "id": 1077,
+        "type": "stock",
+        "value": 1720,
+        "reason": "Price issue",
+        "added_by": "Jannat Ferdous",
+        "blocked_at": "2026-12-06T11:23:00+06:00",
+        "expires": "2026-12-06T11:23:00+06:00",
+        "expired": "General"
+      }
+    ]
+  },
+  "Orders/Create": {
+    "prefill": {
+      "customer_name": "Rahim Uddin",
+      "customer_phone": "01700000000",
+      "customer_address": "House 12, Road 3, Mirpur 10, Dhaka",
+      "product_id": {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400",
+        "price": 850,
+        "stock": 4,
+        "variants": "Sample",
+        "image": null
+      }
+    },
+    "sources": [
+      {
+        "code": "FB",
+        "label": "Facebook"
+      },
+      {
+        "code": "WEB",
+        "label": "Website"
+      },
+      {
+        "code": "WA",
+        "label": "WhatsApp"
+      },
+      {
+        "code": "MANUAL",
+        "label": "Manual"
+      },
+      {
+        "code": "POS",
+        "label": "Facebook"
+      },
+      {
+        "code": "FB",
+        "label": "Website"
+      },
+      {
+        "code": "WEB",
+        "label": "POS"
+      },
+      {
+        "code": "WA",
+        "label": "Messenger"
+      },
+      {
+        "code": "MANUAL",
+        "label": "Facebook"
+      },
+      {
+        "code": "POS",
+        "label": "Website"
+      },
+      {
+        "code": "FB",
+        "label": "WhatsApp"
+      },
+      {
+        "code": "WEB",
+        "label": "Manual"
+      }
+    ],
+    "products": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "price": 850,
+        "stock": 4,
+        "sku": "SKU-2400",
+        "variants": "Sample",
+        "image": null
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "price": 1220,
+        "stock": 13,
+        "sku": "SKU-2411",
+        "variants": "Regular",
+        "image": null
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "price": 1590,
+        "stock": 22,
+        "sku": "SKU-2422",
+        "variants": "Standard",
+        "image": null
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "price": 1960,
+        "stock": 31,
+        "sku": "SKU-2433",
+        "variants": "General",
+        "image": null
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "price": 2330,
+        "stock": 40,
+        "sku": "SKU-2444",
+        "variants": "Sample",
+        "image": null
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "price": 2700,
+        "stock": 49,
+        "sku": "SKU-2455",
+        "variants": "Regular",
+        "image": null
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "price": 3070,
+        "stock": 58,
+        "sku": "SKU-2466",
+        "variants": "Standard",
+        "image": null
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "price": 3440,
+        "stock": 67,
+        "sku": "SKU-2477",
+        "variants": "General",
+        "image": null
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "price": 3810,
+        "stock": 76,
+        "sku": "SKU-2488",
+        "variants": "Sample",
+        "image": null
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "price": 980,
+        "stock": 85,
+        "sku": "SKU-2499",
+        "variants": "Regular",
+        "image": null
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "price": 1350,
+        "stock": 94,
+        "sku": "SKU-2510",
+        "variants": "Standard",
+        "image": null
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "price": 1720,
+        "stock": 103,
+        "sku": "SKU-2521",
+        "variants": "General",
+        "image": null
+      }
+    ],
+    "couriers": [
+      "Pathao",
+      "Steadfast",
+      "Paperfly",
+      "Carrybee"
+    ],
+    "allTags": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "paymentMethods": [
+      "Facebook",
+      "Website",
+      "WhatsApp",
+      "Manual",
+      "POS"
+    ],
+    "defaults": {
+      "source": "Facebook",
+      "delivery_charge": 60,
+      "invoice_slug": "INV-26000"
+    },
+    "toggles": {
+      "show_email": true,
+      "show_alt_number": true,
+      "mandatory_source": true,
+      "mandatory_shipping_note": true,
+      "mandatory_advance_txn": true,
+      "cross_sale": true
+    }
+  },
+  "Orders/Dashboard": {
+    "filters": {
+      "source": "",
+      "status": "",
+      "from": "2026-12-01",
+      "to": "2026-12-17",
+      "search": "",
+      "district": "",
+      "taken_by": "",
+      "product": "",
+      "courier": "",
+      "payment_status": "",
+      "processing_status": "",
+      "tag": ""
+    },
+    "hasFilter": true,
+    "result": {
+      "total": 812,
+      "revenue": 486250,
+      "breakdown": {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 424,
+        "Returned": 58,
+        "Cancelled": 71,
+        "Incomplete": 24
+      }
+    },
+    "sources": [
+      {
+        "code": "FB",
+        "label": "Facebook"
+      },
+      {
+        "code": "WEB",
+        "label": "Website"
+      },
+      {
+        "code": "WA",
+        "label": "WhatsApp"
+      },
+      {
+        "code": "MANUAL",
+        "label": "Manual"
+      },
+      {
+        "code": "POS",
+        "label": "POS"
+      }
+    ],
+    "statuses": [
+      "Pending",
+      "Processing",
+      "Shipped",
+      "Delivered",
+      "Returned",
+      "Cancelled",
+      "Incomplete"
+    ],
+    "couriers": [
+      "Pathao",
+      "Steadfast",
+      "Paperfly",
+      "Carrybee"
+    ],
+    "processingStatuses": [
+      "Processing",
+      "Call Confirmed",
+      "No Answer",
+      "Advance Pending",
+      "Ready to Ship",
+      "Cancel"
+    ]
+  },
+  "Orders/Index": {
+    "orders": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "rows": [
+      {
+        "id": 1000,
+        "invoice": "INV-26000",
+        "created": "17 Dec 2026",
+        "created_time": "10:24 AM",
+        "name": "Rahim Uddin",
+        "phone": "01700000000",
+        "address": "House 12, Road 3, Mirpur 10, Dhaka",
+        "items": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "variant_name": "Maroon / L",
+            "sku": "SKU-2400",
+            "qty": 1,
+            "price": 850,
+            "image": null,
+            "stock": 24
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "variant_name": "White / XL",
+            "sku": "SKU-2411",
+            "qty": 2,
+            "price": 1220,
+            "image": null,
+            "stock": 21
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "variant_name": "Floral / M",
+            "sku": "SKU-2422",
+            "qty": 3,
+            "price": 1590,
+            "image": null,
+            "stock": 18
+          }
+        ],
+        "items_text": "Cotton Three Piece - Maroon (L)",
+        "total": 850,
+        "fraud": {
+          "rate": 62.5,
+          "verdict": "safe",
+          "note": "Customer confirmed on call, deliver after 4 PM.",
+          "orders": 6,
+          "delivered": 14
+        },
+        "tags": [
+          "VIP",
+          "repeat"
+        ],
+        "site": "Facebook Page",
+        "site_label": "Facebook Page",
+        "source": "Facebook",
+        "source_label": "Facebook Page",
+        "status": "Pending",
+        "woo_status": null,
+        "woo_status_label": null,
+        "processing_status": "Processing",
+        "booking_status": "booked",
+        "tracking_id": "PTH8841200",
+        "courier_name": "Pathao",
+        "advance": 850,
+        "cod": 850,
+        "delivery_method": "Pathao - Inside Dhaka",
+        "zone": "Inside Dhaka",
+        "auto_call": "verified",
+        "pbx_calls": 6,
+        "call_state": {
+          "calls": 14,
+          "missed": 14,
+          "last_outcome": "answered",
+          "pending_callback": true
+        },
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "updated_ago": "12 minutes ago",
+        "processed_by": "Rahim Uddin",
+        "is_preorder": true,
+        "cross_sale": true,
+        "archived": false,
+        "suggested_method_id": 1003,
+        "suggested_reason": "Customer did not answer"
+      },
+      {
+        "id": 1007,
+        "invoice": "INV-26017",
+        "created": "16 Dec 2026",
+        "created_time": "12:05 PM",
+        "name": "Fatema Begum",
+        "phone": "01700000013",
+        "address": "House 13, Road 4, Uttara Sector 7, Chattogram",
+        "items": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "variant_name": "Maroon / L",
+            "sku": "SKU-2400",
+            "qty": 1,
+            "price": 850,
+            "image": null,
+            "stock": 24
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "variant_name": "White / XL",
+            "sku": "SKU-2411",
+            "qty": 2,
+            "price": 1220,
+            "image": null,
+            "stock": 21
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "variant_name": "Floral / M",
+            "sku": "SKU-2422",
+            "qty": 3,
+            "price": 1590,
+            "image": null,
+            "stock": 18
+          }
+        ],
+        "items_text": "Men's Panjabi - White (XL) x2",
+        "total": 1220,
+        "fraud": {
+          "rate": 69.5,
+          "verdict": "safe",
+          "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "orders": 17,
+          "delivered": 27
+        },
+        "tags": [
+          "VIP",
+          "repeat"
+        ],
+        "site": "ruposhi-fashion.example.com",
+        "site_label": "ruposhi-fashion.example.com",
+        "source": "Website",
+        "source_label": "ruposhi-fashion.example.com",
+        "status": "Processing",
+        "woo_status": "processing",
+        "woo_status_label": "Processing",
+        "processing_status": "Processing",
+        "booking_status": "booked",
+        "tracking_id": "PTH8841337",
+        "courier_name": "Steadfast",
+        "advance": 1220,
+        "cod": 1220,
+        "delivery_method": "Steadfast - Outside Dhaka",
+        "zone": "Outside Dhaka",
+        "auto_call": "queued",
+        "pbx_calls": 17,
+        "call_state": {
+          "calls": 27,
+          "missed": 27,
+          "last_outcome": "no_answer",
+          "pending_callback": true
+        },
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "updated_ago": "1 hour ago",
+        "processed_by": "Fatema Begum",
+        "is_preorder": true,
+        "cross_sale": true,
+        "archived": false,
+        "suggested_method_id": 1010,
+        "suggested_reason": "Wrong address"
+      },
+      {
+        "id": 1014,
+        "invoice": "INV-26034",
+        "created": "15 Dec 2026",
+        "created_time": "3:42 PM",
+        "name": "Karim Hossain",
+        "phone": "01700000026",
+        "address": "House 14, Road 5, Dhanmondi 27, Khulna",
+        "items": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "variant_name": "Maroon / L",
+            "sku": "SKU-2400",
+            "qty": 1,
+            "price": 850,
+            "image": null,
+            "stock": 24
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "variant_name": "White / XL",
+            "sku": "SKU-2411",
+            "qty": 2,
+            "price": 1220,
+            "image": null,
+            "stock": 21
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "variant_name": "Floral / M",
+            "sku": "SKU-2422",
+            "qty": 3,
+            "price": 1590,
+            "image": null,
+            "stock": 18
+          }
+        ],
+        "items_text": "Saree - Jamdani Style",
+        "total": 1590,
+        "fraud": {
+          "rate": 76.5,
+          "verdict": "risky",
+          "note": "Size L available ache, order confirm korbo?",
+          "orders": 28,
+          "delivered": 40
+        },
+        "tags": [
+          "VIP",
+          "repeat"
+        ],
+        "site": "WhatsApp",
+        "site_label": "WhatsApp",
+        "source": "WhatsApp",
+        "source_label": "WhatsApp",
+        "status": "Shipped",
+        "woo_status": null,
+        "woo_status_label": null,
+        "processing_status": "On Hold",
+        "booking_status": "pending",
+        "tracking_id": "PTH8841474",
+        "courier_name": "Paperfly",
+        "advance": 1590,
+        "cod": 1590,
+        "delivery_method": "Paperfly - Outside Dhaka",
+        "zone": "Inside Dhaka",
+        "auto_call": "no_answer",
+        "pbx_calls": 28,
+        "call_state": {
+          "calls": 40,
+          "missed": 40,
+          "last_outcome": "busy",
+          "pending_callback": true
+        },
+        "note": "Size L available ache, order confirm korbo?",
+        "updated_ago": "3 hours ago",
+        "processed_by": "Karim Hossain",
+        "is_preorder": true,
+        "cross_sale": true,
+        "archived": false,
+        "suggested_method_id": 1017,
+        "suggested_reason": "Customer changed mind"
+      },
+      {
+        "id": 1021,
+        "invoice": "INV-26051",
+        "created": "14 Dec 2026",
+        "created_time": "6:18 PM",
+        "name": "Nasrin Akter",
+        "phone": "01700000039",
+        "address": "House 15, Road 6, Mohammadpur, Rajshahi",
+        "items": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "variant_name": "Maroon / L",
+            "sku": "SKU-2400",
+            "qty": 1,
+            "price": 850,
+            "image": null,
+            "stock": 24
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "variant_name": "White / XL",
+            "sku": "SKU-2411",
+            "qty": 2,
+            "price": 1220,
+            "image": null,
+            "stock": 21
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "variant_name": "Floral / M",
+            "sku": "SKU-2422",
+            "qty": 3,
+            "price": 1590,
+            "image": null,
+            "stock": 18
+          }
+        ],
+        "items_text": "Kids T-Shirt Pack of 3, Linen Shirt - Sky Blue",
+        "total": 1960,
+        "fraud": {
+          "rate": 83.5,
+          "verdict": "low_sample",
+          "note": "Please call before delivery.",
+          "orders": 39,
+          "delivered": 53
+        },
+        "tags": [
+          "VIP",
+          "repeat"
+        ],
+        "site": "Facebook Page",
+        "site_label": "Facebook Page",
+        "source": "Manual",
+        "source_label": "Facebook Page",
+        "status": "Delivered",
+        "woo_status": "call-confirmed",
+        "woo_status_label": "Call Confirmed",
+        "processing_status": "Processing",
+        "booking_status": "booked",
+        "tracking_id": "PTH8841611",
+        "courier_name": "Carrybee",
+        "advance": 1960,
+        "cod": 1960,
+        "delivery_method": "Pathao - Inside Dhaka",
+        "zone": "Outside Dhaka",
+        "auto_call": "verified",
+        "pbx_calls": 39,
+        "call_state": {
+          "calls": 53,
+          "missed": 53,
+          "last_outcome": "answered",
+          "pending_callback": true
+        },
+        "note": "Please call before delivery.",
+        "updated_ago": "Yesterday",
+        "processed_by": "Nasrin Akter",
+        "is_preorder": true,
+        "cross_sale": true,
+        "archived": false,
+        "suggested_method_id": 1024,
+        "suggested_reason": "Price issue"
+      },
+      {
+        "id": 1028,
+        "invoice": "INV-26068",
+        "created": "13 Dec 2026",
+        "created_time": "8:30 PM",
+        "name": "Tanvir Hasan",
+        "phone": "01700000042",
+        "address": "House 16, Road 7, Badda, Sylhet",
+        "items": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "variant_name": "Maroon / L",
+            "sku": "SKU-2400",
+            "qty": 1,
+            "price": 850,
+            "image": null,
+            "stock": 24
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "variant_name": "White / XL",
+            "sku": "SKU-2411",
+            "qty": 2,
+            "price": 1220,
+            "image": null,
+            "stock": 21
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "variant_name": "Floral / M",
+            "sku": "SKU-2422",
+            "qty": 3,
+            "price": 1590,
+            "image": null,
+            "stock": 18
+          }
+        ],
+        "items_text": "Cotton Three Piece - Maroon (L)",
+        "total": 2330,
+        "fraud": {
+          "rate": 90.5,
+          "verdict": "safe",
+          "note": "Repeat customer, handle with care.",
+          "orders": 50,
+          "delivered": 66
+        },
+        "tags": [
+          "VIP",
+          "repeat"
+        ],
+        "site": "ruposhi-fashion.example.com",
+        "site_label": "ruposhi-fashion.example.com",
+        "source": "Facebook",
+        "source_label": "ruposhi-fashion.example.com",
+        "status": "Delivered",
+        "woo_status": null,
+        "woo_status_label": null,
+        "processing_status": "Processing",
+        "booking_status": "booked",
+        "tracking_id": "PTH8841748",
+        "courier_name": "Pathao",
+        "advance": 2330,
+        "cod": 2330,
+        "delivery_method": "Steadfast - Outside Dhaka",
+        "zone": "Inside Dhaka",
+        "auto_call": "tagged",
+        "pbx_calls": 50,
+        "call_state": {
+          "calls": 66,
+          "missed": 66,
+          "last_outcome": "no_answer",
+          "pending_callback": false
+        },
+        "note": "Repeat customer, handle with care.",
+        "updated_ago": "12 minutes ago",
+        "processed_by": "Tanvir Hasan",
+        "is_preorder": false,
+        "cross_sale": false,
+        "archived": false,
+        "suggested_method_id": 1031,
+        "suggested_reason": "Customer did not answer"
+      },
+      {
+        "id": 1035,
+        "invoice": "INV-26085",
+        "created": "12 Dec 2026",
+        "created_time": "9:15 AM",
+        "name": "Sharmin Sultana",
+        "phone": "01700000055",
+        "address": "House 17, Road 8, Agrabad, Barishal",
+        "items": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "variant_name": "Maroon / L",
+            "sku": "SKU-2400",
+            "qty": 1,
+            "price": 850,
+            "image": null,
+            "stock": 24
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "variant_name": "White / XL",
+            "sku": "SKU-2411",
+            "qty": 2,
+            "price": 1220,
+            "image": null,
+            "stock": 21
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "variant_name": "Floral / M",
+            "sku": "SKU-2422",
+            "qty": 3,
+            "price": 1590,
+            "image": null,
+            "stock": 18
+          }
+        ],
+        "items_text": "Men's Panjabi - White (XL) x2",
+        "total": 2700,
+        "fraud": {
+          "rate": 63.5,
+          "verdict": "safe",
+          "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "orders": 61,
+          "delivered": 79
+        },
+        "tags": [
+          "VIP",
+          "repeat"
+        ],
+        "site": "WhatsApp",
+        "site_label": "WhatsApp",
+        "source": "Website",
+        "source_label": "WhatsApp",
+        "status": "Processing",
+        "woo_status": "processing",
+        "woo_status_label": "Processing",
+        "processing_status": "Processing",
+        "booking_status": "booked",
+        "tracking_id": "PTH8841885",
+        "courier_name": "Steadfast",
+        "advance": 2700,
+        "cod": 2700,
+        "delivery_method": "Paperfly - Outside Dhaka",
+        "zone": "Outside Dhaka",
+        "auto_call": "verified",
+        "pbx_calls": 61,
+        "call_state": {
+          "calls": 79,
+          "missed": 79,
+          "last_outcome": "busy",
+          "pending_callback": true
+        },
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "updated_ago": "1 hour ago",
+        "processed_by": "Sharmin Sultana",
+        "is_preorder": true,
+        "cross_sale": true,
+        "archived": false,
+        "suggested_method_id": 1038,
+        "suggested_reason": "Wrong address"
+      },
+      {
+        "id": 1042,
+        "invoice": "INV-26102",
+        "created": "17 Dec 2026",
+        "created_time": "10:24 AM",
+        "name": "Arif Chowdhury",
+        "phone": "01700000068",
+        "address": "House 18, Road 9, Sonadanga, Rangpur",
+        "items": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "variant_name": "Maroon / L",
+            "sku": "SKU-2400",
+            "qty": 1,
+            "price": 850,
+            "image": null,
+            "stock": 24
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "variant_name": "White / XL",
+            "sku": "SKU-2411",
+            "qty": 2,
+            "price": 1220,
+            "image": null,
+            "stock": 21
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "variant_name": "Floral / M",
+            "sku": "SKU-2422",
+            "qty": 3,
+            "price": 1590,
+            "image": null,
+            "stock": 18
+          }
+        ],
+        "items_text": "Saree - Jamdani Style",
+        "total": 3070,
+        "fraud": {
+          "rate": 70.5,
+          "verdict": "risky",
+          "note": "Customer confirmed on call, deliver after 4 PM.",
+          "orders": 72,
+          "delivered": 92
+        },
+        "tags": [
+          "VIP",
+          "repeat"
+        ],
+        "site": "Facebook Page",
+        "site_label": "Facebook Page",
+        "source": "POS",
+        "source_label": "Facebook Page",
+        "status": "Shipped",
+        "woo_status": null,
+        "woo_status_label": null,
+        "processing_status": "On Hold",
+        "booking_status": "pending",
+        "tracking_id": "PTH8842022",
+        "courier_name": "Paperfly",
+        "advance": 3070,
+        "cod": 3070,
+        "delivery_method": "Pathao - Inside Dhaka",
+        "zone": "Inside Dhaka",
+        "auto_call": "queued",
+        "pbx_calls": 72,
+        "call_state": {
+          "calls": 92,
+          "missed": 92,
+          "last_outcome": "answered",
+          "pending_callback": true
+        },
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "updated_ago": "3 hours ago",
+        "processed_by": "Arif Chowdhury",
+        "is_preorder": true,
+        "cross_sale": true,
+        "archived": false,
+        "suggested_method_id": 1045,
+        "suggested_reason": "Customer changed mind"
+      },
+      {
+        "id": 1049,
+        "invoice": "INV-26119",
+        "created": "16 Dec 2026",
+        "created_time": "12:05 PM",
+        "name": "Mim Akter",
+        "phone": "01700000071",
+        "address": "House 19, Road 10, Shaheb Bazar, Cumilla",
+        "items": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "variant_name": "Maroon / L",
+            "sku": "SKU-2400",
+            "qty": 1,
+            "price": 850,
+            "image": null,
+            "stock": 24
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "variant_name": "White / XL",
+            "sku": "SKU-2411",
+            "qty": 2,
+            "price": 1220,
+            "image": null,
+            "stock": 21
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "variant_name": "Floral / M",
+            "sku": "SKU-2422",
+            "qty": 3,
+            "price": 1590,
+            "image": null,
+            "stock": 18
+          }
+        ],
+        "items_text": "Kids T-Shirt Pack of 3, Linen Shirt - Sky Blue",
+        "total": 3440,
+        "fraud": {
+          "rate": 77.5,
+          "verdict": "low_sample",
+          "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "orders": 83,
+          "delivered": 105
+        },
+        "tags": [
+          "VIP",
+          "repeat"
+        ],
+        "site": "ruposhi-fashion.example.com",
+        "site_label": "ruposhi-fashion.example.com",
+        "source": "Messenger",
+        "source_label": "ruposhi-fashion.example.com",
+        "status": "Pending",
+        "woo_status": "call-confirmed",
+        "woo_status_label": "Call Confirmed",
+        "processing_status": "Processing",
+        "booking_status": "booked",
+        "tracking_id": "PTH8842159",
+        "courier_name": "Carrybee",
+        "advance": 3440,
+        "cod": 3440,
+        "delivery_method": "Steadfast - Outside Dhaka",
+        "zone": "Outside Dhaka",
+        "auto_call": "no_answer",
+        "pbx_calls": 83,
+        "call_state": {
+          "calls": 105,
+          "missed": 105,
+          "last_outcome": "no_answer",
+          "pending_callback": true
+        },
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "updated_ago": "Yesterday",
+        "processed_by": "Mim Akter",
+        "is_preorder": true,
+        "cross_sale": true,
+        "archived": false,
+        "suggested_method_id": 1052,
+        "suggested_reason": "Price issue"
+      },
+      {
+        "id": 1056,
+        "invoice": "INV-26136",
+        "created": "15 Dec 2026",
+        "created_time": "3:42 PM",
+        "name": "Sakib Rahman",
+        "phone": "01700000084",
+        "address": "House 20, Road 11, Zindabazar, Narayanganj",
+        "items": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "variant_name": "Maroon / L",
+            "sku": "SKU-2400",
+            "qty": 1,
+            "price": 850,
+            "image": null,
+            "stock": 24
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "variant_name": "White / XL",
+            "sku": "SKU-2411",
+            "qty": 2,
+            "price": 1220,
+            "image": null,
+            "stock": 21
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "variant_name": "Floral / M",
+            "sku": "SKU-2422",
+            "qty": 3,
+            "price": 1590,
+            "image": null,
+            "stock": 18
+          }
+        ],
+        "items_text": "Cotton Three Piece - Maroon (L)",
+        "total": 3810,
+        "fraud": {
+          "rate": 84.5,
+          "verdict": "safe",
+          "note": "Size L available ache, order confirm korbo?",
+          "orders": 94,
+          "delivered": 118
+        },
+        "tags": [
+          "VIP",
+          "repeat"
+        ],
+        "site": "WhatsApp",
+        "site_label": "WhatsApp",
+        "source": "Facebook",
+        "source_label": "WhatsApp",
+        "status": "Delivered",
+        "woo_status": null,
+        "woo_status_label": null,
+        "processing_status": "Processing",
+        "booking_status": "booked",
+        "tracking_id": "PTH8842296",
+        "courier_name": "Pathao",
+        "advance": 3810,
+        "cod": 3810,
+        "delivery_method": "Paperfly - Outside Dhaka",
+        "zone": "Inside Dhaka",
+        "auto_call": "verified",
+        "pbx_calls": 94,
+        "call_state": {
+          "calls": 118,
+          "missed": 118,
+          "last_outcome": "busy",
+          "pending_callback": true
+        },
+        "note": "Size L available ache, order confirm korbo?",
+        "updated_ago": "12 minutes ago",
+        "processed_by": "Sakib Rahman",
+        "is_preorder": true,
+        "cross_sale": true,
+        "archived": false,
+        "suggested_method_id": 1059,
+        "suggested_reason": "Customer did not answer"
+      },
+      {
+        "id": 1063,
+        "invoice": "INV-26153",
+        "created": "14 Dec 2026",
+        "created_time": "6:18 PM",
+        "name": "Rupa Das",
+        "phone": "01700000097",
+        "address": "House 21, Road 3, Nathullabad, Gazipur",
+        "items": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "variant_name": "Maroon / L",
+            "sku": "SKU-2400",
+            "qty": 1,
+            "price": 850,
+            "image": null,
+            "stock": 24
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "variant_name": "White / XL",
+            "sku": "SKU-2411",
+            "qty": 2,
+            "price": 1220,
+            "image": null,
+            "stock": 21
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "variant_name": "Floral / M",
+            "sku": "SKU-2422",
+            "qty": 3,
+            "price": 1590,
+            "image": null,
+            "stock": 18
+          }
+        ],
+        "items_text": "Men's Panjabi - White (XL) x2",
+        "total": 980,
+        "fraud": {
+          "rate": 91.5,
+          "verdict": "safe",
+          "note": "Please call before delivery.",
+          "orders": 105,
+          "delivered": 131
+        },
+        "tags": [
+          "VIP",
+          "repeat"
+        ],
+        "site": "Facebook Page",
+        "site_label": "Facebook Page",
+        "source": "Website",
+        "source_label": "Facebook Page",
+        "status": "Returned",
+        "woo_status": "processing",
+        "woo_status_label": "Processing",
+        "processing_status": "Processing",
+        "booking_status": "booked",
+        "tracking_id": "PTH8842433",
+        "courier_name": "Steadfast",
+        "advance": 980,
+        "cod": 980,
+        "delivery_method": "Pathao - Inside Dhaka",
+        "zone": "Outside Dhaka",
+        "auto_call": "tagged",
+        "pbx_calls": 105,
+        "call_state": {
+          "calls": 131,
+          "missed": 131,
+          "last_outcome": "answered",
+          "pending_callback": false
+        },
+        "note": "Please call before delivery.",
+        "updated_ago": "1 hour ago",
+        "processed_by": "Rupa Das",
+        "is_preorder": false,
+        "cross_sale": false,
+        "archived": false,
+        "suggested_method_id": 1066,
+        "suggested_reason": "Wrong address"
+      },
+      {
+        "id": 1070,
+        "invoice": "INV-26170",
+        "created": "13 Dec 2026",
+        "created_time": "8:30 PM",
+        "name": "Imran Hossain",
+        "phone": "01700000000",
+        "address": "House 22, Road 4, Dhap, Mymensingh",
+        "items": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "variant_name": "Maroon / L",
+            "sku": "SKU-2400",
+            "qty": 1,
+            "price": 850,
+            "image": null,
+            "stock": 24
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "variant_name": "White / XL",
+            "sku": "SKU-2411",
+            "qty": 2,
+            "price": 1220,
+            "image": null,
+            "stock": 21
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "variant_name": "Floral / M",
+            "sku": "SKU-2422",
+            "qty": 3,
+            "price": 1590,
+            "image": null,
+            "stock": 18
+          }
+        ],
+        "items_text": "Saree - Jamdani Style",
+        "total": 1350,
+        "fraud": {
+          "rate": 64.5,
+          "verdict": "risky",
+          "note": "Repeat customer, handle with care.",
+          "orders": 116,
+          "delivered": 144
+        },
+        "tags": [
+          "VIP",
+          "repeat"
+        ],
+        "site": "ruposhi-fashion.example.com",
+        "site_label": "ruposhi-fashion.example.com",
+        "source": "WhatsApp",
+        "source_label": "ruposhi-fashion.example.com",
+        "status": "Cancelled",
+        "woo_status": null,
+        "woo_status_label": null,
+        "processing_status": "On Hold",
+        "booking_status": "pending",
+        "tracking_id": "PTH8842570",
+        "courier_name": "Paperfly",
+        "advance": 1350,
+        "cod": 1350,
+        "delivery_method": "Steadfast - Outside Dhaka",
+        "zone": "Inside Dhaka",
+        "auto_call": "verified",
+        "pbx_calls": 116,
+        "call_state": {
+          "calls": 144,
+          "missed": 144,
+          "last_outcome": "no_answer",
+          "pending_callback": true
+        },
+        "note": "Repeat customer, handle with care.",
+        "updated_ago": "3 hours ago",
+        "processed_by": "Imran Hossain",
+        "is_preorder": true,
+        "cross_sale": true,
+        "archived": false,
+        "suggested_method_id": 1073,
+        "suggested_reason": "Customer changed mind"
+      },
+      {
+        "id": 1077,
+        "invoice": "INV-26187",
+        "created": "12 Dec 2026",
+        "created_time": "9:15 AM",
+        "name": "Jannat Ferdous",
+        "phone": "01700000013",
+        "address": "House 23, Road 5, Kandirpar, Bogura",
+        "items": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "variant_name": "Maroon / L",
+            "sku": "SKU-2400",
+            "qty": 1,
+            "price": 850,
+            "image": null,
+            "stock": 24
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "variant_name": "White / XL",
+            "sku": "SKU-2411",
+            "qty": 2,
+            "price": 1220,
+            "image": null,
+            "stock": 21
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "variant_name": "Floral / M",
+            "sku": "SKU-2422",
+            "qty": 3,
+            "price": 1590,
+            "image": null,
+            "stock": 18
+          }
+        ],
+        "items_text": "Kids T-Shirt Pack of 3, Linen Shirt - Sky Blue",
+        "total": 1720,
+        "fraud": {
+          "rate": 71.5,
+          "verdict": "low_sample",
+          "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "orders": 127,
+          "delivered": 157
+        },
+        "tags": [
+          "VIP",
+          "repeat"
+        ],
+        "site": "WhatsApp",
+        "site_label": "WhatsApp",
+        "source": "Manual",
+        "source_label": "WhatsApp",
+        "status": "Delivered",
+        "woo_status": "call-confirmed",
+        "woo_status_label": "Call Confirmed",
+        "processing_status": "Processing",
+        "booking_status": "booked",
+        "tracking_id": "PTH8842707",
+        "courier_name": "Carrybee",
+        "advance": 1720,
+        "cod": 1720,
+        "delivery_method": "Paperfly - Outside Dhaka",
+        "zone": "Outside Dhaka",
+        "auto_call": "queued",
+        "pbx_calls": 127,
+        "call_state": {
+          "calls": 157,
+          "missed": 157,
+          "last_outcome": "busy",
+          "pending_callback": true
+        },
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "updated_ago": "Yesterday",
+        "processed_by": "Jannat Ferdous",
+        "is_preorder": true,
+        "cross_sale": true,
+        "archived": false,
+        "suggested_method_id": 1080,
+        "suggested_reason": "Price issue"
+      }
+    ],
+    "courierMethods": [
+      {
+        "id": 1000,
+        "name": "Pathao",
+        "label": "Pathao",
+        "type": "Pathao",
+        "class": "pathao",
+        "booking_mode": "live",
+        "charge": 60,
+        "charge_inside": 60,
+        "charge_outside": 60,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Pathao",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Steadfast",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Paperfly",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1007,
+        "name": "Steadfast",
+        "label": "Steadfast",
+        "type": "Steadfast",
+        "class": "steadfast",
+        "booking_mode": "shared",
+        "charge": 80,
+        "charge_inside": 80,
+        "charge_outside": 80,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Pathao",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Steadfast",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Paperfly",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1014,
+        "name": "Paperfly",
+        "label": "Paperfly",
+        "type": "Paperfly",
+        "class": "paperfly",
+        "booking_mode": "api",
+        "charge": 120,
+        "charge_inside": 120,
+        "charge_outside": 120,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Pathao",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Steadfast",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Paperfly",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1021,
+        "name": "Carrybee",
+        "label": "Carrybee",
+        "type": "Carrybee",
+        "class": "carrybee",
+        "booking_mode": "live",
+        "charge": 130,
+        "charge_inside": 130,
+        "charge_outside": 130,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Pathao",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Steadfast",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Paperfly",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1028,
+        "name": "Pathao",
+        "label": "Pathao",
+        "type": "Pathao",
+        "class": "pathao",
+        "booking_mode": "shared",
+        "charge": 150,
+        "charge_inside": 150,
+        "charge_outside": 150,
+        "is_default": false,
+        "is_preferred": false,
+        "has_store_id": false,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Pathao",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Steadfast",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Paperfly",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1035,
+        "name": "Steadfast",
+        "label": "Steadfast",
+        "type": "Steadfast",
+        "class": "steadfast",
+        "booking_mode": "api",
+        "charge": 60,
+        "charge_inside": 60,
+        "charge_outside": 60,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Pathao",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Steadfast",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Paperfly",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1042,
+        "name": "Paperfly",
+        "label": "Paperfly",
+        "type": "Paperfly",
+        "class": "paperfly",
+        "booking_mode": "live",
+        "charge": 80,
+        "charge_inside": 80,
+        "charge_outside": 80,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Pathao",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Steadfast",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Paperfly",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1049,
+        "name": "Carrybee",
+        "label": "Carrybee",
+        "type": "Carrybee",
+        "class": "carrybee",
+        "booking_mode": "shared",
+        "charge": 120,
+        "charge_inside": 120,
+        "charge_outside": 120,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Pathao",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Steadfast",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Paperfly",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1056,
+        "name": "Pathao",
+        "label": "Pathao",
+        "type": "Pathao",
+        "class": "pathao",
+        "booking_mode": "api",
+        "charge": 130,
+        "charge_inside": 130,
+        "charge_outside": 130,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Pathao",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Steadfast",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Paperfly",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1063,
+        "name": "Steadfast",
+        "label": "Steadfast",
+        "type": "Steadfast",
+        "class": "steadfast",
+        "booking_mode": "live",
+        "charge": 150,
+        "charge_inside": 150,
+        "charge_outside": 150,
+        "is_default": false,
+        "is_preferred": false,
+        "has_store_id": false,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Pathao",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Steadfast",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Paperfly",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1070,
+        "name": "Paperfly",
+        "label": "Paperfly",
+        "type": "Paperfly",
+        "class": "paperfly",
+        "booking_mode": "shared",
+        "charge": 60,
+        "charge_inside": 60,
+        "charge_outside": 60,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Pathao",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Steadfast",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Paperfly",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1077,
+        "name": "Carrybee",
+        "label": "Carrybee",
+        "type": "Carrybee",
+        "class": "carrybee",
+        "booking_mode": "api",
+        "charge": 80,
+        "charge_inside": 80,
+        "charge_outside": 80,
+        "is_default": true,
+        "is_preferred": true,
+        "has_store_id": true,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Pathao",
+            "is_default": true
+          },
+          {
+            "id": 1007,
+            "store_id": 1010,
+            "name": "Steadfast",
+            "is_default": true
+          },
+          {
+            "id": 1014,
+            "store_id": 1017,
+            "name": "Paperfly",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "unconnectedCouriers": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "pbx": {
+      "configured": true
+    },
+    "counts": {
+      "Pending": 86,
+      "Processing": 142,
+      "Shipped": 118,
+      "Delivered": 764,
+      "Returned": 58,
+      "Cancelled": 71,
+      "Incomplete": 24,
+      "Pending Return": 9,
+      "Pending Cancel": 6,
+      "Lost": 3,
+      "All": 1284,
+      "Archived": 210
+    },
+    "filters": {
+      "status": "All",
+      "search": "",
+      "per_page": 20,
+      "call": "",
+      "from": "",
+      "to": "",
+      "source": "",
+      "processed_by": "",
+      "product_code": "",
+      "tag": ""
+    },
+    "filterOptions": {
+      "sources": [
+        {
+          "code": "FB",
+          "label": "Facebook"
+        },
+        {
+          "code": "WEB",
+          "label": "Website"
+        },
+        {
+          "code": "WA",
+          "label": "WhatsApp"
+        },
+        {
+          "code": "MANUAL",
+          "label": "Manual"
+        },
+        {
+          "code": "POS",
+          "label": "Facebook"
+        },
+        {
+          "code": "FB",
+          "label": "Website"
+        },
+        {
+          "code": "WEB",
+          "label": "POS"
+        },
+        {
+          "code": "WA",
+          "label": "Messenger"
+        },
+        {
+          "code": "MANUAL",
+          "label": "Facebook"
+        },
+        {
+          "code": "POS",
+          "label": "Website"
+        },
+        {
+          "code": "FB",
+          "label": "WhatsApp"
+        },
+        {
+          "code": "WEB",
+          "label": "Manual"
+        }
+      ],
+      "staff": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        },
+        {
+          "id": 1042,
+          "name": "Arif Chowdhury"
+        },
+        {
+          "id": 1049,
+          "name": "Mim Akter"
+        },
+        {
+          "id": 1056,
+          "name": "Sakib Rahman"
+        },
+        {
+          "id": 1063,
+          "name": "Rupa Das"
+        },
+        {
+          "id": 1070,
+          "name": "Imran Hossain"
+        },
+        {
+          "id": 1077,
+          "name": "Jannat Ferdous"
+        }
+      ]
+    },
+    "pagination": {
+      "current": 1,
+      "last": 9,
+      "total": 850
+    },
+    "pendingCount": 14
+  },
+  "Orders/Invoice": {
+    "order": {
+      "id": 1000,
+      "invoice": "INV-26000",
+      "created": "17 Dec 2026",
+      "created_time": "10:24 AM",
+      "name": "Rahim Uddin",
+      "phone": "01700000000",
+      "address": "House 12, Road 3, Mirpur 10, Dhaka",
+      "items": [
+        {
+          "id": 1000,
+          "name": "Cotton Three Piece - Maroon",
+          "variant_name": "Maroon / L",
+          "sku": "SKU-2400",
+          "qty": 1,
+          "price": 850,
+          "image": null,
+          "stock": 24
+        },
+        {
+          "id": 1007,
+          "name": "Men's Panjabi - White",
+          "variant_name": "White / XL",
+          "sku": "SKU-2411",
+          "qty": 2,
+          "price": 1220,
+          "image": null,
+          "stock": 21
+        },
+        {
+          "id": 1014,
+          "name": "Women's Kurti - Floral",
+          "variant_name": "Floral / M",
+          "sku": "SKU-2422",
+          "qty": 3,
+          "price": 1590,
+          "image": null,
+          "stock": 18
+        },
+        {
+          "id": 1021,
+          "name": "Denim Pant - Slim Fit",
+          "variant_name": "Navy / 32",
+          "sku": "SKU-2433",
+          "qty": 1,
+          "price": 1960,
+          "image": null,
+          "stock": 15
+        },
+        {
+          "id": 1028,
+          "name": "Saree - Jamdani Style",
+          "variant_name": "Maroon / L",
+          "sku": "SKU-2444",
+          "qty": 2,
+          "price": 2330,
+          "image": null,
+          "stock": 12
+        },
+        {
+          "id": 1035,
+          "name": "Kids T-Shirt Pack of 3",
+          "variant_name": "White / XL",
+          "sku": "SKU-2455",
+          "qty": 3,
+          "price": 2700,
+          "image": null,
+          "stock": 9
+        },
+        {
+          "id": 1042,
+          "name": "Hoodie - Winter Edition",
+          "variant_name": "Floral / M",
+          "sku": "SKU-2466",
+          "qty": 1,
+          "price": 3070,
+          "image": null,
+          "stock": 6
+        },
+        {
+          "id": 1049,
+          "name": "Leather Sandal",
+          "variant_name": "Navy / 32",
+          "sku": "SKU-2477",
+          "qty": 2,
+          "price": 3440,
+          "image": null,
+          "stock": 3
+        },
+        {
+          "id": 1056,
+          "name": "Premium Polo Shirt",
+          "variant_name": "Maroon / L",
+          "sku": "SKU-2488",
+          "qty": 3,
+          "price": 3810,
+          "image": null,
+          "stock": 0
+        },
+        {
+          "id": 1063,
+          "name": "Abaya - Black",
+          "variant_name": "White / XL",
+          "sku": "SKU-2499",
+          "qty": 1,
+          "price": 980,
+          "image": null,
+          "stock": -3
+        },
+        {
+          "id": 1070,
+          "name": "Linen Shirt - Sky Blue",
+          "variant_name": "Floral / M",
+          "sku": "SKU-2510",
+          "qty": 2,
+          "price": 1350,
+          "image": null,
+          "stock": -6
+        },
+        {
+          "id": 1077,
+          "name": "Georgette Hijab",
+          "variant_name": "Navy / 32",
+          "sku": "SKU-2521",
+          "qty": 3,
+          "price": 1720,
+          "image": null,
+          "stock": -9
+        }
+      ],
+      "items_text": "Cotton Three Piece - Maroon (L)",
+      "total": 850,
+      "fraud": {
+        "rate": 62.5,
+        "verdict": "safe",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "orders": 6,
+        "delivered": 14
+      },
+      "tags": [
+        "VIP",
+        "repeat"
+      ],
+      "site": "Facebook Page",
+      "site_label": "Facebook Page",
+      "source": "Facebook",
+      "source_label": "Facebook Page",
+      "status": "Pending",
+      "woo_status": null,
+      "woo_status_label": null,
+      "processing_status": "Processing",
+      "booking_status": "booked",
+      "tracking_id": "PTH8841200",
+      "courier_name": "Pathao",
+      "advance": 850,
+      "cod": 850,
+      "delivery_method": "Pathao - Inside Dhaka",
+      "zone": "Inside Dhaka",
+      "auto_call": "verified",
+      "pbx_calls": 6,
+      "call_state": {
+        "calls": 14,
+        "missed": 14,
+        "last_outcome": "answered",
+        "pending_callback": true
+      },
+      "note": "Customer confirmed on call, deliver after 4 PM.",
+      "updated_ago": "12 minutes ago",
+      "processed_by": "Rahim Uddin",
+      "is_preorder": true,
+      "cross_sale": true,
+      "archived": false,
+      "subtotal": 850,
+      "discount": 60,
+      "delivery_charge": 60,
+      "due": "2026-12-17T10:00:00+06:00",
+      "payment_method": "bKash"
+    },
+    "business": {
+      "name": "Ruposhi Fashion House",
+      "mobile": "01700000000",
+      "address": "House 12, Road 3, Mirpur 10, Dhaka"
+    },
+    "template": "classic",
+    "showSku": true
+  },
+  "Orders/PackingSlip": {
+    "order": {
+      "invoice": "INV-26000",
+      "customer_name": "Rahim Uddin",
+      "customer_phone": "01700000000",
+      "address": "House 12, Road 3, Mirpur 10, Dhaka",
+      "area": "Mirpur 10",
+      "district": "Dhaka",
+      "cod": 850,
+      "courier": "Pathao",
+      "tracking_id": "PTH8841200",
+      "consignment_id": 1003,
+      "items": [
+        {
+          "name": "Cotton Three Piece - Maroon",
+          "qty": 1
+        },
+        {
+          "name": "Men's Panjabi - White",
+          "qty": 2
+        },
+        {
+          "name": "Women's Kurti - Floral",
+          "qty": 3
+        },
+        {
+          "name": "Denim Pant - Slim Fit",
+          "qty": 1
+        },
+        {
+          "name": "Saree - Jamdani Style",
+          "qty": 2
+        },
+        {
+          "name": "Kids T-Shirt Pack of 3",
+          "qty": 3
+        },
+        {
+          "name": "Hoodie - Winter Edition",
+          "qty": 1
+        },
+        {
+          "name": "Leather Sandal",
+          "qty": 2
+        },
+        {
+          "name": "Premium Polo Shirt",
+          "qty": 3
+        },
+        {
+          "name": "Abaya - Black",
+          "qty": 1
+        },
+        {
+          "name": "Linen Shirt - Sky Blue",
+          "qty": 2
+        },
+        {
+          "name": "Georgette Hijab",
+          "qty": 3
+        }
+      ],
+      "delivery_note": "Customer confirmed on call, deliver after 4 PM."
+    },
+    "shop": {
+      "name": "Ruposhi Fashion House",
+      "mobile": "01700000000",
+      "address": "House 12, Road 3, Mirpur 10, Dhaka"
+    },
+    "template": "classic",
+    "doc": "packing-slip"
+  },
+  "Orders/PosIndex": {
+    "rows": [
+      {
+        "id": 1000,
+        "invoice": "INV-26000",
+        "when": "12 minutes ago",
+        "customer": "Rahim Uddin",
+        "phone": "01700000000",
+        "items": 6,
+        "total": 850,
+        "status": "Pending"
+      },
+      {
+        "id": 1007,
+        "invoice": "INV-26017",
+        "when": "1 hour ago",
+        "customer": "Fatema Begum",
+        "phone": "01700000013",
+        "items": 17,
+        "total": 1220,
+        "status": "Processing"
+      },
+      {
+        "id": 1014,
+        "invoice": "INV-26034",
+        "when": "3 hours ago",
+        "customer": "Karim Hossain",
+        "phone": "01700000026",
+        "items": 28,
+        "total": 1590,
+        "status": "Shipped"
+      },
+      {
+        "id": 1021,
+        "invoice": "INV-26051",
+        "when": "Yesterday",
+        "customer": "Nasrin Akter",
+        "phone": "01700000039",
+        "items": 39,
+        "total": 1960,
+        "status": "Delivered"
+      },
+      {
+        "id": 1028,
+        "invoice": "INV-26068",
+        "when": "2 days ago",
+        "customer": "Tanvir Hasan",
+        "phone": "01700000042",
+        "items": 50,
+        "total": 2330,
+        "status": "Delivered"
+      },
+      {
+        "id": 1035,
+        "invoice": "INV-26085",
+        "when": "12 minutes ago",
+        "customer": "Sharmin Sultana",
+        "phone": "01700000055",
+        "items": 61,
+        "total": 2700,
+        "status": "Processing"
+      },
+      {
+        "id": 1042,
+        "invoice": "INV-26102",
+        "when": "1 hour ago",
+        "customer": "Arif Chowdhury",
+        "phone": "01700000068",
+        "items": 72,
+        "total": 3070,
+        "status": "Shipped"
+      },
+      {
+        "id": 1049,
+        "invoice": "INV-26119",
+        "when": "3 hours ago",
+        "customer": "Mim Akter",
+        "phone": "01700000071",
+        "items": 83,
+        "total": 3440,
+        "status": "Pending"
+      },
+      {
+        "id": 1056,
+        "invoice": "INV-26136",
+        "when": "Yesterday",
+        "customer": "Sakib Rahman",
+        "phone": "01700000084",
+        "items": 94,
+        "total": 3810,
+        "status": "Delivered"
+      },
+      {
+        "id": 1063,
+        "invoice": "INV-26153",
+        "when": "2 days ago",
+        "customer": "Rupa Das",
+        "phone": "01700000097",
+        "items": 105,
+        "total": 980,
+        "status": "Returned"
+      },
+      {
+        "id": 1070,
+        "invoice": "INV-26170",
+        "when": "12 minutes ago",
+        "customer": "Imran Hossain",
+        "phone": "01700000000",
+        "items": 116,
+        "total": 1350,
+        "status": "Cancelled"
+      },
+      {
+        "id": 1077,
+        "invoice": "INV-26187",
+        "when": "1 hour ago",
+        "customer": "Jannat Ferdous",
+        "phone": "01700000013",
+        "items": 127,
+        "total": 1720,
+        "status": "Delivered"
+      }
+    ],
+    "summary": {
+      "today_sales": 486250,
+      "today_orders": 6,
+      "month_sales": 486250,
+      "month_orders": 6,
+      "range_sales": 486250,
+      "range_orders": 6
+    },
+    "filters": {
+      "search": "",
+      "from": "",
+      "to": "",
+      "per_page": 20
+    },
+    "pagination": {
+      "current": 1,
+      "last": 9,
+      "total": 850
+    }
+  },
+  "Orders/Preorders": {
+    "orders": [
+      {
+        "id": 1000,
+        "invoice": "INV-26000",
+        "name": "Rahim Uddin",
+        "phone": "01700000000",
+        "items_text": "Cotton Three Piece - Maroon (L)",
+        "reason": "Stock coming",
+        "notify_date": "2026-12-17",
+        "notified": true,
+        "status": "Pending",
+        "total": 850
+      },
+      {
+        "id": 1007,
+        "invoice": "INV-26017",
+        "name": "Fatema Begum",
+        "phone": "01700000013",
+        "items_text": "Men's Panjabi - White (XL) x2",
+        "reason": "Customer asked to wait",
+        "notify_date": "2026-12-16",
+        "notified": true,
+        "status": "Processing",
+        "total": 1220
+      },
+      {
+        "id": 1014,
+        "invoice": "INV-26034",
+        "name": "Karim Hossain",
+        "phone": "01700000026",
+        "items_text": "Saree - Jamdani Style",
+        "reason": "Salary date",
+        "notify_date": "2026-12-15",
+        "notified": true,
+        "status": "Shipped",
+        "total": 1590
+      },
+      {
+        "id": 1021,
+        "invoice": "INV-26051",
+        "name": "Nasrin Akter",
+        "phone": "01700000039",
+        "items_text": "Kids T-Shirt Pack of 3, Linen Shirt - Sky Blue",
+        "reason": "Size not available",
+        "notify_date": "2026-12-14",
+        "notified": true,
+        "status": "Delivered",
+        "total": 1960
+      },
+      {
+        "id": 1028,
+        "invoice": "INV-26068",
+        "name": "Tanvir Hasan",
+        "phone": "01700000042",
+        "items_text": "Cotton Three Piece - Maroon (L)",
+        "reason": "Courier area closed",
+        "notify_date": "2026-12-13",
+        "notified": false,
+        "status": "Delivered",
+        "total": 2330
+      },
+      {
+        "id": 1035,
+        "invoice": "INV-26085",
+        "name": "Sharmin Sultana",
+        "phone": "01700000055",
+        "items_text": "Men's Panjabi - White (XL) x2",
+        "reason": "Stock coming",
+        "notify_date": "2026-12-12",
+        "notified": true,
+        "status": "Processing",
+        "total": 2700
+      },
+      {
+        "id": 1042,
+        "invoice": "INV-26102",
+        "name": "Arif Chowdhury",
+        "phone": "01700000068",
+        "items_text": "Saree - Jamdani Style",
+        "reason": "Customer asked to wait",
+        "notify_date": "2026-12-11",
+        "notified": true,
+        "status": "Shipped",
+        "total": 3070
+      },
+      {
+        "id": 1049,
+        "invoice": "INV-26119",
+        "name": "Mim Akter",
+        "phone": "01700000071",
+        "items_text": "Kids T-Shirt Pack of 3, Linen Shirt - Sky Blue",
+        "reason": "Salary date",
+        "notify_date": "2026-12-10",
+        "notified": true,
+        "status": "Pending",
+        "total": 3440
+      },
+      {
+        "id": 1056,
+        "invoice": "INV-26136",
+        "name": "Sakib Rahman",
+        "phone": "01700000084",
+        "items_text": "Cotton Three Piece - Maroon (L)",
+        "reason": "Size not available",
+        "notify_date": "2026-12-09",
+        "notified": true,
+        "status": "Delivered",
+        "total": 3810
+      },
+      {
+        "id": 1063,
+        "invoice": "INV-26153",
+        "name": "Rupa Das",
+        "phone": "01700000097",
+        "items_text": "Men's Panjabi - White (XL) x2",
+        "reason": "Courier area closed",
+        "notify_date": "2026-12-08",
+        "notified": false,
+        "status": "Returned",
+        "total": 980
+      },
+      {
+        "id": 1070,
+        "invoice": "INV-26170",
+        "name": "Imran Hossain",
+        "phone": "01700000000",
+        "items_text": "Saree - Jamdani Style",
+        "reason": "Stock coming",
+        "notify_date": "2026-12-07",
+        "notified": true,
+        "status": "Cancelled",
+        "total": 1350
+      },
+      {
+        "id": 1077,
+        "invoice": "INV-26187",
+        "name": "Jannat Ferdous",
+        "phone": "01700000013",
+        "items_text": "Kids T-Shirt Pack of 3, Linen Shirt - Sky Blue",
+        "reason": "Customer asked to wait",
+        "notify_date": "2026-12-06",
+        "notified": true,
+        "status": "Delivered",
+        "total": 1720
+      }
+    ],
+    "counts": {
+      "Pending": 86,
+      "Processing": 142,
+      "Shipped": 118,
+      "Delivered": 764,
+      "Returned": 58,
+      "Cancelled": 71,
+      "Incomplete": 24,
+      "Pending Return": 9,
+      "Pending Cancel": 6,
+      "Lost": 3,
+      "all": 34,
+      "notified": 11,
+      "pending": 23
+    },
+    "tab": "all",
+    "reasons": [
+      "Stock coming",
+      "Customer asked to wait",
+      "Salary date",
+      "Size not available",
+      "Courier area closed"
+    ],
+    "filters": {
+      "reason": "",
+      "code": ""
+    }
+  },
+  "Orders/Show": {
+    "order": {
+      "id": 1000,
+      "invoice": "INV-26000",
+      "created": "17 Dec 2026",
+      "created_time": "10:24 AM",
+      "name": "Rahim Uddin",
+      "phone": "01700000000",
+      "address": "House 12, Road 3, Mirpur 10, Dhaka",
+      "items": [
+        {
+          "id": 1000,
+          "name": "Cotton Three Piece - Maroon",
+          "variant_name": "Maroon / L",
+          "sku": "SKU-2400",
+          "qty": 1,
+          "price": 1250,
+          "image": null,
+          "stock": 24
+        },
+        {
+          "id": 1007,
+          "name": "Men's Panjabi - White",
+          "variant_name": "White / XL",
+          "sku": "SKU-2411",
+          "qty": 1,
+          "price": 1220,
+          "image": null,
+          "stock": 21
+        }
+      ],
+      "items_text": "Cotton Three Piece - Maroon (L)",
+      "total": 2430,
+      "fraud": {
+        "rate": 83,
+        "verdict": "good",
+        "note": "5 of 6 past parcels delivered",
+        "orders": 6,
+        "delivered": 5
+      },
+      "tags": [
+        "VIP",
+        "repeat"
+      ],
+      "site": "Facebook Page",
+      "site_label": "Facebook Page",
+      "source": "Facebook",
+      "source_label": "Facebook Page",
+      "status": "Pending",
+      "woo_status": null,
+      "woo_status_label": null,
+      "processing_status": "Call Confirmed",
+      "booking_status": null,
+      "tracking_id": null,
+      "courier_name": "Pathao",
+      "advance": 200,
+      "cod": 2230,
+      "delivery_method": "Pathao",
+      "zone": "Inside Dhaka",
+      "auto_call": "verified",
+      "pbx_calls": 6,
+      "call_state": {
+        "calls": 14,
+        "missed": 14,
+        "last_outcome": "answered",
+        "pending_callback": true
+      },
+      "note": "Customer confirmed on call, deliver after 4 PM.",
+      "updated_ago": "12 minutes ago",
+      "processed_by": "Rahim Uddin",
+      "is_preorder": false,
+      "cross_sale": false,
+      "archived": false,
+      "email": "seller1@example.com",
+      "district": "Dhaka",
+      "area": "Mirpur 10",
+      "subtotal": 2470,
+      "discount": 100,
+      "delivery_charge": 60,
+      "advance_collected": true,
+      "advance_amount": 200,
+      "advance_method": "bKash",
+      "advance_refunded": 0,
+      "due": 2230,
+      "txn_id": 1003,
+      "alt_phone": "01700000000",
+      "delivery_method_select": "Pathao",
+      "booked_courier": "Pathao",
+      "delivery_note": "Customer confirmed on call, deliver after 4 PM.",
+      "shipping_note": "Customer confirmed on call, deliver after 4 PM.",
+      "cancellation_reason": "Customer did not answer",
+      "payment_method": "bKash",
+      "ip": "203.0.113.24",
+      "device": "Android - Chrome",
+      "created_ago": "12 minutes ago",
+      "attachments": [],
+      "approved_at": "2026-12-17T10:00:00+06:00",
+      "courier_method_id": 1003,
+      "courier_label": "Pathao",
+      "courier_status": null,
+      "consignment_id": null,
+      "pickup_store_name": "Ruposhi Fashion House",
+      "shipped_at": null,
+      "history": [
+        {
+          "text": "Order created from Facebook Page",
+          "time": "10:24 AM",
+          "date": "2026-12-17"
+        },
+        {
+          "text": "Customer answered the confirmation call",
+          "time": "10:41 AM",
+          "date": "2026-12-17"
+        },
+        {
+          "text": "Advance 200 taka received by bKash",
+          "time": "11:05 AM",
+          "date": "2026-12-17"
+        }
+      ],
+      "activities": [
+        {
+          "kind": "order",
+          "text": "Order created from Facebook Page",
+          "time": "12 minutes ago",
+          "date": "2026-12-17"
+        },
+        {
+          "kind": "call",
+          "text": "Confirmation call answered - deliver after 4 PM",
+          "time": "8 minutes ago",
+          "date": "2026-12-17"
+        }
+      ],
+      "customer_name": "Rahim Uddin"
+    },
+    "customer": {
+      "orders": 6,
+      "delivered": 5,
+      "returned": 1,
+      "cancelled": 0,
+      "rate": 83,
+      "verdict": "good",
+      "note": "Repeat customer - 6 orders, 5 delivered.",
+      "per_courier": {
+        "Pathao": {
+          "rate": 100,
+          "total": 4,
+          "success": 4,
+          "cancelled": 0
+        },
+        "Steadfast": {
+          "rate": 50,
+          "total": 2,
+          "success": 1,
+          "cancelled": 1
+        }
+      },
+      "network": [
+        {
+          "courier": "Pathao",
+          "rate": 92
+        },
+        {
+          "courier": "Steadfast",
+          "rate": 85
+        },
+        {
+          "courier": "Paperfly",
+          "rate": null
+        }
+      ],
+      "headline": "Repeat customer",
+      "is_returning": true
+    },
+    "couriers": [
+      "Pathao",
+      "Steadfast",
+      "Paperfly",
+      "Carrybee"
+    ],
+    "courierMethods": [
+      {
+        "id": 1000,
+        "name": "Pathao",
+        "label": "Pathao",
+        "type": "PATHAO",
+        "class": "pathao",
+        "booking_mode": "live",
+        "charge": 60,
+        "is_default": true,
+        "is_preferred": true,
+        "suggested": true,
+        "has_store_id": true,
+        "suggested_reason": "Fastest in Dhaka",
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House - Mirpur",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1007,
+        "name": "Steadfast",
+        "label": "Steadfast",
+        "type": "STEADFAST",
+        "class": "steadfast",
+        "booking_mode": "live",
+        "charge": 80,
+        "is_default": false,
+        "is_preferred": false,
+        "suggested": false,
+        "has_store_id": true,
+        "suggested_reason": null,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House - Mirpur",
+            "is_default": true
+          }
+        ]
+      },
+      {
+        "id": 1014,
+        "name": "Paperfly",
+        "label": "Paperfly",
+        "type": "PAPERFLY",
+        "class": "paperfly",
+        "booking_mode": "live",
+        "charge": 70,
+        "is_default": false,
+        "is_preferred": false,
+        "suggested": false,
+        "has_store_id": true,
+        "suggested_reason": null,
+        "stores": [
+          {
+            "id": 1000,
+            "store_id": 1003,
+            "name": "Ruposhi Fashion House - Mirpur",
+            "is_default": true
+          }
+        ]
+      }
+    ],
+    "unconnectedCouriers": [
+      {
+        "type": "CARRYBEE",
+        "label": "Carrybee"
+      }
+    ],
+    "sources": [
+      {
+        "code": "FB",
+        "label": "Facebook"
+      },
+      {
+        "code": "WEB",
+        "label": "Website"
+      },
+      {
+        "code": "WA",
+        "label": "WhatsApp"
+      },
+      {
+        "code": "MANUAL",
+        "label": "Manual"
+      },
+      {
+        "code": "POS",
+        "label": "POS"
+      }
+    ],
+    "products": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "price": 850,
+        "stock": 4
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "price": 1220,
+        "stock": 13
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "price": 1590,
+        "stock": 22
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "price": 1960,
+        "stock": 31
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "price": 2330,
+        "stock": 40
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "price": 2700,
+        "stock": 49
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "price": 3070,
+        "stock": 58
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "price": 3440,
+        "stock": 67
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "price": 3810,
+        "stock": 76
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "price": 980,
+        "stock": 85
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "price": 1350,
+        "stock": 94
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "price": 1720,
+        "stock": 103
+      }
+    ],
+    "processingStatuses": [
+      "Processing",
+      "Call Confirmed",
+      "No Answer",
+      "Advance Pending",
+      "Ready to Ship",
+      "Cancel"
+    ],
+    "changeStatusOptions": [
+      "Processing",
+      "Call Confirmed",
+      "No Answer",
+      "Advance Pending",
+      "Ready to Ship",
+      "Cancel"
+    ],
+    "deliverableByHand": true,
+    "cancelReasons": [
+      "Customer did not answer",
+      "Customer changed mind",
+      "Wrong address",
+      "Duplicate order",
+      "Out of stock",
+      "Price too high"
+    ],
+    "pendingCount": 14
+  },
+  "Orders/SuperEdit": {
+    "order": {
+      "status": "Pending",
+      "id": 1000,
+      "invoice": "INV-26000",
+      "name": "Rahim Uddin",
+      "phone": "01700000000",
+      "items_text": "Cotton Three Piece - Maroon (L)",
+      "total": 850
+    },
+    "searched": false,
+    "statuses": [
+      "Pending",
+      "Processing",
+      "Shipped",
+      "Delivered",
+      "Delivered",
+      "Processing",
+      "Shipped",
+      "Pending"
+    ],
+    "recent": [
+      {
+        "text": "Customer confirmed on call, deliver after 4 PM.",
+        "time": "12 minutes ago",
+        "by": "Rahim Uddin"
+      },
+      {
+        "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "time": "1 hour ago",
+        "by": "Fatema Begum"
+      },
+      {
+        "text": "Size L available ache, order confirm korbo?",
+        "time": "3 hours ago",
+        "by": "Karim Hossain"
+      },
+      {
+        "text": "Please call before delivery.",
+        "time": "Yesterday",
+        "by": "Nasrin Akter"
+      },
+      {
+        "text": "Repeat customer, handle with care.",
+        "time": "2 days ago",
+        "by": "Tanvir Hasan"
+      },
+      {
+        "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "time": "12 minutes ago",
+        "by": "Sharmin Sultana"
+      },
+      {
+        "text": "Customer confirmed on call, deliver after 4 PM.",
+        "time": "1 hour ago",
+        "by": "Arif Chowdhury"
+      },
+      {
+        "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "time": "3 hours ago",
+        "by": "Mim Akter"
+      },
+      {
+        "text": "Size L available ache, order confirm korbo?",
+        "time": "Yesterday",
+        "by": "Sakib Rahman"
+      },
+      {
+        "text": "Please call before delivery.",
+        "time": "2 days ago",
+        "by": "Rupa Das"
+      },
+      {
+        "text": "Repeat customer, handle with care.",
+        "time": "12 minutes ago",
+        "by": "Imran Hossain"
+      },
+      {
+        "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "time": "1 hour ago",
+        "by": "Jannat Ferdous"
+      }
+    ]
+  }
+}

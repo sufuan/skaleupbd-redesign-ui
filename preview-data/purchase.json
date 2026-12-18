@@ -1,0 +1,2372 @@
+{
+  "Purchase/Create": {
+    "products": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400",
+        "cost": 850,
+        "stock_qty": 4,
+        "reserved_qty": 4,
+        "image": null,
+        "alert_qty": 4
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "sku": "SKU-2411",
+        "cost": 1220,
+        "stock_qty": 13,
+        "reserved_qty": 13,
+        "image": null,
+        "alert_qty": 13
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "sku": "SKU-2422",
+        "cost": 1590,
+        "stock_qty": 22,
+        "reserved_qty": 22,
+        "image": null,
+        "alert_qty": 22
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433",
+        "cost": 1960,
+        "stock_qty": 31,
+        "reserved_qty": 31,
+        "image": null,
+        "alert_qty": 31
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "sku": "SKU-2444",
+        "cost": 2330,
+        "stock_qty": 40,
+        "reserved_qty": 40,
+        "image": null,
+        "alert_qty": 40
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455",
+        "cost": 2700,
+        "stock_qty": 49,
+        "reserved_qty": 49,
+        "image": null,
+        "alert_qty": 49
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "sku": "SKU-2466",
+        "cost": 3070,
+        "stock_qty": 58,
+        "reserved_qty": 58,
+        "image": null,
+        "alert_qty": 58
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "sku": "SKU-2477",
+        "cost": 3440,
+        "stock_qty": 67,
+        "reserved_qty": 67,
+        "image": null,
+        "alert_qty": 67
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "sku": "SKU-2488",
+        "cost": 3810,
+        "stock_qty": 76,
+        "reserved_qty": 76,
+        "image": null,
+        "alert_qty": 76
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "sku": "SKU-2499",
+        "cost": 980,
+        "stock_qty": 85,
+        "reserved_qty": 85,
+        "image": null,
+        "alert_qty": 85
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510",
+        "cost": 1350,
+        "stock_qty": 94,
+        "reserved_qty": 94,
+        "image": null,
+        "alert_qty": 94
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "sku": "SKU-2521",
+        "cost": 1720,
+        "stock_qty": 103,
+        "reserved_qty": 103,
+        "image": null,
+        "alert_qty": 103
+      }
+    ],
+    "suppliers": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "phone": "01700000000"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "phone": "01700000013"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "phone": "01700000026"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "phone": "01700000039"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "phone": "01700000042"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "phone": "01700000055"
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "phone": "01700000068"
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "phone": "01700000071"
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "phone": "01700000084"
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "phone": "01700000097"
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "phone": "01700000000"
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "phone": "01700000013"
+      }
+    ],
+    "today": "2026-12-17T10:00:00+06:00"
+  },
+  "Purchase/Dashboard": {
+    "rightNow": {
+      "owed": 6,
+      "overdue": "2026-12-17T10:00:00+06:00",
+      "overdueSuppliers": "Baburhat Textile",
+      "goodsNotReceived": 6,
+      "goodsNotReceivedValue": 850,
+      "lowStock": 4
+    },
+    "periodKey": "Sample",
+    "supplierFilter": "Baburhat Textile",
+    "suppliers": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "phone": "01700000000"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "phone": "01700000013"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "phone": "01700000026"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "phone": "01700000039"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "phone": "01700000042"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "phone": "01700000055"
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "phone": "01700000068"
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "phone": "01700000071"
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "phone": "01700000084"
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "phone": "01700000097"
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "phone": "01700000000"
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "phone": "01700000013"
+      }
+    ],
+    "period": {
+      "purchased": 186,
+      "purchasesCount": 6,
+      "paid": 850,
+      "receivedValue": 850
+    },
+    "topSuppliers": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "amount": 850,
+        "purchases": 8
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "amount": 1220,
+        "purchases": 25
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "amount": 1590,
+        "purchases": 42
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "amount": 1960,
+        "purchases": 59
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "amount": 2330,
+        "purchases": 76
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "amount": 2700,
+        "purchases": 93
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "amount": 3070,
+        "purchases": 110
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "amount": 3440,
+        "purchases": 127
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "amount": 3810,
+        "purchases": 144
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "amount": 980,
+        "purchases": 161
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "amount": 1350,
+        "purchases": 178
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "amount": 1720,
+        "purchases": 195
+      }
+    ],
+    "mostBought": [
+      {
+        "name": "Rahim Uddin",
+        "sku": "SKU-2400",
+        "qty": 4,
+        "amount": 850
+      },
+      {
+        "name": "Fatema Begum",
+        "sku": "SKU-2411",
+        "qty": 13,
+        "amount": 1220
+      },
+      {
+        "name": "Karim Hossain",
+        "sku": "SKU-2422",
+        "qty": 22,
+        "amount": 1590
+      },
+      {
+        "name": "Nasrin Akter",
+        "sku": "SKU-2433",
+        "qty": 31,
+        "amount": 1960
+      },
+      {
+        "name": "Tanvir Hasan",
+        "sku": "SKU-2444",
+        "qty": 40,
+        "amount": 2330
+      },
+      {
+        "name": "Sharmin Sultana",
+        "sku": "SKU-2455",
+        "qty": 49,
+        "amount": 2700
+      },
+      {
+        "name": "Arif Chowdhury",
+        "sku": "SKU-2466",
+        "qty": 58,
+        "amount": 3070
+      },
+      {
+        "name": "Mim Akter",
+        "sku": "SKU-2477",
+        "qty": 67,
+        "amount": 3440
+      },
+      {
+        "name": "Sakib Rahman",
+        "sku": "SKU-2488",
+        "qty": 76,
+        "amount": 3810
+      },
+      {
+        "name": "Rupa Das",
+        "sku": "SKU-2499",
+        "qty": 85,
+        "amount": 980
+      },
+      {
+        "name": "Imran Hossain",
+        "sku": "SKU-2510",
+        "qty": 94,
+        "amount": 1350
+      },
+      {
+        "name": "Jannat Ferdous",
+        "sku": "SKU-2521",
+        "qty": 103,
+        "amount": 1720
+      }
+    ],
+    "months": [
+      {
+        "label": "New order received",
+        "amount": 850
+      },
+      {
+        "label": "Delivery update",
+        "amount": 1220
+      },
+      {
+        "label": "Low stock alert",
+        "amount": 1590
+      },
+      {
+        "label": "Points top-up approved",
+        "amount": 1960
+      },
+      {
+        "label": "Missed call",
+        "amount": 2330
+      },
+      {
+        "label": "Courier payment received",
+        "amount": 2700
+      },
+      {
+        "label": "New order received",
+        "amount": 3070
+      },
+      {
+        "label": "Delivery update",
+        "amount": 3440
+      },
+      {
+        "label": "Low stock alert",
+        "amount": 3810
+      },
+      {
+        "label": "Points top-up approved",
+        "amount": 980
+      },
+      {
+        "label": "Missed call",
+        "amount": 1350
+      },
+      {
+        "label": "Courier payment received",
+        "amount": 1720
+      },
+      {
+        "label": "New order received",
+        "amount": 2090
+      },
+      {
+        "label": "Delivery update",
+        "amount": 2460
+      }
+    ],
+    "recent": [
+      {
+        "id": 1000,
+        "title": "New order received",
+        "date": "2026-12-17",
+        "amount": 850,
+        "status": "Received"
+      },
+      {
+        "id": 1007,
+        "title": "Delivery update",
+        "date": "2026-12-16",
+        "amount": 1220,
+        "status": "Partially Received"
+      },
+      {
+        "id": 1014,
+        "title": "Low stock alert",
+        "date": "2026-12-15",
+        "amount": 1590,
+        "status": "Ordered"
+      },
+      {
+        "id": 1021,
+        "title": "Points top-up approved",
+        "date": "2026-12-14",
+        "amount": 1960,
+        "status": "Received"
+      },
+      {
+        "id": 1028,
+        "title": "Missed call",
+        "date": "2026-12-13",
+        "amount": 2330,
+        "status": "Received"
+      },
+      {
+        "id": 1035,
+        "title": "Courier payment received",
+        "date": "2026-12-12",
+        "amount": 2700,
+        "status": "Partially Received"
+      },
+      {
+        "id": 1042,
+        "title": "New order received",
+        "date": "2026-12-11",
+        "amount": 3070,
+        "status": "Ordered"
+      },
+      {
+        "id": 1049,
+        "title": "Delivery update",
+        "date": "2026-12-10",
+        "amount": 3440,
+        "status": "Received"
+      },
+      {
+        "id": 1056,
+        "title": "Low stock alert",
+        "date": "2026-12-09",
+        "amount": 3810,
+        "status": "Received"
+      },
+      {
+        "id": 1063,
+        "title": "Points top-up approved",
+        "date": "2026-12-08",
+        "amount": 980,
+        "status": "Partially Received"
+      },
+      {
+        "id": 1070,
+        "title": "Missed call",
+        "date": "2026-12-07",
+        "amount": 1350,
+        "status": "Ordered"
+      },
+      {
+        "id": 1077,
+        "title": "Courier payment received",
+        "date": "2026-12-06",
+        "amount": 1720,
+        "status": "Received"
+      },
+      {
+        "id": 1084,
+        "title": "New order received",
+        "date": "2026-12-05",
+        "amount": 2090,
+        "status": "Received"
+      },
+      {
+        "id": 1091,
+        "title": "Delivery update",
+        "date": "2026-12-04",
+        "amount": 2460,
+        "status": "Partially Received"
+      }
+    ],
+    "overdueRows": [
+      {
+        "supplier_id": 1003,
+        "name": "Rahim Uddin",
+        "overdue": "2026-12-17T10:00:00+06:00",
+        "bills": 18450,
+        "oldest_due_date": "2026-12-17"
+      },
+      {
+        "supplier_id": 1010,
+        "name": "Fatema Begum",
+        "overdue": "2026-12-16T11:13:00+06:00",
+        "bills": 23200,
+        "oldest_due_date": "2026-12-16"
+      },
+      {
+        "supplier_id": 1017,
+        "name": "Karim Hossain",
+        "overdue": "2026-12-15T12:26:00+06:00",
+        "bills": 27950,
+        "oldest_due_date": "2026-12-15"
+      },
+      {
+        "supplier_id": 1024,
+        "name": "Nasrin Akter",
+        "overdue": "2026-12-14T13:39:00+06:00",
+        "bills": 32700,
+        "oldest_due_date": "2026-12-14"
+      },
+      {
+        "supplier_id": 1031,
+        "name": "Tanvir Hasan",
+        "overdue": "2026-12-13T14:52:00+06:00",
+        "bills": 37450,
+        "oldest_due_date": "2026-12-13"
+      },
+      {
+        "supplier_id": 1038,
+        "name": "Sharmin Sultana",
+        "overdue": "2026-12-12T15:05:00+06:00",
+        "bills": 42200,
+        "oldest_due_date": "2026-12-12"
+      },
+      {
+        "supplier_id": 1045,
+        "name": "Arif Chowdhury",
+        "overdue": "2026-12-11T16:18:00+06:00",
+        "bills": 46950,
+        "oldest_due_date": "2026-12-11"
+      },
+      {
+        "supplier_id": 1052,
+        "name": "Mim Akter",
+        "overdue": "2026-12-10T17:31:00+06:00",
+        "bills": 51700,
+        "oldest_due_date": "2026-12-10"
+      },
+      {
+        "supplier_id": 1059,
+        "name": "Sakib Rahman",
+        "overdue": "2026-12-09T18:44:00+06:00",
+        "bills": 56450,
+        "oldest_due_date": "2026-12-09"
+      },
+      {
+        "supplier_id": 1066,
+        "name": "Rupa Das",
+        "overdue": "2026-12-08T19:57:00+06:00",
+        "bills": 18450,
+        "oldest_due_date": "2026-12-08"
+      },
+      {
+        "supplier_id": 1073,
+        "name": "Imran Hossain",
+        "overdue": "2026-12-07T10:10:00+06:00",
+        "bills": 23200,
+        "oldest_due_date": "2026-12-07"
+      },
+      {
+        "supplier_id": 1080,
+        "name": "Jannat Ferdous",
+        "overdue": "2026-12-06T11:23:00+06:00",
+        "bills": 27950,
+        "oldest_due_date": "2026-12-06"
+      }
+    ]
+  },
+  "Purchase/Index": {
+    "tab": "all",
+    "q": "",
+    "counts": {
+      "all": 6,
+      "receive": 6,
+      "pay": 6,
+      "payDue": 850,
+      "quick": false
+    },
+    "accounts": [
+      {
+        "id": 1000,
+        "name": "Cash in Hand",
+        "type": "order"
+      },
+      {
+        "id": 1007,
+        "name": "bKash Merchant",
+        "type": "delivery"
+      },
+      {
+        "id": 1014,
+        "name": "Nagad",
+        "type": "payment"
+      },
+      {
+        "id": 1021,
+        "name": "DBBL Bank - Mirpur",
+        "type": "stock"
+      },
+      {
+        "id": 1028,
+        "name": "COD Receivable",
+        "type": "order"
+      },
+      {
+        "id": 1035,
+        "name": "Petty Cash",
+        "type": "delivery"
+      },
+      {
+        "id": 1042,
+        "name": "Cash in Hand",
+        "type": "payment"
+      },
+      {
+        "id": 1049,
+        "name": "bKash Merchant",
+        "type": "stock"
+      },
+      {
+        "id": 1056,
+        "name": "Nagad",
+        "type": "order"
+      },
+      {
+        "id": 1063,
+        "name": "DBBL Bank - Mirpur",
+        "type": "delivery"
+      },
+      {
+        "id": 1070,
+        "name": "COD Receivable",
+        "type": "payment"
+      },
+      {
+        "id": 1077,
+        "name": "Petty Cash",
+        "type": "stock"
+      }
+    ],
+    "rows": [
+      {
+        "id": 1000,
+        "date": "2026-12-17",
+        "kind": "order",
+        "supplier": {
+          "name": "Rahim Uddin",
+          "phone": "01700000000"
+        },
+        "items": 6,
+        "amount": 850,
+        "due": 850,
+        "paid": true,
+        "status": "Received",
+        "can_receive": true,
+        "can_pay": true,
+        "can_delete": true
+      },
+      {
+        "id": 1007,
+        "date": "2026-12-16",
+        "kind": "delivery",
+        "supplier": {
+          "name": "Fatema Begum",
+          "phone": "01700000013"
+        },
+        "items": 17,
+        "amount": 1220,
+        "due": 1220,
+        "paid": true,
+        "status": "Partially Received",
+        "can_receive": true,
+        "can_pay": true,
+        "can_delete": true
+      },
+      {
+        "id": 1014,
+        "date": "2026-12-15",
+        "kind": "payment",
+        "supplier": {
+          "name": "Karim Hossain",
+          "phone": "01700000026"
+        },
+        "items": 28,
+        "amount": 1590,
+        "due": 1590,
+        "paid": true,
+        "status": "Ordered",
+        "can_receive": true,
+        "can_pay": true,
+        "can_delete": true
+      },
+      {
+        "id": 1021,
+        "date": "2026-12-14",
+        "kind": "stock",
+        "supplier": {
+          "name": "Nasrin Akter",
+          "phone": "01700000039"
+        },
+        "items": 39,
+        "amount": 1960,
+        "due": 1960,
+        "paid": true,
+        "status": "Received",
+        "can_receive": true,
+        "can_pay": true,
+        "can_delete": true
+      },
+      {
+        "id": 1028,
+        "date": "2026-12-13",
+        "kind": "order",
+        "supplier": {
+          "name": "Tanvir Hasan",
+          "phone": "01700000042"
+        },
+        "items": 50,
+        "amount": 2330,
+        "due": 2330,
+        "paid": false,
+        "status": "Received",
+        "can_receive": false,
+        "can_pay": false,
+        "can_delete": false
+      },
+      {
+        "id": 1035,
+        "date": "2026-12-12",
+        "kind": "delivery",
+        "supplier": {
+          "name": "Sharmin Sultana",
+          "phone": "01700000055"
+        },
+        "items": 61,
+        "amount": 2700,
+        "due": 2700,
+        "paid": true,
+        "status": "Partially Received",
+        "can_receive": true,
+        "can_pay": true,
+        "can_delete": true
+      },
+      {
+        "id": 1042,
+        "date": "2026-12-11",
+        "kind": "payment",
+        "supplier": {
+          "name": "Arif Chowdhury",
+          "phone": "01700000068"
+        },
+        "items": 72,
+        "amount": 3070,
+        "due": 3070,
+        "paid": true,
+        "status": "Ordered",
+        "can_receive": true,
+        "can_pay": true,
+        "can_delete": true
+      },
+      {
+        "id": 1049,
+        "date": "2026-12-10",
+        "kind": "stock",
+        "supplier": {
+          "name": "Mim Akter",
+          "phone": "01700000071"
+        },
+        "items": 83,
+        "amount": 3440,
+        "due": 3440,
+        "paid": true,
+        "status": "Received",
+        "can_receive": true,
+        "can_pay": true,
+        "can_delete": true
+      },
+      {
+        "id": 1056,
+        "date": "2026-12-09",
+        "kind": "order",
+        "supplier": {
+          "name": "Sakib Rahman",
+          "phone": "01700000084"
+        },
+        "items": 94,
+        "amount": 3810,
+        "due": 3810,
+        "paid": true,
+        "status": "Received",
+        "can_receive": true,
+        "can_pay": true,
+        "can_delete": true
+      },
+      {
+        "id": 1063,
+        "date": "2026-12-08",
+        "kind": "delivery",
+        "supplier": {
+          "name": "Rupa Das",
+          "phone": "01700000097"
+        },
+        "items": 105,
+        "amount": 980,
+        "due": 980,
+        "paid": false,
+        "status": "Partially Received",
+        "can_receive": false,
+        "can_pay": false,
+        "can_delete": false
+      },
+      {
+        "id": 1070,
+        "date": "2026-12-07",
+        "kind": "payment",
+        "supplier": {
+          "name": "Imran Hossain",
+          "phone": "01700000000"
+        },
+        "items": 116,
+        "amount": 1350,
+        "due": 1350,
+        "paid": true,
+        "status": "Ordered",
+        "can_receive": true,
+        "can_pay": true,
+        "can_delete": true
+      },
+      {
+        "id": 1077,
+        "date": "2026-12-06",
+        "kind": "stock",
+        "supplier": {
+          "name": "Jannat Ferdous",
+          "phone": "01700000013"
+        },
+        "items": 127,
+        "amount": 1720,
+        "due": 1720,
+        "paid": true,
+        "status": "Received",
+        "can_receive": true,
+        "can_pay": true,
+        "can_delete": true
+      },
+      {
+        "id": 1084,
+        "date": "2026-12-05",
+        "kind": "order",
+        "supplier": {
+          "name": "Mahmudul Hasan",
+          "phone": "01700000026"
+        },
+        "items": 138,
+        "amount": 2090,
+        "due": 2090,
+        "paid": true,
+        "status": "Received",
+        "can_receive": true,
+        "can_pay": true,
+        "can_delete": true
+      },
+      {
+        "id": 1091,
+        "date": "2026-12-04",
+        "kind": "delivery",
+        "supplier": {
+          "name": "Sumaiya Islam",
+          "phone": "01700000039"
+        },
+        "items": 149,
+        "amount": 2460,
+        "due": 2460,
+        "paid": true,
+        "status": "Partially Received",
+        "can_receive": true,
+        "can_pay": true,
+        "can_delete": true
+      }
+    ],
+    "lineRows": [
+      {
+        "item_id": 1003,
+        "purchase_id": 1003,
+        "ordered_on": "2026-12-17T10:00:00+06:00",
+        "waiting_days": 6,
+        "supplier": true,
+        "quick": true,
+        "product": "Cotton Three Piece - Maroon",
+        "ordered": "17 Dec 2026",
+        "received": 14,
+        "damaged": 6,
+        "left": 8,
+        "status": "Received"
+      },
+      {
+        "item_id": 1010,
+        "purchase_id": 1010,
+        "ordered_on": "2026-12-16T11:13:00+06:00",
+        "waiting_days": 17,
+        "supplier": true,
+        "quick": true,
+        "product": "Men's Panjabi - White",
+        "ordered": "16 Dec 2026",
+        "received": 27,
+        "damaged": 17,
+        "left": 25,
+        "status": "Partially Received"
+      },
+      {
+        "item_id": 1017,
+        "purchase_id": 1017,
+        "ordered_on": "2026-12-15T12:26:00+06:00",
+        "waiting_days": 28,
+        "supplier": true,
+        "quick": true,
+        "product": "Women's Kurti - Floral",
+        "ordered": "15 Dec 2026",
+        "received": 40,
+        "damaged": 28,
+        "left": 42,
+        "status": "Ordered"
+      },
+      {
+        "item_id": 1024,
+        "purchase_id": 1024,
+        "ordered_on": "2026-12-14T13:39:00+06:00",
+        "waiting_days": 39,
+        "supplier": true,
+        "quick": true,
+        "product": "Denim Pant - Slim Fit",
+        "ordered": "14 Dec 2026",
+        "received": 53,
+        "damaged": 39,
+        "left": 59,
+        "status": "Received"
+      },
+      {
+        "item_id": 1031,
+        "purchase_id": 1031,
+        "ordered_on": "2026-12-13T14:52:00+06:00",
+        "waiting_days": 50,
+        "supplier": false,
+        "quick": false,
+        "product": "Saree - Jamdani Style",
+        "ordered": "13 Dec 2026",
+        "received": 66,
+        "damaged": 50,
+        "left": 76,
+        "status": "Received"
+      },
+      {
+        "item_id": 1038,
+        "purchase_id": 1038,
+        "ordered_on": "2026-12-12T15:05:00+06:00",
+        "waiting_days": 61,
+        "supplier": true,
+        "quick": true,
+        "product": "Kids T-Shirt Pack of 3",
+        "ordered": "12 Dec 2026",
+        "received": 79,
+        "damaged": 61,
+        "left": 93,
+        "status": "Partially Received"
+      },
+      {
+        "item_id": 1045,
+        "purchase_id": 1045,
+        "ordered_on": "2026-12-11T16:18:00+06:00",
+        "waiting_days": 72,
+        "supplier": true,
+        "quick": true,
+        "product": "Hoodie - Winter Edition",
+        "ordered": "17 Dec 2026",
+        "received": 92,
+        "damaged": 72,
+        "left": 110,
+        "status": "Ordered"
+      },
+      {
+        "item_id": 1052,
+        "purchase_id": 1052,
+        "ordered_on": "2026-12-10T17:31:00+06:00",
+        "waiting_days": 83,
+        "supplier": true,
+        "quick": true,
+        "product": "Leather Sandal",
+        "ordered": "16 Dec 2026",
+        "received": 105,
+        "damaged": 83,
+        "left": 127,
+        "status": "Received"
+      },
+      {
+        "item_id": 1059,
+        "purchase_id": 1059,
+        "ordered_on": "2026-12-09T18:44:00+06:00",
+        "waiting_days": 94,
+        "supplier": true,
+        "quick": true,
+        "product": "Premium Polo Shirt",
+        "ordered": "15 Dec 2026",
+        "received": 118,
+        "damaged": 94,
+        "left": 144,
+        "status": "Received"
+      },
+      {
+        "item_id": 1066,
+        "purchase_id": 1066,
+        "ordered_on": "2026-12-08T19:57:00+06:00",
+        "waiting_days": 105,
+        "supplier": false,
+        "quick": false,
+        "product": "Abaya - Black",
+        "ordered": "14 Dec 2026",
+        "received": 131,
+        "damaged": 105,
+        "left": 161,
+        "status": "Partially Received"
+      },
+      {
+        "item_id": 1073,
+        "purchase_id": 1073,
+        "ordered_on": "2026-12-07T10:10:00+06:00",
+        "waiting_days": 116,
+        "supplier": true,
+        "quick": true,
+        "product": "Linen Shirt - Sky Blue",
+        "ordered": "13 Dec 2026",
+        "received": 144,
+        "damaged": 116,
+        "left": 178,
+        "status": "Ordered"
+      },
+      {
+        "item_id": 1080,
+        "purchase_id": 1080,
+        "ordered_on": "2026-12-06T11:23:00+06:00",
+        "waiting_days": 127,
+        "supplier": true,
+        "quick": true,
+        "product": "Georgette Hijab",
+        "ordered": "12 Dec 2026",
+        "received": 157,
+        "damaged": 127,
+        "left": 195,
+        "status": "Received"
+      }
+    ],
+    "pager": {
+      "page": 1,
+      "pages": 6,
+      "total": 850
+    }
+  },
+  "Purchase/QuickStock": {
+    "products": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400",
+        "cost": 850,
+        "stock_qty": 4,
+        "reserved_qty": 4,
+        "image": null,
+        "alert_qty": 4
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "sku": "SKU-2411",
+        "cost": 1220,
+        "stock_qty": 13,
+        "reserved_qty": 13,
+        "image": null,
+        "alert_qty": 13
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "sku": "SKU-2422",
+        "cost": 1590,
+        "stock_qty": 22,
+        "reserved_qty": 22,
+        "image": null,
+        "alert_qty": 22
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433",
+        "cost": 1960,
+        "stock_qty": 31,
+        "reserved_qty": 31,
+        "image": null,
+        "alert_qty": 31
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "sku": "SKU-2444",
+        "cost": 2330,
+        "stock_qty": 40,
+        "reserved_qty": 40,
+        "image": null,
+        "alert_qty": 40
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455",
+        "cost": 2700,
+        "stock_qty": 49,
+        "reserved_qty": 49,
+        "image": null,
+        "alert_qty": 49
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "sku": "SKU-2466",
+        "cost": 3070,
+        "stock_qty": 58,
+        "reserved_qty": 58,
+        "image": null,
+        "alert_qty": 58
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "sku": "SKU-2477",
+        "cost": 3440,
+        "stock_qty": 67,
+        "reserved_qty": 67,
+        "image": null,
+        "alert_qty": 67
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "sku": "SKU-2488",
+        "cost": 3810,
+        "stock_qty": 76,
+        "reserved_qty": 76,
+        "image": null,
+        "alert_qty": 76
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "sku": "SKU-2499",
+        "cost": 980,
+        "stock_qty": 85,
+        "reserved_qty": 85,
+        "image": null,
+        "alert_qty": 85
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510",
+        "cost": 1350,
+        "stock_qty": 94,
+        "reserved_qty": 94,
+        "image": null,
+        "alert_qty": 94
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "sku": "SKU-2521",
+        "cost": 1720,
+        "stock_qty": 103,
+        "reserved_qty": 103,
+        "image": null,
+        "alert_qty": 103
+      }
+    ],
+    "today": "2026-12-17T10:00:00+06:00"
+  },
+  "Purchase/Receive": {
+    "purchase": {
+      "id": 1000,
+      "date": "2026-12-17",
+      "supplier": "Baburhat Textile",
+      "items": [
+        {
+          "id": 1000,
+          "product": "Cotton Three Piece - Maroon",
+          "ordered": "17 Dec 2026",
+          "received": 14,
+          "damaged": 6,
+          "left": 8
+        },
+        {
+          "id": 1007,
+          "product": "Men's Panjabi - White",
+          "ordered": "16 Dec 2026",
+          "received": 27,
+          "damaged": 17,
+          "left": 25
+        },
+        {
+          "id": 1014,
+          "product": "Women's Kurti - Floral",
+          "ordered": "15 Dec 2026",
+          "received": 40,
+          "damaged": 28,
+          "left": 42
+        },
+        {
+          "id": 1021,
+          "product": "Denim Pant - Slim Fit",
+          "ordered": "14 Dec 2026",
+          "received": 53,
+          "damaged": 39,
+          "left": 59
+        },
+        {
+          "id": 1028,
+          "product": "Saree - Jamdani Style",
+          "ordered": "13 Dec 2026",
+          "received": 66,
+          "damaged": 50,
+          "left": 76
+        },
+        {
+          "id": 1035,
+          "product": "Kids T-Shirt Pack of 3",
+          "ordered": "12 Dec 2026",
+          "received": 79,
+          "damaged": 61,
+          "left": 93
+        },
+        {
+          "id": 1042,
+          "product": "Hoodie - Winter Edition",
+          "ordered": "17 Dec 2026",
+          "received": 92,
+          "damaged": 72,
+          "left": 110
+        },
+        {
+          "id": 1049,
+          "product": "Leather Sandal",
+          "ordered": "16 Dec 2026",
+          "received": 105,
+          "damaged": 83,
+          "left": 127
+        },
+        {
+          "id": 1056,
+          "product": "Premium Polo Shirt",
+          "ordered": "15 Dec 2026",
+          "received": 118,
+          "damaged": 94,
+          "left": 144
+        },
+        {
+          "id": 1063,
+          "product": "Abaya - Black",
+          "ordered": "14 Dec 2026",
+          "received": 131,
+          "damaged": 105,
+          "left": 161
+        },
+        {
+          "id": 1070,
+          "product": "Linen Shirt - Sky Blue",
+          "ordered": "13 Dec 2026",
+          "received": 144,
+          "damaged": 116,
+          "left": 178
+        },
+        {
+          "id": 1077,
+          "product": "Georgette Hijab",
+          "ordered": "12 Dec 2026",
+          "received": 157,
+          "damaged": 127,
+          "left": 195
+        }
+      ]
+    }
+  },
+  "Purchase/Show": {
+    "purchase": {
+      "id": 1000,
+      "date": "2026-12-17",
+      "kind": "order",
+      "note": "Customer confirmed on call, deliver after 4 PM.",
+      "tags": [
+        "VIP",
+        "repeat"
+      ],
+      "supplier": {
+        "name": "Rahim Uddin",
+        "phone": "01700000000"
+      },
+      "total": 850,
+      "paid": true,
+      "due": "2026-12-17T10:00:00+06:00",
+      "status": "Received",
+      "items": [
+        {
+          "id": 1000,
+          "product": "Cotton Three Piece - Maroon",
+          "sku": "SKU-2400",
+          "ordered": "17 Dec 2026",
+          "received": 14,
+          "damaged": 6,
+          "left": 8,
+          "unit_cost": 850,
+          "line_total": 850
+        },
+        {
+          "id": 1007,
+          "product": "Men's Panjabi - White",
+          "sku": "SKU-2411",
+          "ordered": "16 Dec 2026",
+          "received": 27,
+          "damaged": 17,
+          "left": 25,
+          "unit_cost": 1220,
+          "line_total": 1220
+        },
+        {
+          "id": 1014,
+          "product": "Women's Kurti - Floral",
+          "sku": "SKU-2422",
+          "ordered": "15 Dec 2026",
+          "received": 40,
+          "damaged": 28,
+          "left": 42,
+          "unit_cost": 1590,
+          "line_total": 1590
+        },
+        {
+          "id": 1021,
+          "product": "Denim Pant - Slim Fit",
+          "sku": "SKU-2433",
+          "ordered": "14 Dec 2026",
+          "received": 53,
+          "damaged": 39,
+          "left": 59,
+          "unit_cost": 1960,
+          "line_total": 1960
+        },
+        {
+          "id": 1028,
+          "product": "Saree - Jamdani Style",
+          "sku": "SKU-2444",
+          "ordered": "13 Dec 2026",
+          "received": 66,
+          "damaged": 50,
+          "left": 76,
+          "unit_cost": 2330,
+          "line_total": 2330
+        },
+        {
+          "id": 1035,
+          "product": "Kids T-Shirt Pack of 3",
+          "sku": "SKU-2455",
+          "ordered": "12 Dec 2026",
+          "received": 79,
+          "damaged": 61,
+          "left": 93,
+          "unit_cost": 2700,
+          "line_total": 2700
+        },
+        {
+          "id": 1042,
+          "product": "Hoodie - Winter Edition",
+          "sku": "SKU-2466",
+          "ordered": "17 Dec 2026",
+          "received": 92,
+          "damaged": 72,
+          "left": 110,
+          "unit_cost": 3070,
+          "line_total": 3070
+        },
+        {
+          "id": 1049,
+          "product": "Leather Sandal",
+          "sku": "SKU-2477",
+          "ordered": "16 Dec 2026",
+          "received": 105,
+          "damaged": 83,
+          "left": 127,
+          "unit_cost": 3440,
+          "line_total": 3440
+        },
+        {
+          "id": 1056,
+          "product": "Premium Polo Shirt",
+          "sku": "SKU-2488",
+          "ordered": "15 Dec 2026",
+          "received": 118,
+          "damaged": 94,
+          "left": 144,
+          "unit_cost": 3810,
+          "line_total": 3810
+        },
+        {
+          "id": 1063,
+          "product": "Abaya - Black",
+          "sku": "SKU-2499",
+          "ordered": "14 Dec 2026",
+          "received": 131,
+          "damaged": 105,
+          "left": 161,
+          "unit_cost": 980,
+          "line_total": 980
+        },
+        {
+          "id": 1070,
+          "product": "Linen Shirt - Sky Blue",
+          "sku": "SKU-2510",
+          "ordered": "13 Dec 2026",
+          "received": 144,
+          "damaged": 116,
+          "left": 178,
+          "unit_cost": 1350,
+          "line_total": 1350
+        },
+        {
+          "id": 1077,
+          "product": "Georgette Hijab",
+          "sku": "SKU-2521",
+          "ordered": "12 Dec 2026",
+          "received": 157,
+          "damaged": 127,
+          "left": 195,
+          "unit_cost": 1720,
+          "line_total": 1720
+        }
+      ],
+      "payments": [
+        {
+          "id": 1000,
+          "amount": 850,
+          "date": "2026-12-17"
+        },
+        {
+          "id": 1007,
+          "amount": 1220,
+          "date": "2026-12-16"
+        },
+        {
+          "id": 1014,
+          "amount": 1590,
+          "date": "2026-12-15"
+        },
+        {
+          "id": 1021,
+          "amount": 1960,
+          "date": "2026-12-14"
+        },
+        {
+          "id": 1028,
+          "amount": 2330,
+          "date": "2026-12-13"
+        },
+        {
+          "id": 1035,
+          "amount": 2700,
+          "date": "2026-12-12"
+        },
+        {
+          "id": 1042,
+          "amount": 3070,
+          "date": "2026-12-11"
+        },
+        {
+          "id": 1049,
+          "amount": 3440,
+          "date": "2026-12-10"
+        },
+        {
+          "id": 1056,
+          "amount": 3810,
+          "date": "2026-12-09"
+        },
+        {
+          "id": 1063,
+          "amount": 980,
+          "date": "2026-12-08"
+        },
+        {
+          "id": 1070,
+          "amount": 1350,
+          "date": "2026-12-07"
+        },
+        {
+          "id": 1077,
+          "amount": 1720,
+          "date": "2026-12-06"
+        },
+        {
+          "id": 1084,
+          "amount": 2090,
+          "date": "2026-12-05"
+        },
+        {
+          "id": 1091,
+          "amount": 2460,
+          "date": "2026-12-04"
+        }
+      ],
+      "attachments": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin",
+          "url": "https://example.com/sample"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum",
+          "url": "https://example.com/sample"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain",
+          "url": "https://example.com/sample"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter",
+          "url": "https://example.com/sample"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan",
+          "url": "https://example.com/sample"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana",
+          "url": "https://example.com/sample"
+        },
+        {
+          "id": 1042,
+          "name": "Arif Chowdhury",
+          "url": "https://example.com/sample"
+        },
+        {
+          "id": 1049,
+          "name": "Mim Akter",
+          "url": "https://example.com/sample"
+        },
+        {
+          "id": 1056,
+          "name": "Sakib Rahman",
+          "url": "https://example.com/sample"
+        },
+        {
+          "id": 1063,
+          "name": "Rupa Das",
+          "url": "https://example.com/sample"
+        },
+        {
+          "id": 1070,
+          "name": "Imran Hossain",
+          "url": "https://example.com/sample"
+        },
+        {
+          "id": 1077,
+          "name": "Jannat Ferdous",
+          "url": "https://example.com/sample"
+        }
+      ]
+    },
+    "accounts": [
+      {
+        "id": 1000,
+        "name": "Cash in Hand",
+        "type": "order"
+      },
+      {
+        "id": 1007,
+        "name": "bKash Merchant",
+        "type": "delivery"
+      },
+      {
+        "id": 1014,
+        "name": "Nagad",
+        "type": "payment"
+      },
+      {
+        "id": 1021,
+        "name": "DBBL Bank - Mirpur",
+        "type": "stock"
+      },
+      {
+        "id": 1028,
+        "name": "COD Receivable",
+        "type": "order"
+      },
+      {
+        "id": 1035,
+        "name": "Petty Cash",
+        "type": "delivery"
+      },
+      {
+        "id": 1042,
+        "name": "Cash in Hand",
+        "type": "payment"
+      },
+      {
+        "id": 1049,
+        "name": "bKash Merchant",
+        "type": "stock"
+      },
+      {
+        "id": 1056,
+        "name": "Nagad",
+        "type": "order"
+      },
+      {
+        "id": 1063,
+        "name": "DBBL Bank - Mirpur",
+        "type": "delivery"
+      },
+      {
+        "id": 1070,
+        "name": "COD Receivable",
+        "type": "payment"
+      },
+      {
+        "id": 1077,
+        "name": "Petty Cash",
+        "type": "stock"
+      }
+    ]
+  },
+  "Purchase/Suppliers": {
+    "tab": "all",
+    "q": "",
+    "stats": {
+      "overdueSuppliers": "Baburhat Textile",
+      "overdueAmount": "2026-12-17T10:00:00+06:00",
+      "reorderCount": 6,
+      "totalDue": 96400,
+      "suppliersWithDue": "Baburhat Textile"
+    },
+    "rows": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "initials": "RU",
+        "phone": "01700000000",
+        "email": "seller1@example.com",
+        "address": "House 12, Road 3, Mirpur 10, Dhaka",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "terms_days": 6,
+        "purchases": 8,
+        "total_purchased": 850,
+        "credit": 850,
+        "due": "2026-12-17T10:00:00+06:00",
+        "bills_due": "2026-12-17T10:00:00+06:00",
+        "overdue": "2026-12-17T10:00:00+06:00",
+        "oldest_due_date": "2026-12-17",
+        "last_purchase": "2026-12-17T10:00:00+06:00",
+        "last_activity": "2026-12-17T10:00:00+06:00",
+        "has_purchases": true
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "initials": "FB",
+        "phone": "01700000013",
+        "email": "seller2@example.com",
+        "address": "House 13, Road 4, Uttara Sector 7, Chattogram",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "terms_days": 17,
+        "purchases": 25,
+        "total_purchased": 1220,
+        "credit": 1220,
+        "due": "2026-12-16T11:13:00+06:00",
+        "bills_due": "2026-12-16T11:13:00+06:00",
+        "overdue": "2026-12-16T11:13:00+06:00",
+        "oldest_due_date": "2026-12-16",
+        "last_purchase": "2026-12-16T11:13:00+06:00",
+        "last_activity": "2026-12-16T11:13:00+06:00",
+        "has_purchases": true
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "initials": "KH",
+        "phone": "01700000026",
+        "email": "seller3@example.com",
+        "address": "House 14, Road 5, Dhanmondi 27, Khulna",
+        "note": "Size L available ache, order confirm korbo?",
+        "terms_days": 28,
+        "purchases": 42,
+        "total_purchased": 1590,
+        "credit": 1590,
+        "due": "2026-12-15T12:26:00+06:00",
+        "bills_due": "2026-12-15T12:26:00+06:00",
+        "overdue": "2026-12-15T12:26:00+06:00",
+        "oldest_due_date": "2026-12-15",
+        "last_purchase": "2026-12-15T12:26:00+06:00",
+        "last_activity": "2026-12-15T12:26:00+06:00",
+        "has_purchases": true
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "initials": "NA",
+        "phone": "01700000039",
+        "email": "seller4@example.com",
+        "address": "House 15, Road 6, Mohammadpur, Rajshahi",
+        "note": "Please call before delivery.",
+        "terms_days": 39,
+        "purchases": 59,
+        "total_purchased": 1960,
+        "credit": 1960,
+        "due": "2026-12-14T13:39:00+06:00",
+        "bills_due": "2026-12-14T13:39:00+06:00",
+        "overdue": "2026-12-14T13:39:00+06:00",
+        "oldest_due_date": "2026-12-14",
+        "last_purchase": "2026-12-14T13:39:00+06:00",
+        "last_activity": "2026-12-14T13:39:00+06:00",
+        "has_purchases": true
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "initials": "TH",
+        "phone": "01700000042",
+        "email": "seller5@example.com",
+        "address": "House 16, Road 7, Badda, Sylhet",
+        "note": "Repeat customer, handle with care.",
+        "terms_days": 50,
+        "purchases": 76,
+        "total_purchased": 2330,
+        "credit": 2330,
+        "due": "2026-12-13T14:52:00+06:00",
+        "bills_due": "2026-12-13T14:52:00+06:00",
+        "overdue": "2026-12-13T14:52:00+06:00",
+        "oldest_due_date": "2026-12-13",
+        "last_purchase": "2026-12-13T14:52:00+06:00",
+        "last_activity": "2026-12-13T14:52:00+06:00",
+        "has_purchases": false
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "initials": "RU",
+        "phone": "01700000055",
+        "email": "seller6@example.com",
+        "address": "House 17, Road 8, Agrabad, Barishal",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "terms_days": 61,
+        "purchases": 93,
+        "total_purchased": 2700,
+        "credit": 2700,
+        "due": "2026-12-12T15:05:00+06:00",
+        "bills_due": "2026-12-12T15:05:00+06:00",
+        "overdue": "2026-12-12T15:05:00+06:00",
+        "oldest_due_date": "2026-12-12",
+        "last_purchase": "2026-12-12T15:05:00+06:00",
+        "last_activity": "2026-12-12T15:05:00+06:00",
+        "has_purchases": true
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "initials": "FB",
+        "phone": "01700000068",
+        "email": "seller7@example.com",
+        "address": "House 18, Road 9, Sonadanga, Rangpur",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "terms_days": 72,
+        "purchases": 110,
+        "total_purchased": 3070,
+        "credit": 3070,
+        "due": "2026-12-11T16:18:00+06:00",
+        "bills_due": "2026-12-11T16:18:00+06:00",
+        "overdue": "2026-12-11T16:18:00+06:00",
+        "oldest_due_date": "2026-12-11",
+        "last_purchase": "2026-12-11T16:18:00+06:00",
+        "last_activity": "2026-12-11T16:18:00+06:00",
+        "has_purchases": true
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "initials": "KH",
+        "phone": "01700000071",
+        "email": "seller8@example.com",
+        "address": "House 19, Road 10, Shaheb Bazar, Cumilla",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "terms_days": 83,
+        "purchases": 127,
+        "total_purchased": 3440,
+        "credit": 3440,
+        "due": "2026-12-10T17:31:00+06:00",
+        "bills_due": "2026-12-10T17:31:00+06:00",
+        "overdue": "2026-12-10T17:31:00+06:00",
+        "oldest_due_date": "2026-12-10",
+        "last_purchase": "2026-12-10T17:31:00+06:00",
+        "last_activity": "2026-12-10T17:31:00+06:00",
+        "has_purchases": true
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "initials": "NA",
+        "phone": "01700000084",
+        "email": "seller9@example.com",
+        "address": "House 20, Road 11, Zindabazar, Narayanganj",
+        "note": "Size L available ache, order confirm korbo?",
+        "terms_days": 94,
+        "purchases": 144,
+        "total_purchased": 3810,
+        "credit": 3810,
+        "due": "2026-12-09T18:44:00+06:00",
+        "bills_due": "2026-12-09T18:44:00+06:00",
+        "overdue": "2026-12-09T18:44:00+06:00",
+        "oldest_due_date": "2026-12-09",
+        "last_purchase": "2026-12-09T18:44:00+06:00",
+        "last_activity": "2026-12-09T18:44:00+06:00",
+        "has_purchases": true
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "initials": "TH",
+        "phone": "01700000097",
+        "email": "seller10@example.com",
+        "address": "House 21, Road 3, Nathullabad, Gazipur",
+        "note": "Please call before delivery.",
+        "terms_days": 105,
+        "purchases": 161,
+        "total_purchased": 980,
+        "credit": 980,
+        "due": "2026-12-08T19:57:00+06:00",
+        "bills_due": "2026-12-08T19:57:00+06:00",
+        "overdue": "2026-12-08T19:57:00+06:00",
+        "oldest_due_date": "2026-12-08",
+        "last_purchase": "2026-12-08T19:57:00+06:00",
+        "last_activity": "2026-12-08T19:57:00+06:00",
+        "has_purchases": false
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "initials": "RU",
+        "phone": "01700000000",
+        "email": "seller11@example.com",
+        "address": "House 22, Road 4, Dhap, Mymensingh",
+        "note": "Repeat customer, handle with care.",
+        "terms_days": 116,
+        "purchases": 178,
+        "total_purchased": 1350,
+        "credit": 1350,
+        "due": "2026-12-07T10:10:00+06:00",
+        "bills_due": "2026-12-07T10:10:00+06:00",
+        "overdue": "2026-12-07T10:10:00+06:00",
+        "oldest_due_date": "2026-12-07",
+        "last_purchase": "2026-12-07T10:10:00+06:00",
+        "last_activity": "2026-12-07T10:10:00+06:00",
+        "has_purchases": true
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "initials": "FB",
+        "phone": "01700000013",
+        "email": "seller12@example.com",
+        "address": "House 23, Road 5, Kandirpar, Bogura",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "terms_days": 127,
+        "purchases": 195,
+        "total_purchased": 1720,
+        "credit": 1720,
+        "due": "2026-12-06T11:23:00+06:00",
+        "bills_due": "2026-12-06T11:23:00+06:00",
+        "overdue": "2026-12-06T11:23:00+06:00",
+        "oldest_due_date": "2026-12-06",
+        "last_purchase": "2026-12-06T11:23:00+06:00",
+        "last_activity": "2026-12-06T11:23:00+06:00",
+        "has_purchases": true
+      }
+    ],
+    "reorderRows": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "sku": "SKU-2400",
+        "stock": 4,
+        "alert_qty": 4,
+        "supplier": "Baburhat Textile",
+        "last_cost": 850,
+        "suggested": 8
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "sku": "SKU-2411",
+        "stock": 13,
+        "alert_qty": 13,
+        "supplier": "Islampur Fabrics",
+        "last_cost": 1220,
+        "suggested": 25
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "sku": "SKU-2422",
+        "stock": 22,
+        "alert_qty": 22,
+        "supplier": "Keraniganj Garments Supply",
+        "last_cost": 1590,
+        "suggested": 42
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "sku": "SKU-2433",
+        "stock": 31,
+        "alert_qty": 31,
+        "supplier": "Narsingdi Weaving",
+        "last_cost": 1960,
+        "suggested": 59
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "sku": "SKU-2444",
+        "stock": 40,
+        "alert_qty": 40,
+        "supplier": "Baburhat Textile",
+        "last_cost": 2330,
+        "suggested": 76
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "sku": "SKU-2455",
+        "stock": 49,
+        "alert_qty": 49,
+        "supplier": "Islampur Fabrics",
+        "last_cost": 2700,
+        "suggested": 93
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "sku": "SKU-2466",
+        "stock": 58,
+        "alert_qty": 58,
+        "supplier": "Keraniganj Garments Supply",
+        "last_cost": 3070,
+        "suggested": 110
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "sku": "SKU-2477",
+        "stock": 67,
+        "alert_qty": 67,
+        "supplier": "Narsingdi Weaving",
+        "last_cost": 3440,
+        "suggested": 127
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "sku": "SKU-2488",
+        "stock": 76,
+        "alert_qty": 76,
+        "supplier": "Baburhat Textile",
+        "last_cost": 3810,
+        "suggested": 144
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "sku": "SKU-2499",
+        "stock": 85,
+        "alert_qty": 85,
+        "supplier": "Islampur Fabrics",
+        "last_cost": 980,
+        "suggested": 161
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "sku": "SKU-2510",
+        "stock": 94,
+        "alert_qty": 94,
+        "supplier": "Keraniganj Garments Supply",
+        "last_cost": 1350,
+        "suggested": 178
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "sku": "SKU-2521",
+        "stock": 103,
+        "alert_qty": 103,
+        "supplier": "Narsingdi Weaving",
+        "last_cost": 1720,
+        "suggested": 195
+      }
+    ],
+    "reportRows": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "purchased": 186,
+        "paid": true,
+        "credit": 850,
+        "due": "2026-12-17T10:00:00+06:00"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "purchased": 3,
+        "paid": true,
+        "credit": 1220,
+        "due": "2026-12-16T11:13:00+06:00"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "purchased": 1240,
+        "paid": true,
+        "credit": 1590,
+        "due": "2026-12-15T12:26:00+06:00"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "purchased": 960,
+        "paid": true,
+        "credit": 1960,
+        "due": "2026-12-14T13:39:00+06:00"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "purchased": 58,
+        "paid": false,
+        "credit": 2330,
+        "due": "2026-12-13T14:52:00+06:00"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "purchased": 186,
+        "paid": true,
+        "credit": 2700,
+        "due": "2026-12-12T15:05:00+06:00"
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "purchased": 3,
+        "paid": true,
+        "credit": 3070,
+        "due": "2026-12-11T16:18:00+06:00"
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "purchased": 1240,
+        "paid": true,
+        "credit": 3440,
+        "due": "2026-12-10T17:31:00+06:00"
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "purchased": 960,
+        "paid": true,
+        "credit": 3810,
+        "due": "2026-12-09T18:44:00+06:00"
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "purchased": 58,
+        "paid": false,
+        "credit": 980,
+        "due": "2026-12-08T19:57:00+06:00"
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "purchased": 186,
+        "paid": true,
+        "credit": 1350,
+        "due": "2026-12-07T10:10:00+06:00"
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "purchased": 3,
+        "paid": true,
+        "credit": 1720,
+        "due": "2026-12-06T11:23:00+06:00"
+      }
+    ],
+    "reportFrom": "17 Dec 2026",
+    "reportTo": "17 Dec 2026",
+    "accounts": [
+      {
+        "id": 1000,
+        "name": "Cash in Hand",
+        "type": "order"
+      },
+      {
+        "id": 1007,
+        "name": "bKash Merchant",
+        "type": "delivery"
+      },
+      {
+        "id": 1014,
+        "name": "Nagad",
+        "type": "payment"
+      },
+      {
+        "id": 1021,
+        "name": "DBBL Bank - Mirpur",
+        "type": "stock"
+      },
+      {
+        "id": 1028,
+        "name": "COD Receivable",
+        "type": "order"
+      },
+      {
+        "id": 1035,
+        "name": "Petty Cash",
+        "type": "delivery"
+      },
+      {
+        "id": 1042,
+        "name": "Cash in Hand",
+        "type": "payment"
+      },
+      {
+        "id": 1049,
+        "name": "bKash Merchant",
+        "type": "stock"
+      },
+      {
+        "id": 1056,
+        "name": "Nagad",
+        "type": "order"
+      },
+      {
+        "id": 1063,
+        "name": "DBBL Bank - Mirpur",
+        "type": "delivery"
+      },
+      {
+        "id": 1070,
+        "name": "COD Receivable",
+        "type": "payment"
+      },
+      {
+        "id": 1077,
+        "name": "Petty Cash",
+        "type": "stock"
+      }
+    ],
+    "today": "2026-12-17T10:00:00+06:00"
+  },
+  "Purchase/Voucher": {
+    "purchase": {
+      "id": 1000,
+      "date": "2026-12-17",
+      "supplier": {
+        "name": "Rahim Uddin",
+        "phone": "01700000000"
+      },
+      "total": 850,
+      "paid": true,
+      "due": "2026-12-17T10:00:00+06:00",
+      "items": [
+        {
+          "product": "Cotton Three Piece - Maroon",
+          "sku": "SKU-2400",
+          "received": 14,
+          "unit_cost": 850,
+          "line_total": 850
+        },
+        {
+          "product": "Men's Panjabi - White",
+          "sku": "SKU-2411",
+          "received": 27,
+          "unit_cost": 1220,
+          "line_total": 1220
+        },
+        {
+          "product": "Women's Kurti - Floral",
+          "sku": "SKU-2422",
+          "received": 40,
+          "unit_cost": 1590,
+          "line_total": 1590
+        },
+        {
+          "product": "Denim Pant - Slim Fit",
+          "sku": "SKU-2433",
+          "received": 53,
+          "unit_cost": 1960,
+          "line_total": 1960
+        },
+        {
+          "product": "Saree - Jamdani Style",
+          "sku": "SKU-2444",
+          "received": 66,
+          "unit_cost": 2330,
+          "line_total": 2330
+        },
+        {
+          "product": "Kids T-Shirt Pack of 3",
+          "sku": "SKU-2455",
+          "received": 79,
+          "unit_cost": 2700,
+          "line_total": 2700
+        },
+        {
+          "product": "Hoodie - Winter Edition",
+          "sku": "SKU-2466",
+          "received": 92,
+          "unit_cost": 3070,
+          "line_total": 3070
+        },
+        {
+          "product": "Leather Sandal",
+          "sku": "SKU-2477",
+          "received": 105,
+          "unit_cost": 3440,
+          "line_total": 3440
+        },
+        {
+          "product": "Premium Polo Shirt",
+          "sku": "SKU-2488",
+          "received": 118,
+          "unit_cost": 3810,
+          "line_total": 3810
+        },
+        {
+          "product": "Abaya - Black",
+          "sku": "SKU-2499",
+          "received": 131,
+          "unit_cost": 980,
+          "line_total": 980
+        },
+        {
+          "product": "Linen Shirt - Sky Blue",
+          "sku": "SKU-2510",
+          "received": 144,
+          "unit_cost": 1350,
+          "line_total": 1350
+        },
+        {
+          "product": "Georgette Hijab",
+          "sku": "SKU-2521",
+          "received": 157,
+          "unit_cost": 1720,
+          "line_total": 1720
+        }
+      ]
+    },
+    "shop": {
+      "name": "Ruposhi Fashion House",
+      "mobile": "01700000000",
+      "address": "House 12, Road 3, Mirpur 10, Dhaka"
+    },
+    "template": "classic"
+  }
+}

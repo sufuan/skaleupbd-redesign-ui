@@ -1,0 +1,702 @@
+{
+  "errors": {},
+  "auth": {
+    "user": {
+      "id": 21,
+      "name": "Rahim Uddin",
+      "email": "seller@example.com",
+      "email_verified_at": "2026-11-02T10:15:00+06:00",
+      "locale": "bn",
+      "totp_confirmed_at": null,
+      "business_id": 5,
+      "is_platform_admin": false,
+      "is_owner": true,
+      "finance_access": true,
+      "role": "admin",
+      "role_id": null,
+      "permissions": null,
+      "monthly_salary": null,
+      "staff_active": true,
+      "created_at": "2026-11-02T10:15:00+06:00",
+      "updated_at": "2026-12-16T21:40:00+06:00"
+    },
+    "context": "shop",
+    "business": {
+      "id": 5,
+      "name": "Ruposhi Fashion House",
+      "public_id": "SNB10005"
+    },
+    "permissions": [
+      "dashboard",
+      "orders",
+      "delivery",
+      "inventory",
+      "messages",
+      "purchase",
+      "callcenter",
+      "tasks",
+      "workinbox",
+      "ads",
+      "marketing",
+      "customers",
+      "hrm",
+      "finance",
+      "reports",
+      "settings",
+      "billing",
+      "storefront"
+    ],
+    "permission_ticks": {
+      "dashboard": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "orders": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "delivery": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "inventory": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "messages": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "purchase": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "callcenter": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "tasks": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "workinbox": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "ads": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "marketing": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "customers": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "hrm": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "finance": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "reports": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "settings": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "billing": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      },
+      "storefront": {
+        "view": true,
+        "edit": true,
+        "delete": true,
+        "export": true
+      }
+    },
+    "payroll_enabled": true
+  },
+  "nav": {
+    "sections": [
+      {
+        "sec": null,
+        "items": [
+          {
+            "label": "Dashboard",
+            "icon": "grid",
+            "href": "/dashboard",
+            "key": "dashboard"
+          }
+        ]
+      },
+      {
+        "sec": "Operations",
+        "items": [
+          {
+            "label": "Orders",
+            "icon": "box",
+            "href": "/orders",
+            "key": "orders",
+            "children": [
+              {
+                "label": "New Order",
+                "href": "/orders/create"
+              },
+              {
+                "label": "Order List",
+                "href": "/orders",
+                "badgeKey": "orders_list"
+              },
+              {
+                "label": "POS Orders",
+                "href": "/orders/pos"
+              },
+              {
+                "label": "Auto Pick Orders",
+                "href": "/orders/autopick"
+              },
+              {
+                "label": "Auto Call Center",
+                "href": "/orders/autocall"
+              },
+              {
+                "label": "Order Block List",
+                "href": "/orders/block-list"
+              },
+              {
+                "label": "Preorders",
+                "href": "/orders/preorders"
+              },
+              {
+                "label": "Orders Dashboard",
+                "href": "/orders/dashboard"
+              }
+            ]
+          },
+          {
+            "label": "POS",
+            "icon": "cart",
+            "href": "/pos",
+            "key": "orders"
+          },
+          {
+            "label": "Delivery",
+            "icon": "truck",
+            "href": "/delivery/ready",
+            "key": "delivery",
+            "children": [
+              {
+                "label": "Ready to Ship",
+                "href": "/delivery/ready",
+                "badgeKey": "delivery_ready"
+              },
+              {
+                "label": "Courier Management",
+                "href": "/delivery/parcels"
+              },
+              {
+                "label": "Scan To Update",
+                "href": "/delivery/scan"
+              },
+              {
+                "label": "Courier Invoice Upload",
+                "href": "/delivery/invoice"
+              },
+              {
+                "label": "Courier Ledger",
+                "href": "/delivery/ledger"
+              }
+            ]
+          },
+          {
+            "label": "Inventory",
+            "icon": "layers",
+            "href": "/inventory/dashboard",
+            "key": "inventory",
+            "children": [
+              {
+                "label": "Inventory Dashboard",
+                "href": "/inventory/dashboard"
+              },
+              {
+                "label": "Products",
+                "href": "/inventory/products"
+              },
+              {
+                "label": "Stock Ledger",
+                "href": "/inventory/ledger"
+              },
+              {
+                "label": "Branches",
+                "href": "/inventory/branches"
+              },
+              {
+                "label": "Warranty",
+                "href": "/inventory/warranty"
+              }
+            ]
+          },
+          {
+            "label": "Messages",
+            "icon": "chat",
+            "href": "/messages/inbox",
+            "key": "messages",
+            "children": [
+              {
+                "label": "Inbox",
+                "href": "/messages/inbox",
+                "badgeKey": "messages_inbox",
+                "badgeTitle": "AI drafts waiting for your approval"
+              },
+              {
+                "label": "Comments",
+                "href": "/messages/comments"
+              },
+              {
+                "label": "AI Activity",
+                "href": "/messages/activity"
+              },
+              {
+                "label": "AI Auto Reply",
+                "href": "/settings?group=ai"
+              }
+            ]
+          },
+          {
+            "label": "Purchase",
+            "icon": "cart",
+            "href": "/purchase",
+            "key": "purchase",
+            "children": [
+              {
+                "label": "Purchase Dashboard",
+                "href": "/purchase"
+              },
+              {
+                "label": "Purchases",
+                "href": "/purchases",
+                "badgeKey": "purchases_toreceive"
+              },
+              {
+                "label": "Suppliers",
+                "href": "/suppliers"
+              }
+            ]
+          },
+          {
+            "label": "Task & Follow-up",
+            "icon": "check",
+            "href": "/module/task",
+            "key": "tasks",
+            "children": [
+              "Task Board",
+              "Agent Cockpit",
+              "Follow-up Management",
+              "My Follow-ups",
+              "Follow-up Performance"
+            ]
+          },
+          {
+            "label": "Call Center",
+            "icon": "phone",
+            "href": "/call-center/dashboard",
+            "key": "callcenter",
+            "children": [
+              {
+                "label": "Call Dashboard",
+                "href": "/call-center/dashboard"
+              },
+              {
+                "label": "Order Calls",
+                "href": "/call-center/orders"
+              },
+              {
+                "label": "Missed Calls",
+                "href": "/call-center/missed",
+                "badgeKey": "callcenter_missed"
+              },
+              {
+                "label": "Call History",
+                "href": "/call-center/history"
+              },
+              {
+                "label": "Reports",
+                "href": "/call-center/report"
+              },
+              {
+                "label": "Call Setup",
+                "href": "/call-center/setup"
+              }
+            ]
+          },
+          {
+            "label": "Work Inbox",
+            "icon": "inbox",
+            "href": "/work-inbox/control",
+            "key": "workinbox",
+            "children": [
+              {
+                "label": "Work Control",
+                "href": "/work-inbox/control",
+                "badgeKey": "work_control"
+              },
+              {
+                "label": "Settings",
+                "href": "/work-inbox/settings"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sec": "Growth",
+        "items": [
+          {
+            "label": "Ads",
+            "icon": "chart",
+            "href": "/ads",
+            "key": "ads",
+            "children": [
+              {
+                "label": "Dashboard",
+                "href": "/ads"
+              },
+              {
+                "label": "Meta Ads",
+                "href": "/ads/meta"
+              },
+              {
+                "label": "Record Ad Spend",
+                "href": "/ads/record-spend"
+              },
+              {
+                "label": "Ad Profit",
+                "href": "/ads/ad-profit"
+              },
+              {
+                "label": "TikTok",
+                "href": "/ads/tiktok"
+              },
+              {
+                "label": "Google",
+                "href": "/ads/google"
+              }
+            ]
+          },
+          {
+            "label": "Marketing",
+            "icon": "megaphone",
+            "href": "/marketing",
+            "key": "marketing",
+            "children": [
+              {
+                "label": "Automation",
+                "href": "/marketing"
+              },
+              {
+                "label": "SMS Marketing",
+                "href": "/marketing/sms"
+              },
+              {
+                "label": "SMS Report",
+                "href": "/marketing/report"
+              },
+              {
+                "label": "Sales Growth",
+                "href": "/marketing/growth"
+              }
+            ]
+          },
+          {
+            "label": "Customers",
+            "icon": "users",
+            "href": "/customers",
+            "key": "customers",
+            "children": [
+              {
+                "label": "Customer List",
+                "href": "/customers"
+              },
+              {
+                "label": "Bulk Upload",
+                "href": "/customers/upload"
+              }
+            ]
+          },
+          {
+            "label": "Storefront",
+            "icon": "store",
+            "href": "/storefront",
+            "key": "storefront",
+            "children": [
+              {
+                "label": "Overview",
+                "href": "/storefront"
+              },
+              {
+                "label": "My Pages",
+                "href": "/storefront/pages"
+              },
+              {
+                "label": "Store Settings",
+                "href": "/storefront/settings"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sec": "Business Control",
+        "items": [
+          {
+            "label": "HRM",
+            "icon": "briefcase",
+            "href": "/hrm",
+            "key": "hrm",
+            "children": [
+              {
+                "label": "HR Dashboard",
+                "href": "/hrm"
+              },
+              {
+                "label": "Attendance",
+                "href": "/hrm/attendance"
+              },
+              {
+                "label": "Departments & SOP",
+                "href": "/hrm/departments"
+              },
+              {
+                "label": "HR Settings",
+                "href": "/hrm/settings"
+              }
+            ]
+          },
+          {
+            "label": "Finance",
+            "icon": "wallet",
+            "href": "/finance",
+            "key": "finance",
+            "children": [
+              {
+                "label": "Finance Dashboard",
+                "href": "/finance"
+              },
+              {
+                "label": "Accounts & Bank",
+                "href": "/finance/accounts"
+              },
+              {
+                "label": "Income & Expense",
+                "href": "/finance/income-expense"
+              },
+              {
+                "label": "Cash Flow",
+                "href": "/finance/cash-flow"
+              }
+            ]
+          },
+          {
+            "label": "Reports",
+            "icon": "report",
+            "href": "/reports",
+            "key": "reports",
+            "children": [
+              {
+                "label": "Profit & Loss",
+                "href": "/reports"
+              },
+              {
+                "label": "Order Report",
+                "href": "/reports/order"
+              },
+              {
+                "label": "Courier Report",
+                "href": "/reports/courier"
+              },
+              {
+                "label": "Product Report",
+                "href": "/reports/product"
+              },
+              {
+                "label": "Employee Report",
+                "href": "/reports/employee"
+              },
+              {
+                "label": "Call Center Report",
+                "href": "/reports/call"
+              },
+              {
+                "label": "Customer Report",
+                "href": "/reports/customer"
+              }
+            ]
+          },
+          {
+            "label": "Points & Billing",
+            "icon": "wallet",
+            "href": "/billing",
+            "key": "billing"
+          },
+          {
+            "label": "Settings",
+            "icon": "gear",
+            "href": "/settings",
+            "key": "settings",
+            "children": [],
+            "settings": true
+          },
+          {
+            "label": "Support",
+            "icon": "help",
+            "href": "/module/support",
+            "children": [
+              "Help Center",
+              "Updates"
+            ]
+          }
+        ]
+      }
+    ],
+    "topbar": {
+      "new_order": true,
+      "order_list": true,
+      "send_message": true
+    }
+  },
+  "storeSetup": {
+    "complete": true
+  },
+  "pointsBalance": 1240,
+  "sfMenu": {
+    "hasStore": true,
+    "mode": "hosted",
+    "suspended": false,
+    "hasPaid": true,
+    "menu": [
+      "overview",
+      "pages",
+      "settings"
+    ],
+    "subdomain": "ruposhi-fashion"
+  },
+  "viewAs": null,
+  "locale": "bn",
+  "translations": {},
+  "translations_version": "sample-translations-version",
+  "notifications": {
+    "items": [
+      {
+        "id": 501,
+        "kind": "order",
+        "title": "New order received",
+        "body": "INV-26017 — Fatema Begum, ৳1,850, Dhaka",
+        "link": "/orders",
+        "read": false,
+        "time": "12 minutes ago"
+      },
+      {
+        "id": 500,
+        "kind": "delivery",
+        "title": "Courier delivered",
+        "body": "Pathao delivered INV-25983, COD ৳2,240",
+        "link": "/delivery/parcels",
+        "read": false,
+        "time": "1 hour ago"
+      },
+      {
+        "id": 499,
+        "kind": "stock",
+        "title": "Low stock alert",
+        "body": "Cotton Three Piece - Maroon has 4 pieces left",
+        "link": "/inventory/products",
+        "read": false,
+        "time": "3 hours ago"
+      },
+      {
+        "id": 498,
+        "kind": "billing",
+        "title": "Points top-up approved",
+        "body": "1,000 points added. Balance 1,240 points",
+        "link": "/billing",
+        "read": true,
+        "time": "Yesterday"
+      },
+      {
+        "id": 497,
+        "kind": "call",
+        "title": "Missed call",
+        "body": "A customer from Chattogram called twice",
+        "link": "/call-center/missed",
+        "read": true,
+        "time": "Yesterday"
+      }
+    ],
+    "unread": 3
+  },
+  "sidebarCounts": {
+    "orders_list": 18,
+    "delivery_ready": 26,
+    "notifications_unread": 3,
+    "messages_inbox": 7,
+    "purchases_toreceive": 4,
+    "work_control": 9,
+    "callcenter_pending_payments": 0,
+    "callcenter_new_leads": 0,
+    "sellers_pending": 0,
+    "callcenter_missed": 11
+  },
+  "tokenGate": {
+    "balance": 1240,
+    "blocked": false,
+    "low": false,
+    "pending": false
+  },
+  "flash": {
+    "success": null,
+    "error": null,
+    "booking_done": null
+  }
+}

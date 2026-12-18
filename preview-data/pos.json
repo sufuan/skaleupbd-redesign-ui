@@ -1,0 +1,445 @@
+{
+  "Pos/Index": {
+    "products": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400",
+        "barcode": 850,
+        "price": 850,
+        "image": null,
+        "available": true,
+        "variants": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400",
+            "price": 850,
+            "available": true
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411",
+            "price": 1220,
+            "available": true
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422",
+            "price": 1590,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "sku": "SKU-2411",
+        "barcode": 1220,
+        "price": 1220,
+        "image": null,
+        "available": true,
+        "variants": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400",
+            "price": 850,
+            "available": true
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411",
+            "price": 1220,
+            "available": true
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422",
+            "price": 1590,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "sku": "SKU-2422",
+        "barcode": 1590,
+        "price": 1590,
+        "image": null,
+        "available": true,
+        "variants": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400",
+            "price": 850,
+            "available": true
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411",
+            "price": 1220,
+            "available": true
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422",
+            "price": 1590,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433",
+        "barcode": 1960,
+        "price": 1960,
+        "image": null,
+        "available": true,
+        "variants": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400",
+            "price": 850,
+            "available": true
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411",
+            "price": 1220,
+            "available": true
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422",
+            "price": 1590,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "sku": "SKU-2444",
+        "barcode": 2330,
+        "price": 2330,
+        "image": null,
+        "available": false,
+        "variants": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400",
+            "price": 850,
+            "available": true
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411",
+            "price": 1220,
+            "available": true
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422",
+            "price": 1590,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455",
+        "barcode": 2700,
+        "price": 2700,
+        "image": null,
+        "available": true,
+        "variants": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400",
+            "price": 850,
+            "available": true
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411",
+            "price": 1220,
+            "available": true
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422",
+            "price": 1590,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "sku": "SKU-2466",
+        "barcode": 3070,
+        "price": 3070,
+        "image": null,
+        "available": true,
+        "variants": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400",
+            "price": 850,
+            "available": true
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411",
+            "price": 1220,
+            "available": true
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422",
+            "price": 1590,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "sku": "SKU-2477",
+        "barcode": 3440,
+        "price": 3440,
+        "image": null,
+        "available": true,
+        "variants": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400",
+            "price": 850,
+            "available": true
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411",
+            "price": 1220,
+            "available": true
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422",
+            "price": 1590,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "sku": "SKU-2488",
+        "barcode": 3810,
+        "price": 3810,
+        "image": null,
+        "available": true,
+        "variants": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400",
+            "price": 850,
+            "available": true
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411",
+            "price": 1220,
+            "available": true
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422",
+            "price": 1590,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "sku": "SKU-2499",
+        "barcode": 980,
+        "price": 980,
+        "image": null,
+        "available": false,
+        "variants": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400",
+            "price": 850,
+            "available": true
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411",
+            "price": 1220,
+            "available": true
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422",
+            "price": 1590,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510",
+        "barcode": 1350,
+        "price": 1350,
+        "image": null,
+        "available": true,
+        "variants": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400",
+            "price": 850,
+            "available": true
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411",
+            "price": 1220,
+            "available": true
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422",
+            "price": 1590,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "sku": "SKU-2521",
+        "barcode": 1720,
+        "price": 1720,
+        "image": null,
+        "available": true,
+        "variants": [
+          {
+            "id": 1000,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400",
+            "price": 850,
+            "available": true
+          },
+          {
+            "id": 1007,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411",
+            "price": 1220,
+            "available": true
+          },
+          {
+            "id": 1014,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422",
+            "price": 1590,
+            "available": true
+          }
+        ]
+      }
+    ],
+    "paymentMethods": [
+      "Cash",
+      "bKash",
+      "Nagad",
+      "Card"
+    ],
+    "today": {
+      "count": 23,
+      "total": 38640
+    },
+    "recent": [
+      {
+        "id": 2100,
+        "invoice": "POS-26040",
+        "items": 2,
+        "total": 2430,
+        "at": "2:48 PM"
+      },
+      {
+        "id": 2101,
+        "invoice": "POS-26039",
+        "items": 1,
+        "total": 850,
+        "at": "2:15 PM"
+      },
+      {
+        "id": 2102,
+        "invoice": "POS-26038",
+        "items": 3,
+        "total": 3660,
+        "at": "1:32 PM"
+      },
+      {
+        "id": 2103,
+        "invoice": "POS-26037",
+        "items": 1,
+        "total": 1220,
+        "at": "12:40 PM"
+      },
+      {
+        "id": 2104,
+        "invoice": "POS-26036",
+        "items": 2,
+        "total": 1980,
+        "at": "11:58 AM"
+      },
+      {
+        "id": 2105,
+        "invoice": "POS-26035",
+        "items": 4,
+        "total": 4520,
+        "at": "11:10 AM"
+      }
+    ],
+    "sale": null
+  }
+}

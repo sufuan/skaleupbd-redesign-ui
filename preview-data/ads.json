@@ -1,0 +1,890 @@
+{
+  "Ads/Dashboard": {
+    "ads": {
+      "days": 30,
+      "meta": {
+        "ad_account_id": "act_100000000000001",
+        "connected": true,
+        "name": "Rahim Uddin",
+        "currency": "BDT",
+        "billed_to": "Ruposhi Fashion House",
+        "usd_rate": 58.4,
+        "active": true,
+        "last_sync": "17 Dec 2026, 9:40 PM",
+        "insights": {
+          "spend": 96450,
+          "impressions": 412600,
+          "clicks": 18940,
+          "reach": 286300
+        }
+      },
+      "tiktok": {
+        "platform": "meta",
+        "advertiser_id": 1003,
+        "connected": true,
+        "name": "Rahim Uddin"
+      },
+      "google": {
+        "platform": "meta",
+        "advertiser_id": 1003,
+        "connected": true,
+        "name": "Rahim Uddin"
+      },
+      "campaigns": [
+        {
+          "id": 1000,
+          "name": "Winter Three Piece - Sales",
+          "status": "ACTIVE",
+          "objective": "Sales",
+          "daily_budget": 14250,
+          "spend": 850,
+          "impressions": 18400,
+          "clicks": 1260
+        },
+        {
+          "id": 1007,
+          "name": "Eid Panjabi Collection",
+          "status": "ACTIVE",
+          "objective": "Traffic",
+          "daily_budget": 17520,
+          "spend": 1220,
+          "impressions": 20700,
+          "clicks": 1400
+        },
+        {
+          "id": 1014,
+          "name": "Jamdani Saree - Messages",
+          "status": "PAUSED",
+          "objective": "Messages",
+          "daily_budget": 20790,
+          "spend": 1590,
+          "impressions": 23000,
+          "clicks": 1540
+        },
+        {
+          "id": 1021,
+          "name": "Kids Combo Offer",
+          "status": "ACTIVE",
+          "objective": "Engagement",
+          "daily_budget": 24060,
+          "spend": 1960,
+          "impressions": 25300,
+          "clicks": 1680
+        },
+        {
+          "id": 1028,
+          "name": "Abaya New Arrival",
+          "status": "ACTIVE",
+          "objective": "Sales",
+          "daily_budget": 27330,
+          "spend": 2330,
+          "impressions": 27600,
+          "clicks": 1820
+        },
+        {
+          "id": 1035,
+          "name": "Clearance Sale - 40% Off",
+          "status": "ACTIVE",
+          "objective": "Traffic",
+          "daily_budget": 30600,
+          "spend": 2700,
+          "impressions": 29900,
+          "clicks": 1960
+        },
+        {
+          "id": 1042,
+          "name": "Winter Three Piece - Sales",
+          "status": "PAUSED",
+          "objective": "Messages",
+          "daily_budget": 33870,
+          "spend": 3070,
+          "impressions": 32200,
+          "clicks": 2100
+        },
+        {
+          "id": 1049,
+          "name": "Eid Panjabi Collection",
+          "status": "ACTIVE",
+          "objective": "Engagement",
+          "daily_budget": 17190,
+          "spend": 3440,
+          "impressions": 34500,
+          "clicks": 2240
+        },
+        {
+          "id": 1056,
+          "name": "Jamdani Saree - Messages",
+          "status": "ACTIVE",
+          "objective": "Sales",
+          "daily_budget": 20460,
+          "spend": 3810,
+          "impressions": 36800,
+          "clicks": 2380
+        },
+        {
+          "id": 1063,
+          "name": "Kids Combo Offer",
+          "status": "ACTIVE",
+          "objective": "Traffic",
+          "daily_budget": 23730,
+          "spend": 980,
+          "impressions": 39100,
+          "clicks": 2520
+        },
+        {
+          "id": 1070,
+          "name": "Abaya New Arrival",
+          "status": "PAUSED",
+          "objective": "Messages",
+          "daily_budget": 27000,
+          "spend": 1350,
+          "impressions": 41400,
+          "clicks": 2660
+        },
+        {
+          "id": 1077,
+          "name": "Clearance Sale - 40% Off",
+          "status": "ACTIVE",
+          "objective": "Engagement",
+          "daily_budget": 30270,
+          "spend": 1720,
+          "impressions": 43700,
+          "clicks": 2800
+        }
+      ],
+      "spend": 850,
+      "meta_spend": 850,
+      "meta_spend_raw": 850,
+      "tiktok_spend": 850,
+      "google_spend": 850,
+      "recorded_spend": 850,
+      "revenue": 486250,
+      "roas": 2.4,
+      "profit": 486250,
+      "cogs": 18450,
+      "delivery": 8,
+      "orders": 6,
+      "impressions": 18400,
+      "clicks": 1260
+    }
+  },
+  "Ads/Meta": {
+    "ads": {
+      "days": 30,
+      "meta": {
+        "ad_account_id": "act_100000000000001",
+        "connected": true,
+        "name": "Rahim Uddin",
+        "currency": "BDT",
+        "billed_to": "Ruposhi Fashion House",
+        "usd_rate": 58.4,
+        "active": true,
+        "last_sync": "17 Dec 2026, 9:40 PM",
+        "insights": {
+          "spend": 96450,
+          "impressions": 412600,
+          "clicks": 18940,
+          "reach": 286300
+        }
+      },
+      "tiktok": {
+        "platform": "meta",
+        "advertiser_id": 1003,
+        "connected": true,
+        "name": "Rahim Uddin"
+      },
+      "google": {
+        "platform": "meta",
+        "advertiser_id": 1003,
+        "connected": true,
+        "name": "Rahim Uddin"
+      },
+      "campaigns": [
+        {
+          "id": 1000,
+          "name": "Winter Three Piece - Sales",
+          "status": "ACTIVE",
+          "objective": "Sales",
+          "daily_budget": 14250,
+          "spend": 850,
+          "impressions": 18400,
+          "clicks": 1260
+        },
+        {
+          "id": 1007,
+          "name": "Eid Panjabi Collection",
+          "status": "ACTIVE",
+          "objective": "Traffic",
+          "daily_budget": 17520,
+          "spend": 1220,
+          "impressions": 20700,
+          "clicks": 1400
+        },
+        {
+          "id": 1014,
+          "name": "Jamdani Saree - Messages",
+          "status": "PAUSED",
+          "objective": "Messages",
+          "daily_budget": 20790,
+          "spend": 1590,
+          "impressions": 23000,
+          "clicks": 1540
+        },
+        {
+          "id": 1021,
+          "name": "Kids Combo Offer",
+          "status": "ACTIVE",
+          "objective": "Engagement",
+          "daily_budget": 24060,
+          "spend": 1960,
+          "impressions": 25300,
+          "clicks": 1680
+        },
+        {
+          "id": 1028,
+          "name": "Abaya New Arrival",
+          "status": "ACTIVE",
+          "objective": "Sales",
+          "daily_budget": 27330,
+          "spend": 2330,
+          "impressions": 27600,
+          "clicks": 1820
+        },
+        {
+          "id": 1035,
+          "name": "Clearance Sale - 40% Off",
+          "status": "ACTIVE",
+          "objective": "Traffic",
+          "daily_budget": 30600,
+          "spend": 2700,
+          "impressions": 29900,
+          "clicks": 1960
+        },
+        {
+          "id": 1042,
+          "name": "Winter Three Piece - Sales",
+          "status": "PAUSED",
+          "objective": "Messages",
+          "daily_budget": 33870,
+          "spend": 3070,
+          "impressions": 32200,
+          "clicks": 2100
+        },
+        {
+          "id": 1049,
+          "name": "Eid Panjabi Collection",
+          "status": "ACTIVE",
+          "objective": "Engagement",
+          "daily_budget": 17190,
+          "spend": 3440,
+          "impressions": 34500,
+          "clicks": 2240
+        },
+        {
+          "id": 1056,
+          "name": "Jamdani Saree - Messages",
+          "status": "ACTIVE",
+          "objective": "Sales",
+          "daily_budget": 20460,
+          "spend": 3810,
+          "impressions": 36800,
+          "clicks": 2380
+        },
+        {
+          "id": 1063,
+          "name": "Kids Combo Offer",
+          "status": "ACTIVE",
+          "objective": "Traffic",
+          "daily_budget": 23730,
+          "spend": 980,
+          "impressions": 39100,
+          "clicks": 2520
+        },
+        {
+          "id": 1070,
+          "name": "Abaya New Arrival",
+          "status": "PAUSED",
+          "objective": "Messages",
+          "daily_budget": 27000,
+          "spend": 1350,
+          "impressions": 41400,
+          "clicks": 2660
+        },
+        {
+          "id": 1077,
+          "name": "Clearance Sale - 40% Off",
+          "status": "ACTIVE",
+          "objective": "Engagement",
+          "daily_budget": 30270,
+          "spend": 1720,
+          "impressions": 43700,
+          "clicks": 2800
+        }
+      ],
+      "spend": 850,
+      "meta_spend": 850,
+      "meta_spend_raw": 850,
+      "tiktok_spend": 850,
+      "google_spend": 850,
+      "recorded_spend": 850,
+      "revenue": 486250,
+      "roas": 2.4,
+      "profit": 486250,
+      "cogs": 18450,
+      "delivery": 8,
+      "orders": 6,
+      "impressions": 18400,
+      "clicks": 1260
+    }
+  },
+  "Ads/Platform": {
+    "platform": "tiktok",
+    "config": {
+      "platform": "tiktok",
+      "advertiser_id": "7123456789012345678",
+      "connected": true,
+      "name": "Ruposhi Fashion House"
+    },
+    "ads": {
+      "days": 30,
+      "meta": {
+        "ad_account_id": "act_100000000000001",
+        "connected": true,
+        "name": "Ruposhi Fashion House",
+        "currency": "BDT",
+        "billed_to": "Ruposhi Fashion House",
+        "usd_rate": 58.4,
+        "active": true,
+        "last_sync": "17 Dec 2026, 9:40 PM",
+        "insights": {
+          "spend": 96450,
+          "impressions": 412600,
+          "clicks": 18940,
+          "reach": 286300
+        }
+      },
+      "tiktok": {
+        "platform": "meta",
+        "advertiser_id": 1003,
+        "connected": true,
+        "name": "Ruposhi Fashion House"
+      },
+      "google": {
+        "platform": "meta",
+        "advertiser_id": 1003,
+        "connected": true,
+        "name": "Ruposhi Fashion House"
+      },
+      "campaigns": [
+        {
+          "id": 1000,
+          "name": "Winter Three Piece - Sales",
+          "status": "ACTIVE",
+          "objective": "Sales",
+          "daily_budget": 14250,
+          "spend": 850,
+          "impressions": 18400,
+          "clicks": 1260
+        },
+        {
+          "id": 1007,
+          "name": "Eid Panjabi Collection",
+          "status": "ACTIVE",
+          "objective": "Traffic",
+          "daily_budget": 17520,
+          "spend": 1220,
+          "impressions": 20700,
+          "clicks": 1400
+        },
+        {
+          "id": 1014,
+          "name": "Jamdani Saree - Messages",
+          "status": "PAUSED",
+          "objective": "Messages",
+          "daily_budget": 20790,
+          "spend": 1590,
+          "impressions": 23000,
+          "clicks": 1540
+        },
+        {
+          "id": 1021,
+          "name": "Kids Combo Offer",
+          "status": "ACTIVE",
+          "objective": "Engagement",
+          "daily_budget": 24060,
+          "spend": 1960,
+          "impressions": 25300,
+          "clicks": 1680
+        },
+        {
+          "id": 1028,
+          "name": "Abaya New Arrival",
+          "status": "ACTIVE",
+          "objective": "Sales",
+          "daily_budget": 27330,
+          "spend": 2330,
+          "impressions": 27600,
+          "clicks": 1820
+        },
+        {
+          "id": 1035,
+          "name": "Clearance Sale - 40% Off",
+          "status": "ACTIVE",
+          "objective": "Traffic",
+          "daily_budget": 30600,
+          "spend": 2700,
+          "impressions": 29900,
+          "clicks": 1960
+        },
+        {
+          "id": 1042,
+          "name": "Winter Three Piece - Sales",
+          "status": "PAUSED",
+          "objective": "Messages",
+          "daily_budget": 33870,
+          "spend": 3070,
+          "impressions": 32200,
+          "clicks": 2100
+        },
+        {
+          "id": 1049,
+          "name": "Eid Panjabi Collection",
+          "status": "ACTIVE",
+          "objective": "Engagement",
+          "daily_budget": 17190,
+          "spend": 3440,
+          "impressions": 34500,
+          "clicks": 2240
+        },
+        {
+          "id": 1056,
+          "name": "Jamdani Saree - Messages",
+          "status": "ACTIVE",
+          "objective": "Sales",
+          "daily_budget": 20460,
+          "spend": 3810,
+          "impressions": 36800,
+          "clicks": 2380
+        },
+        {
+          "id": 1063,
+          "name": "Kids Combo Offer",
+          "status": "ACTIVE",
+          "objective": "Traffic",
+          "daily_budget": 23730,
+          "spend": 980,
+          "impressions": 39100,
+          "clicks": 2520
+        },
+        {
+          "id": 1070,
+          "name": "Abaya New Arrival",
+          "status": "PAUSED",
+          "objective": "Messages",
+          "daily_budget": 27000,
+          "spend": 1350,
+          "impressions": 41400,
+          "clicks": 2660
+        },
+        {
+          "id": 1077,
+          "name": "Clearance Sale - 40% Off",
+          "status": "ACTIVE",
+          "objective": "Engagement",
+          "daily_budget": 30270,
+          "spend": 1720,
+          "impressions": 43700,
+          "clicks": 2800
+        }
+      ],
+      "spend": 850,
+      "meta_spend": 850,
+      "meta_spend_raw": 850,
+      "tiktok_spend": 0,
+      "google_spend": 0,
+      "recorded_spend": 18500,
+      "revenue": 486250,
+      "roas": 2.4,
+      "profit": 486250,
+      "cogs": 18450,
+      "delivery": 8,
+      "orders": 342,
+      "impressions": 18400,
+      "clicks": 1260
+    }
+  },
+  "Ads/Profit": {
+    "data": {
+      "date": "2026-12-17",
+      "orders": 6,
+      "revenue": 486250,
+      "cogs": 18450,
+      "delivery": 8,
+      "spend": 850,
+      "profit": 486250,
+      "roas": 2.4,
+      "summary": {
+        "revenue": 486250,
+        "orders": 6,
+        "cogs": 18450,
+        "delivery": 8,
+        "spend": 96400,
+        "meta_spend": 96400,
+        "recorded_spend": 96400,
+        "profit": 486250,
+        "roas": 2.4
+      },
+      "days": 30,
+      "rows": [
+        {
+          "date": "2026-12-17",
+          "orders": 6,
+          "revenue": 486250,
+          "cogs": 18450,
+          "delivery": 8,
+          "spend": 850,
+          "profit": 486250,
+          "roas": 2.4
+        },
+        {
+          "date": "2026-12-16",
+          "orders": 17,
+          "revenue": 467500,
+          "cogs": 23200,
+          "delivery": 25,
+          "spend": 1220,
+          "profit": 467500,
+          "roas": 3.0
+        },
+        {
+          "date": "2026-12-15",
+          "orders": 28,
+          "revenue": 448750,
+          "cogs": 27950,
+          "delivery": 42,
+          "spend": 1590,
+          "profit": 448750,
+          "roas": 3.6
+        },
+        {
+          "date": "2026-12-14",
+          "orders": 39,
+          "revenue": 430000,
+          "cogs": 32700,
+          "delivery": 59,
+          "spend": 1960,
+          "profit": 430000,
+          "roas": 4.2
+        },
+        {
+          "date": "2026-12-13",
+          "orders": 50,
+          "revenue": 411250,
+          "cogs": 37450,
+          "delivery": 76,
+          "spend": 2330,
+          "profit": 411250,
+          "roas": 4.8
+        },
+        {
+          "date": "2026-12-12",
+          "orders": 61,
+          "revenue": 392500,
+          "cogs": 42200,
+          "delivery": 93,
+          "spend": 2700,
+          "profit": 392500,
+          "roas": 2.4
+        },
+        {
+          "date": "2026-12-11",
+          "orders": 72,
+          "revenue": 373750,
+          "cogs": 46950,
+          "delivery": 110,
+          "spend": 3070,
+          "profit": 373750,
+          "roas": 3.0
+        },
+        {
+          "date": "2026-12-10",
+          "orders": 83,
+          "revenue": 355000,
+          "cogs": 51700,
+          "delivery": 127,
+          "spend": 3440,
+          "profit": 355000,
+          "roas": 3.6
+        },
+        {
+          "date": "2026-12-09",
+          "orders": 94,
+          "revenue": 336250,
+          "cogs": 56450,
+          "delivery": 144,
+          "spend": 3810,
+          "profit": 336250,
+          "roas": 4.2
+        },
+        {
+          "date": "2026-12-08",
+          "orders": 105,
+          "revenue": 317500,
+          "cogs": 18450,
+          "delivery": 161,
+          "spend": 980,
+          "profit": 317500,
+          "roas": 4.8
+        },
+        {
+          "date": "2026-12-07",
+          "orders": 116,
+          "revenue": 298750,
+          "cogs": 23200,
+          "delivery": 178,
+          "spend": 1350,
+          "profit": 298750,
+          "roas": 2.4
+        },
+        {
+          "date": "2026-12-06",
+          "orders": 127,
+          "revenue": 280000,
+          "cogs": 27950,
+          "delivery": 195,
+          "spend": 1720,
+          "profit": 280000,
+          "roas": 3.0
+        },
+        {
+          "date": "2026-12-05",
+          "orders": 138,
+          "revenue": 261250,
+          "cogs": 32700,
+          "delivery": 212,
+          "spend": 2090,
+          "profit": 261250,
+          "roas": 3.6
+        },
+        {
+          "date": "2026-12-04",
+          "orders": 149,
+          "revenue": 242500,
+          "cogs": 37450,
+          "delivery": 229,
+          "spend": 2460,
+          "profit": 242500,
+          "roas": 4.2
+        }
+      ]
+    }
+  },
+  "Ads/RecordSpend": {
+    "rows": [
+      {
+        "id": 1000,
+        "date": "2026-12-17",
+        "amount": 850,
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "source": "Facebook",
+        "platform": "meta",
+        "account": 6,
+        "by": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "date": "2026-12-16",
+        "amount": 1220,
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "source": "Website",
+        "platform": "tiktok",
+        "account": 17,
+        "by": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "date": "2026-12-15",
+        "amount": 1590,
+        "note": "Size L available ache, order confirm korbo?",
+        "source": "WhatsApp",
+        "platform": "google",
+        "account": 28,
+        "by": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "date": "2026-12-14",
+        "amount": 1960,
+        "note": "Please call before delivery.",
+        "source": "Manual",
+        "platform": "meta",
+        "account": 39,
+        "by": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "date": "2026-12-13",
+        "amount": 2330,
+        "note": "Repeat customer, handle with care.",
+        "source": "Facebook",
+        "platform": "tiktok",
+        "account": 50,
+        "by": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "date": "2026-12-12",
+        "amount": 2700,
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "source": "Website",
+        "platform": "google",
+        "account": 61,
+        "by": "Sharmin Sultana"
+      },
+      {
+        "id": 1042,
+        "date": "2026-12-11",
+        "amount": 3070,
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "source": "POS",
+        "platform": "meta",
+        "account": 72,
+        "by": "Arif Chowdhury"
+      },
+      {
+        "id": 1049,
+        "date": "2026-12-10",
+        "amount": 3440,
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "source": "Messenger",
+        "platform": "tiktok",
+        "account": 83,
+        "by": "Mim Akter"
+      },
+      {
+        "id": 1056,
+        "date": "2026-12-09",
+        "amount": 3810,
+        "note": "Size L available ache, order confirm korbo?",
+        "source": "Facebook",
+        "platform": "google",
+        "account": 94,
+        "by": "Sakib Rahman"
+      },
+      {
+        "id": 1063,
+        "date": "2026-12-08",
+        "amount": 980,
+        "note": "Please call before delivery.",
+        "source": "Website",
+        "platform": "meta",
+        "account": 105,
+        "by": "Rupa Das"
+      },
+      {
+        "id": 1070,
+        "date": "2026-12-07",
+        "amount": 1350,
+        "note": "Repeat customer, handle with care.",
+        "source": "WhatsApp",
+        "platform": "tiktok",
+        "account": 116,
+        "by": "Imran Hossain"
+      },
+      {
+        "id": 1077,
+        "date": "2026-12-06",
+        "amount": 1720,
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "source": "Manual",
+        "platform": "google",
+        "account": 127,
+        "by": "Jannat Ferdous"
+      },
+      {
+        "id": 1084,
+        "date": "2026-12-05",
+        "amount": 2090,
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "source": "Facebook",
+        "platform": "meta",
+        "account": 138,
+        "by": "Mahmudul Hasan"
+      },
+      {
+        "id": 1091,
+        "date": "2026-12-04",
+        "amount": 2460,
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "source": "Website",
+        "platform": "tiktok",
+        "account": 149,
+        "by": "Sumaiya Islam"
+      }
+    ],
+    "accounts": [
+      {
+        "id": 1000,
+        "name": "Cash in Hand",
+        "type": "order"
+      },
+      {
+        "id": 1007,
+        "name": "bKash Merchant",
+        "type": "delivery"
+      },
+      {
+        "id": 1014,
+        "name": "Nagad",
+        "type": "payment"
+      },
+      {
+        "id": 1021,
+        "name": "DBBL Bank - Mirpur",
+        "type": "stock"
+      },
+      {
+        "id": 1028,
+        "name": "COD Receivable",
+        "type": "order"
+      },
+      {
+        "id": 1035,
+        "name": "Petty Cash",
+        "type": "delivery"
+      },
+      {
+        "id": 1042,
+        "name": "Cash in Hand",
+        "type": "payment"
+      },
+      {
+        "id": 1049,
+        "name": "bKash Merchant",
+        "type": "stock"
+      },
+      {
+        "id": 1056,
+        "name": "Nagad",
+        "type": "order"
+      },
+      {
+        "id": 1063,
+        "name": "DBBL Bank - Mirpur",
+        "type": "delivery"
+      },
+      {
+        "id": 1070,
+        "name": "COD Receivable",
+        "type": "payment"
+      },
+      {
+        "id": 1077,
+        "name": "Petty Cash",
+        "type": "stock"
+      }
+    ],
+    "days": 30,
+    "total": 850
+  }
+}

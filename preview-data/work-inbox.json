@@ -1,0 +1,1995 @@
+{
+  "WorkInbox/Control": {
+    "kpis": {
+      "open_total": 96400,
+      "unassigned": 6,
+      "overdue": 96400,
+      "done_today": 6
+    },
+    "poolTasks": [
+      {
+        "id": 1000,
+        "title": "New order received",
+        "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "status": "Pending",
+        "priority": "High",
+        "priority_label": "High",
+        "source": "Facebook",
+        "source_label": "Facebook Page",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Sample",
+        "rule_name": "Pending order follow-up",
+        "note_required": true,
+        "assignee_id": 1003,
+        "assignee_label": "Sample",
+        "created_label": "2026-12-17T10:00:00+06:00",
+        "due": {
+          "text": "Customer confirmed on call, deliver after 4 PM.",
+          "chip": "Sample"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Customer confirmed on call, deliver after 4 PM.",
+        "done_by_label": "Sample",
+        "done_label": "Sample",
+        "auto_close_reason": "Customer did not answer",
+        "closed_label": "Sample"
+      },
+      {
+        "id": 1007,
+        "title": "Delivery update",
+        "detail": "Customer asked for delivery after 4 PM.",
+        "status": "Processing",
+        "priority": "Medium",
+        "priority_label": "Medium",
+        "source": "Website",
+        "source_label": "ruposhi-fashion.example.com",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Regular",
+        "rule_name": "No answer retry",
+        "note_required": true,
+        "assignee_id": 1010,
+        "assignee_label": "Regular",
+        "created_label": "2026-12-16T11:13:00+06:00",
+        "due": {
+          "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "chip": "Regular"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "done_by_label": "Regular",
+        "done_label": "Regular",
+        "auto_close_reason": "Wrong address",
+        "closed_label": "Regular"
+      },
+      {
+        "id": 1014,
+        "title": "Low stock alert",
+        "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "status": "Shipped",
+        "priority": "Low",
+        "priority_label": "Low",
+        "source": "WhatsApp",
+        "source_label": "WhatsApp",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Standard",
+        "rule_name": "Return check",
+        "note_required": true,
+        "assignee_id": 1017,
+        "assignee_label": "Standard",
+        "created_label": "2026-12-15T12:26:00+06:00",
+        "due": {
+          "text": "Size L available ache, order confirm korbo?",
+          "chip": "Standard"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Size L available ache, order confirm korbo?",
+        "done_by_label": "Standard",
+        "done_label": "Standard",
+        "auto_close_reason": "Customer changed mind",
+        "closed_label": "Standard"
+      },
+      {
+        "id": 1021,
+        "title": "Points top-up approved",
+        "detail": "Repeat customer - 6 orders, 5 delivered.",
+        "status": "Delivered",
+        "priority": "Urgent",
+        "priority_label": "Urgent",
+        "source": "Manual",
+        "source_label": "Facebook Page",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "General",
+        "rule_name": "Low stock alert",
+        "note_required": true,
+        "assignee_id": 1024,
+        "assignee_label": "General",
+        "created_label": "2026-12-14T13:39:00+06:00",
+        "due": {
+          "text": "Please call before delivery.",
+          "chip": "General"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Please call before delivery.",
+        "done_by_label": "General",
+        "done_label": "General",
+        "auto_close_reason": "Price issue",
+        "closed_label": "General"
+      },
+      {
+        "id": 1028,
+        "title": "Missed call",
+        "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "status": "Delivered",
+        "priority": "High",
+        "priority_label": "High",
+        "source": "Facebook",
+        "source_label": "ruposhi-fashion.example.com",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Sample",
+        "rule_name": "Pending order follow-up",
+        "note_required": false,
+        "assignee_id": 1031,
+        "assignee_label": "Sample",
+        "created_label": "2026-12-13T14:52:00+06:00",
+        "due": {
+          "text": "Repeat customer, handle with care.",
+          "chip": "Sample"
+        },
+        "is_overdue": false,
+        "escalated": false,
+        "done_note": "Repeat customer, handle with care.",
+        "done_by_label": "Sample",
+        "done_label": "Sample",
+        "auto_close_reason": "Customer did not answer",
+        "closed_label": "Sample"
+      },
+      {
+        "id": 1035,
+        "title": "Courier payment received",
+        "detail": "Customer asked for delivery after 4 PM.",
+        "status": "Processing",
+        "priority": "Medium",
+        "priority_label": "Medium",
+        "source": "Website",
+        "source_label": "WhatsApp",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Regular",
+        "rule_name": "No answer retry",
+        "note_required": true,
+        "assignee_id": 1038,
+        "assignee_label": "Regular",
+        "created_label": "2026-12-12T15:05:00+06:00",
+        "due": {
+          "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "chip": "Regular"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "done_by_label": "Regular",
+        "done_label": "Regular",
+        "auto_close_reason": "Wrong address",
+        "closed_label": "Regular"
+      },
+      {
+        "id": 1042,
+        "title": "New order received",
+        "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "status": "Shipped",
+        "priority": "Low",
+        "priority_label": "Low",
+        "source": "POS",
+        "source_label": "Facebook Page",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Standard",
+        "rule_name": "Return check",
+        "note_required": true,
+        "assignee_id": 1045,
+        "assignee_label": "Standard",
+        "created_label": "2026-12-11T16:18:00+06:00",
+        "due": {
+          "text": "Customer confirmed on call, deliver after 4 PM.",
+          "chip": "Standard"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Customer confirmed on call, deliver after 4 PM.",
+        "done_by_label": "Standard",
+        "done_label": "Standard",
+        "auto_close_reason": "Customer changed mind",
+        "closed_label": "Standard"
+      },
+      {
+        "id": 1049,
+        "title": "Delivery update",
+        "detail": "Repeat customer - 6 orders, 5 delivered.",
+        "status": "Pending",
+        "priority": "Urgent",
+        "priority_label": "Urgent",
+        "source": "Messenger",
+        "source_label": "ruposhi-fashion.example.com",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "General",
+        "rule_name": "Low stock alert",
+        "note_required": true,
+        "assignee_id": 1052,
+        "assignee_label": "General",
+        "created_label": "2026-12-10T17:31:00+06:00",
+        "due": {
+          "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "chip": "General"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "done_by_label": "General",
+        "done_label": "General",
+        "auto_close_reason": "Price issue",
+        "closed_label": "General"
+      },
+      {
+        "id": 1056,
+        "title": "Low stock alert",
+        "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "status": "Delivered",
+        "priority": "High",
+        "priority_label": "High",
+        "source": "Facebook",
+        "source_label": "WhatsApp",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Sample",
+        "rule_name": "Pending order follow-up",
+        "note_required": true,
+        "assignee_id": 1059,
+        "assignee_label": "Sample",
+        "created_label": "2026-12-09T18:44:00+06:00",
+        "due": {
+          "text": "Size L available ache, order confirm korbo?",
+          "chip": "Sample"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Size L available ache, order confirm korbo?",
+        "done_by_label": "Sample",
+        "done_label": "Sample",
+        "auto_close_reason": "Customer did not answer",
+        "closed_label": "Sample"
+      },
+      {
+        "id": 1063,
+        "title": "Points top-up approved",
+        "detail": "Customer asked for delivery after 4 PM.",
+        "status": "Returned",
+        "priority": "Medium",
+        "priority_label": "Medium",
+        "source": "Website",
+        "source_label": "Facebook Page",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Regular",
+        "rule_name": "No answer retry",
+        "note_required": false,
+        "assignee_id": 1066,
+        "assignee_label": "Regular",
+        "created_label": "2026-12-08T19:57:00+06:00",
+        "due": {
+          "text": "Please call before delivery.",
+          "chip": "Regular"
+        },
+        "is_overdue": false,
+        "escalated": false,
+        "done_note": "Please call before delivery.",
+        "done_by_label": "Regular",
+        "done_label": "Regular",
+        "auto_close_reason": "Wrong address",
+        "closed_label": "Regular"
+      },
+      {
+        "id": 1070,
+        "title": "Missed call",
+        "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "status": "Cancelled",
+        "priority": "Low",
+        "priority_label": "Low",
+        "source": "WhatsApp",
+        "source_label": "ruposhi-fashion.example.com",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Standard",
+        "rule_name": "Return check",
+        "note_required": true,
+        "assignee_id": 1073,
+        "assignee_label": "Standard",
+        "created_label": "2026-12-07T10:10:00+06:00",
+        "due": {
+          "text": "Repeat customer, handle with care.",
+          "chip": "Standard"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Repeat customer, handle with care.",
+        "done_by_label": "Standard",
+        "done_label": "Standard",
+        "auto_close_reason": "Customer changed mind",
+        "closed_label": "Standard"
+      },
+      {
+        "id": 1077,
+        "title": "Courier payment received",
+        "detail": "Repeat customer - 6 orders, 5 delivered.",
+        "status": "Delivered",
+        "priority": "Urgent",
+        "priority_label": "Urgent",
+        "source": "Manual",
+        "source_label": "WhatsApp",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "General",
+        "rule_name": "Low stock alert",
+        "note_required": true,
+        "assignee_id": 1080,
+        "assignee_label": "General",
+        "created_label": "2026-12-06T11:23:00+06:00",
+        "due": {
+          "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "chip": "General"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "done_by_label": "General",
+        "done_label": "General",
+        "auto_close_reason": "Price issue",
+        "closed_label": "General"
+      }
+    ],
+    "tasks": [
+      {
+        "id": 1000,
+        "title": "New order received",
+        "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "status": "Pending",
+        "priority": "High",
+        "priority_label": "High",
+        "source": "Facebook",
+        "source_label": "Facebook Page",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Sample",
+        "rule_name": "Pending order follow-up",
+        "note_required": true,
+        "assignee_id": 1003,
+        "assignee_label": "Sample",
+        "created_label": "2026-12-17T10:00:00+06:00",
+        "due": {
+          "text": "Customer confirmed on call, deliver after 4 PM.",
+          "chip": "Sample"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Customer confirmed on call, deliver after 4 PM.",
+        "done_by_label": "Sample",
+        "done_label": "Sample",
+        "auto_close_reason": "Customer did not answer",
+        "closed_label": "Sample"
+      },
+      {
+        "id": 1007,
+        "title": "Delivery update",
+        "detail": "Customer asked for delivery after 4 PM.",
+        "status": "Processing",
+        "priority": "Medium",
+        "priority_label": "Medium",
+        "source": "Website",
+        "source_label": "ruposhi-fashion.example.com",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Regular",
+        "rule_name": "No answer retry",
+        "note_required": true,
+        "assignee_id": 1010,
+        "assignee_label": "Regular",
+        "created_label": "2026-12-16T11:13:00+06:00",
+        "due": {
+          "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "chip": "Regular"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "done_by_label": "Regular",
+        "done_label": "Regular",
+        "auto_close_reason": "Wrong address",
+        "closed_label": "Regular"
+      },
+      {
+        "id": 1014,
+        "title": "Low stock alert",
+        "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "status": "Shipped",
+        "priority": "Low",
+        "priority_label": "Low",
+        "source": "WhatsApp",
+        "source_label": "WhatsApp",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Standard",
+        "rule_name": "Return check",
+        "note_required": true,
+        "assignee_id": 1017,
+        "assignee_label": "Standard",
+        "created_label": "2026-12-15T12:26:00+06:00",
+        "due": {
+          "text": "Size L available ache, order confirm korbo?",
+          "chip": "Standard"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Size L available ache, order confirm korbo?",
+        "done_by_label": "Standard",
+        "done_label": "Standard",
+        "auto_close_reason": "Customer changed mind",
+        "closed_label": "Standard"
+      },
+      {
+        "id": 1021,
+        "title": "Points top-up approved",
+        "detail": "Repeat customer - 6 orders, 5 delivered.",
+        "status": "Delivered",
+        "priority": "Urgent",
+        "priority_label": "Urgent",
+        "source": "Manual",
+        "source_label": "Facebook Page",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "General",
+        "rule_name": "Low stock alert",
+        "note_required": true,
+        "assignee_id": 1024,
+        "assignee_label": "General",
+        "created_label": "2026-12-14T13:39:00+06:00",
+        "due": {
+          "text": "Please call before delivery.",
+          "chip": "General"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Please call before delivery.",
+        "done_by_label": "General",
+        "done_label": "General",
+        "auto_close_reason": "Price issue",
+        "closed_label": "General"
+      },
+      {
+        "id": 1028,
+        "title": "Missed call",
+        "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "status": "Delivered",
+        "priority": "High",
+        "priority_label": "High",
+        "source": "Facebook",
+        "source_label": "ruposhi-fashion.example.com",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Sample",
+        "rule_name": "Pending order follow-up",
+        "note_required": false,
+        "assignee_id": 1031,
+        "assignee_label": "Sample",
+        "created_label": "2026-12-13T14:52:00+06:00",
+        "due": {
+          "text": "Repeat customer, handle with care.",
+          "chip": "Sample"
+        },
+        "is_overdue": false,
+        "escalated": false,
+        "done_note": "Repeat customer, handle with care.",
+        "done_by_label": "Sample",
+        "done_label": "Sample",
+        "auto_close_reason": "Customer did not answer",
+        "closed_label": "Sample"
+      },
+      {
+        "id": 1035,
+        "title": "Courier payment received",
+        "detail": "Customer asked for delivery after 4 PM.",
+        "status": "Processing",
+        "priority": "Medium",
+        "priority_label": "Medium",
+        "source": "Website",
+        "source_label": "WhatsApp",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Regular",
+        "rule_name": "No answer retry",
+        "note_required": true,
+        "assignee_id": 1038,
+        "assignee_label": "Regular",
+        "created_label": "2026-12-12T15:05:00+06:00",
+        "due": {
+          "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "chip": "Regular"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "done_by_label": "Regular",
+        "done_label": "Regular",
+        "auto_close_reason": "Wrong address",
+        "closed_label": "Regular"
+      },
+      {
+        "id": 1042,
+        "title": "New order received",
+        "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "status": "Shipped",
+        "priority": "Low",
+        "priority_label": "Low",
+        "source": "POS",
+        "source_label": "Facebook Page",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Standard",
+        "rule_name": "Return check",
+        "note_required": true,
+        "assignee_id": 1045,
+        "assignee_label": "Standard",
+        "created_label": "2026-12-11T16:18:00+06:00",
+        "due": {
+          "text": "Customer confirmed on call, deliver after 4 PM.",
+          "chip": "Standard"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Customer confirmed on call, deliver after 4 PM.",
+        "done_by_label": "Standard",
+        "done_label": "Standard",
+        "auto_close_reason": "Customer changed mind",
+        "closed_label": "Standard"
+      },
+      {
+        "id": 1049,
+        "title": "Delivery update",
+        "detail": "Repeat customer - 6 orders, 5 delivered.",
+        "status": "Pending",
+        "priority": "Urgent",
+        "priority_label": "Urgent",
+        "source": "Messenger",
+        "source_label": "ruposhi-fashion.example.com",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "General",
+        "rule_name": "Low stock alert",
+        "note_required": true,
+        "assignee_id": 1052,
+        "assignee_label": "General",
+        "created_label": "2026-12-10T17:31:00+06:00",
+        "due": {
+          "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "chip": "General"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "done_by_label": "General",
+        "done_label": "General",
+        "auto_close_reason": "Price issue",
+        "closed_label": "General"
+      },
+      {
+        "id": 1056,
+        "title": "Low stock alert",
+        "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "status": "Delivered",
+        "priority": "High",
+        "priority_label": "High",
+        "source": "Facebook",
+        "source_label": "WhatsApp",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Sample",
+        "rule_name": "Pending order follow-up",
+        "note_required": true,
+        "assignee_id": 1059,
+        "assignee_label": "Sample",
+        "created_label": "2026-12-09T18:44:00+06:00",
+        "due": {
+          "text": "Size L available ache, order confirm korbo?",
+          "chip": "Sample"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Size L available ache, order confirm korbo?",
+        "done_by_label": "Sample",
+        "done_label": "Sample",
+        "auto_close_reason": "Customer did not answer",
+        "closed_label": "Sample"
+      },
+      {
+        "id": 1063,
+        "title": "Points top-up approved",
+        "detail": "Customer asked for delivery after 4 PM.",
+        "status": "Returned",
+        "priority": "Medium",
+        "priority_label": "Medium",
+        "source": "Website",
+        "source_label": "Facebook Page",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Regular",
+        "rule_name": "No answer retry",
+        "note_required": false,
+        "assignee_id": 1066,
+        "assignee_label": "Regular",
+        "created_label": "2026-12-08T19:57:00+06:00",
+        "due": {
+          "text": "Please call before delivery.",
+          "chip": "Regular"
+        },
+        "is_overdue": false,
+        "escalated": false,
+        "done_note": "Please call before delivery.",
+        "done_by_label": "Regular",
+        "done_label": "Regular",
+        "auto_close_reason": "Wrong address",
+        "closed_label": "Regular"
+      },
+      {
+        "id": 1070,
+        "title": "Missed call",
+        "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "status": "Cancelled",
+        "priority": "Low",
+        "priority_label": "Low",
+        "source": "WhatsApp",
+        "source_label": "ruposhi-fashion.example.com",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Standard",
+        "rule_name": "Return check",
+        "note_required": true,
+        "assignee_id": 1073,
+        "assignee_label": "Standard",
+        "created_label": "2026-12-07T10:10:00+06:00",
+        "due": {
+          "text": "Repeat customer, handle with care.",
+          "chip": "Standard"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Repeat customer, handle with care.",
+        "done_by_label": "Standard",
+        "done_label": "Standard",
+        "auto_close_reason": "Customer changed mind",
+        "closed_label": "Standard"
+      },
+      {
+        "id": 1077,
+        "title": "Courier payment received",
+        "detail": "Repeat customer - 6 orders, 5 delivered.",
+        "status": "Delivered",
+        "priority": "Urgent",
+        "priority_label": "Urgent",
+        "source": "Manual",
+        "source_label": "WhatsApp",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "General",
+        "rule_name": "Low stock alert",
+        "note_required": true,
+        "assignee_id": 1080,
+        "assignee_label": "General",
+        "created_label": "2026-12-06T11:23:00+06:00",
+        "due": {
+          "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "chip": "General"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "done_by_label": "General",
+        "done_label": "General",
+        "auto_close_reason": "Price issue",
+        "closed_label": "General"
+      }
+    ],
+    "staff": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "role": "admin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "role": "manager"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "role": "staff"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "role": "accountant"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "role": "admin"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "role": "manager"
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "role": "staff"
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "role": "accountant"
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "role": "admin"
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "role": "manager"
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "role": "staff"
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "role": "accountant"
+      }
+    ],
+    "filters": {
+      "status": "All",
+      "source": "",
+      "assignee": "",
+      "due": "",
+      "q": "",
+      "rule": ""
+    },
+    "ruleLabel": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "sources": {
+      "Facebook": "Sample",
+      "Website": "https://example.com/sample",
+      "WhatsApp": "01700000026",
+      "Manual": "General",
+      "POS": "Sample"
+    }
+  },
+  "WorkInbox/MyWork": {
+    "kpis": {
+      "open": 6,
+      "overdue": 96400,
+      "due_today": 96400,
+      "critical": 6,
+      "done_today": 6
+    },
+    "tasks": [
+      {
+        "id": 1000,
+        "title": "New order received",
+        "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "status": "Pending",
+        "priority": "High",
+        "priority_label": "High",
+        "source": "Facebook",
+        "source_label": "Facebook Page",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Sample",
+        "rule_name": "Pending order follow-up",
+        "note_required": true,
+        "assignee_id": 1003,
+        "assignee_label": "Sample",
+        "created_label": "2026-12-17T10:00:00+06:00",
+        "due": {
+          "text": "Customer confirmed on call, deliver after 4 PM.",
+          "chip": "Sample"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Customer confirmed on call, deliver after 4 PM.",
+        "done_by_label": "Sample",
+        "done_label": "Sample",
+        "auto_close_reason": "Customer did not answer",
+        "closed_label": "Sample"
+      },
+      {
+        "id": 1007,
+        "title": "Delivery update",
+        "detail": "Customer asked for delivery after 4 PM.",
+        "status": "Processing",
+        "priority": "Medium",
+        "priority_label": "Medium",
+        "source": "Website",
+        "source_label": "ruposhi-fashion.example.com",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Regular",
+        "rule_name": "No answer retry",
+        "note_required": true,
+        "assignee_id": 1010,
+        "assignee_label": "Regular",
+        "created_label": "2026-12-16T11:13:00+06:00",
+        "due": {
+          "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "chip": "Regular"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "done_by_label": "Regular",
+        "done_label": "Regular",
+        "auto_close_reason": "Wrong address",
+        "closed_label": "Regular"
+      },
+      {
+        "id": 1014,
+        "title": "Low stock alert",
+        "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "status": "Shipped",
+        "priority": "Low",
+        "priority_label": "Low",
+        "source": "WhatsApp",
+        "source_label": "WhatsApp",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Standard",
+        "rule_name": "Return check",
+        "note_required": true,
+        "assignee_id": 1017,
+        "assignee_label": "Standard",
+        "created_label": "2026-12-15T12:26:00+06:00",
+        "due": {
+          "text": "Size L available ache, order confirm korbo?",
+          "chip": "Standard"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Size L available ache, order confirm korbo?",
+        "done_by_label": "Standard",
+        "done_label": "Standard",
+        "auto_close_reason": "Customer changed mind",
+        "closed_label": "Standard"
+      },
+      {
+        "id": 1021,
+        "title": "Points top-up approved",
+        "detail": "Repeat customer - 6 orders, 5 delivered.",
+        "status": "Delivered",
+        "priority": "Urgent",
+        "priority_label": "Urgent",
+        "source": "Manual",
+        "source_label": "Facebook Page",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "General",
+        "rule_name": "Low stock alert",
+        "note_required": true,
+        "assignee_id": 1024,
+        "assignee_label": "General",
+        "created_label": "2026-12-14T13:39:00+06:00",
+        "due": {
+          "text": "Please call before delivery.",
+          "chip": "General"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Please call before delivery.",
+        "done_by_label": "General",
+        "done_label": "General",
+        "auto_close_reason": "Price issue",
+        "closed_label": "General"
+      },
+      {
+        "id": 1028,
+        "title": "Missed call",
+        "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "status": "Delivered",
+        "priority": "High",
+        "priority_label": "High",
+        "source": "Facebook",
+        "source_label": "ruposhi-fashion.example.com",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Sample",
+        "rule_name": "Pending order follow-up",
+        "note_required": false,
+        "assignee_id": 1031,
+        "assignee_label": "Sample",
+        "created_label": "2026-12-13T14:52:00+06:00",
+        "due": {
+          "text": "Repeat customer, handle with care.",
+          "chip": "Sample"
+        },
+        "is_overdue": false,
+        "escalated": false,
+        "done_note": "Repeat customer, handle with care.",
+        "done_by_label": "Sample",
+        "done_label": "Sample",
+        "auto_close_reason": "Customer did not answer",
+        "closed_label": "Sample"
+      },
+      {
+        "id": 1035,
+        "title": "Courier payment received",
+        "detail": "Customer asked for delivery after 4 PM.",
+        "status": "Processing",
+        "priority": "Medium",
+        "priority_label": "Medium",
+        "source": "Website",
+        "source_label": "WhatsApp",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Regular",
+        "rule_name": "No answer retry",
+        "note_required": true,
+        "assignee_id": 1038,
+        "assignee_label": "Regular",
+        "created_label": "2026-12-12T15:05:00+06:00",
+        "due": {
+          "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "chip": "Regular"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "done_by_label": "Regular",
+        "done_label": "Regular",
+        "auto_close_reason": "Wrong address",
+        "closed_label": "Regular"
+      },
+      {
+        "id": 1042,
+        "title": "New order received",
+        "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "status": "Shipped",
+        "priority": "Low",
+        "priority_label": "Low",
+        "source": "POS",
+        "source_label": "Facebook Page",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Standard",
+        "rule_name": "Return check",
+        "note_required": true,
+        "assignee_id": 1045,
+        "assignee_label": "Standard",
+        "created_label": "2026-12-11T16:18:00+06:00",
+        "due": {
+          "text": "Customer confirmed on call, deliver after 4 PM.",
+          "chip": "Standard"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Customer confirmed on call, deliver after 4 PM.",
+        "done_by_label": "Standard",
+        "done_label": "Standard",
+        "auto_close_reason": "Customer changed mind",
+        "closed_label": "Standard"
+      },
+      {
+        "id": 1049,
+        "title": "Delivery update",
+        "detail": "Repeat customer - 6 orders, 5 delivered.",
+        "status": "Pending",
+        "priority": "Urgent",
+        "priority_label": "Urgent",
+        "source": "Messenger",
+        "source_label": "ruposhi-fashion.example.com",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "General",
+        "rule_name": "Low stock alert",
+        "note_required": true,
+        "assignee_id": 1052,
+        "assignee_label": "General",
+        "created_label": "2026-12-10T17:31:00+06:00",
+        "due": {
+          "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "chip": "General"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "done_by_label": "General",
+        "done_label": "General",
+        "auto_close_reason": "Price issue",
+        "closed_label": "General"
+      },
+      {
+        "id": 1056,
+        "title": "Low stock alert",
+        "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "status": "Delivered",
+        "priority": "High",
+        "priority_label": "High",
+        "source": "Facebook",
+        "source_label": "WhatsApp",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Sample",
+        "rule_name": "Pending order follow-up",
+        "note_required": true,
+        "assignee_id": 1059,
+        "assignee_label": "Sample",
+        "created_label": "2026-12-09T18:44:00+06:00",
+        "due": {
+          "text": "Size L available ache, order confirm korbo?",
+          "chip": "Sample"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Size L available ache, order confirm korbo?",
+        "done_by_label": "Sample",
+        "done_label": "Sample",
+        "auto_close_reason": "Customer did not answer",
+        "closed_label": "Sample"
+      },
+      {
+        "id": 1063,
+        "title": "Points top-up approved",
+        "detail": "Customer asked for delivery after 4 PM.",
+        "status": "Returned",
+        "priority": "Medium",
+        "priority_label": "Medium",
+        "source": "Website",
+        "source_label": "Facebook Page",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Regular",
+        "rule_name": "No answer retry",
+        "note_required": false,
+        "assignee_id": 1066,
+        "assignee_label": "Regular",
+        "created_label": "2026-12-08T19:57:00+06:00",
+        "due": {
+          "text": "Please call before delivery.",
+          "chip": "Regular"
+        },
+        "is_overdue": false,
+        "escalated": false,
+        "done_note": "Please call before delivery.",
+        "done_by_label": "Regular",
+        "done_label": "Regular",
+        "auto_close_reason": "Wrong address",
+        "closed_label": "Regular"
+      },
+      {
+        "id": 1070,
+        "title": "Missed call",
+        "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "status": "Cancelled",
+        "priority": "Low",
+        "priority_label": "Low",
+        "source": "WhatsApp",
+        "source_label": "ruposhi-fashion.example.com",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "Standard",
+        "rule_name": "Return check",
+        "note_required": true,
+        "assignee_id": 1073,
+        "assignee_label": "Standard",
+        "created_label": "2026-12-07T10:10:00+06:00",
+        "due": {
+          "text": "Repeat customer, handle with care.",
+          "chip": "Standard"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "Repeat customer, handle with care.",
+        "done_by_label": "Standard",
+        "done_label": "Standard",
+        "auto_close_reason": "Customer changed mind",
+        "closed_label": "Standard"
+      },
+      {
+        "id": 1077,
+        "title": "Courier payment received",
+        "detail": "Repeat customer - 6 orders, 5 delivered.",
+        "status": "Delivered",
+        "priority": "Urgent",
+        "priority_label": "Urgent",
+        "source": "Manual",
+        "source_label": "WhatsApp",
+        "link": "https://example.com/sample",
+        "link_label": "https://example.com/sample",
+        "rule_num": "General",
+        "rule_name": "Low stock alert",
+        "note_required": true,
+        "assignee_id": 1080,
+        "assignee_label": "General",
+        "created_label": "2026-12-06T11:23:00+06:00",
+        "due": {
+          "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "chip": "General"
+        },
+        "is_overdue": true,
+        "escalated": true,
+        "done_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "done_by_label": "General",
+        "done_label": "General",
+        "auto_close_reason": "Price issue",
+        "closed_label": "General"
+      }
+    ],
+    "staff": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "role": "admin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "role": "manager"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "role": "staff"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "role": "accountant"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "role": "admin"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "role": "manager"
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "role": "staff"
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "role": "accountant"
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "role": "admin"
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "role": "manager"
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "role": "staff"
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "role": "accountant"
+      }
+    ],
+    "sources": "Facebook"
+  },
+  "WorkInbox/Settings": {
+    "groups": [
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "orders",
+        "label": "New order received",
+        "count": 6
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "delivery",
+        "label": "Delivery update",
+        "count": 17
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "finance",
+        "label": "Low stock alert",
+        "count": 28
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "messages",
+        "label": "Points top-up approved",
+        "count": 39
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "orders",
+        "label": "Missed call",
+        "count": 50
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "delivery",
+        "label": "Courier payment received",
+        "count": 61
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "finance",
+        "label": "New order received",
+        "count": 72
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "messages",
+        "label": "Delivery update",
+        "count": 83
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "orders",
+        "label": "Low stock alert",
+        "count": 94
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "delivery",
+        "label": "Points top-up approved",
+        "count": 105
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "finance",
+        "label": "Missed call",
+        "count": 116
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "messages",
+        "label": "Courier payment received",
+        "count": 127
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "orders",
+        "label": "New order received",
+        "count": 138
+      },
+      {
+        "rules": [
+          {
+            "key": "orders",
+            "enabled": true,
+            "value": 850,
+            "unit": "Sample",
+            "priority": "High",
+            "push": "Sample",
+            "assign": "Sample",
+            "assign_user": "Sample",
+            "num": "Sample",
+            "name": "Rahim Uddin",
+            "desc": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+            "immediate": "Sample"
+          },
+          {
+            "key": "delivery",
+            "enabled": true,
+            "value": 1220,
+            "unit": "Regular",
+            "priority": "Medium",
+            "push": "Regular",
+            "assign": "Regular",
+            "assign_user": "Regular",
+            "num": "Regular",
+            "name": "Fatema Begum",
+            "desc": "Customer asked for delivery after 4 PM.",
+            "immediate": "Regular"
+          },
+          {
+            "key": "finance",
+            "enabled": true,
+            "value": 1590,
+            "unit": "Standard",
+            "priority": "Low",
+            "push": "Standard",
+            "assign": "Standard",
+            "assign_user": "Standard",
+            "num": "Standard",
+            "name": "Karim Hossain",
+            "desc": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+            "immediate": "Standard"
+          }
+        ],
+        "key": "delivery",
+        "label": "Delivery update",
+        "count": 149
+      }
+    ],
+    "toggles": {
+      "notify_new": true,
+      "notify_overdue": true,
+      "auto_close": true,
+      "my_work_enabled": true
+    },
+    "staff": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin",
+        "role": "admin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum",
+        "role": "manager"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain",
+        "role": "staff"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter",
+        "role": "accountant"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan",
+        "role": "admin"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana",
+        "role": "manager"
+      },
+      {
+        "id": 1042,
+        "name": "Arif Chowdhury",
+        "role": "staff"
+      },
+      {
+        "id": 1049,
+        "name": "Mim Akter",
+        "role": "accountant"
+      },
+      {
+        "id": 1056,
+        "name": "Sakib Rahman",
+        "role": "admin"
+      },
+      {
+        "id": 1063,
+        "name": "Rupa Das",
+        "role": "manager"
+      },
+      {
+        "id": 1070,
+        "name": "Imran Hossain",
+        "role": "staff"
+      },
+      {
+        "id": 1077,
+        "name": "Jannat Ferdous",
+        "role": "accountant"
+      }
+    ],
+    "priorities": "Sample",
+    "assignees": "Sample"
+  }
+}

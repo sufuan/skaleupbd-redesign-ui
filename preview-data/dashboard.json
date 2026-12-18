@@ -1,0 +1,1063 @@
+{
+  "Dashboard": {
+    "billing": {
+      "balance": 1240,
+      "blocked": false,
+      "low": false,
+      "ending_soon": false,
+      "cycle_end": "14 Jan 2027",
+      "wallet_expires_at": "2026-12-17T10:00:00+06:00"
+    },
+    "my": {
+      "from": "2026-12-01",
+      "to": "2026-12-17",
+      "days": 17,
+      "range_label": "This month",
+      "range_short": "This month",
+      "prev_from": "2026-11-14",
+      "prev_to": "2026-11-30",
+      "prev_label": "Last month",
+      "day": "2026-12-17",
+      "is_today": true,
+      "day_label": "Today",
+      "day_short": "Thu 17 Dec",
+      "prev_short": "Last month",
+      "prev_iso": "2026-12-16",
+      "until_hour": 15,
+      "basis": "approved",
+      "kpis": {
+        "orders": {
+          "value": 812,
+          "prev": 734,
+          "pct": 10.6
+        },
+        "revenue": {
+          "value": 486250,
+          "prev": 438900,
+          "pct": 10.8
+        },
+        "profit": {
+          "value": 128400,
+          "prev": 119200,
+          "pct": 7.7
+        }
+      },
+      "pending_web": 23,
+      "revenue_all_time": 2846500,
+      "web_series": [
+        {
+          "date": "4 Dec",
+          "web": 31,
+          "inc": 6
+        },
+        {
+          "date": "5 Dec",
+          "web": 28,
+          "inc": 4
+        },
+        {
+          "date": "6 Dec",
+          "web": 35,
+          "inc": 7
+        },
+        {
+          "date": "7 Dec",
+          "web": 42,
+          "inc": 8
+        },
+        {
+          "date": "8 Dec",
+          "web": 38,
+          "inc": 5
+        },
+        {
+          "date": "9 Dec",
+          "web": 24,
+          "inc": 3
+        },
+        {
+          "date": "10 Dec",
+          "web": 27,
+          "inc": 5
+        },
+        {
+          "date": "11 Dec",
+          "web": 40,
+          "inc": 7
+        },
+        {
+          "date": "12 Dec",
+          "web": 44,
+          "inc": 9
+        },
+        {
+          "date": "13 Dec",
+          "web": 39,
+          "inc": 6
+        },
+        {
+          "date": "14 Dec",
+          "web": 46,
+          "inc": 8
+        },
+        {
+          "date": "15 Dec",
+          "web": 41,
+          "inc": 7
+        },
+        {
+          "date": "16 Dec",
+          "web": 29,
+          "inc": 4
+        },
+        {
+          "date": "17 Dec",
+          "web": 48,
+          "inc": 9
+        }
+      ],
+      "sources": [
+        {
+          "label": "Facebook",
+          "count": 412,
+          "value": 248600
+        },
+        {
+          "label": "Website",
+          "count": 218,
+          "value": 131400
+        },
+        {
+          "label": "WhatsApp",
+          "count": 86,
+          "value": 51200
+        },
+        {
+          "label": "Manual",
+          "count": 58,
+          "value": 34800
+        },
+        {
+          "label": "POS",
+          "count": 38,
+          "value": 20250
+        }
+      ],
+      "channels": [
+        {
+          "label": "Facebook Page",
+          "count": 356,
+          "value": 214800
+        },
+        {
+          "label": "Storefront",
+          "count": 142,
+          "value": 85600
+        },
+        {
+          "label": "WooCommerce",
+          "count": 132,
+          "value": 79400
+        },
+        {
+          "label": "Messenger",
+          "count": 86,
+          "value": 51200
+        },
+        {
+          "label": "Phone call",
+          "count": 58,
+          "value": 34800
+        },
+        {
+          "label": "Shop counter",
+          "count": 38,
+          "value": 20250
+        }
+      ],
+      "counts30": [
+        {
+          "date": "18 Nov",
+          "created": 38,
+          "sent": 31
+        },
+        {
+          "date": "19 Nov",
+          "created": 34,
+          "sent": 26
+        },
+        {
+          "date": "20 Nov",
+          "created": 41,
+          "sent": 32
+        },
+        {
+          "date": "21 Nov",
+          "created": 47,
+          "sent": 37
+        },
+        {
+          "date": "22 Nov",
+          "created": 43,
+          "sent": 36
+        },
+        {
+          "date": "23 Nov",
+          "created": 29,
+          "sent": 21
+        },
+        {
+          "date": "24 Nov",
+          "created": 33,
+          "sent": 24
+        },
+        {
+          "date": "25 Nov",
+          "created": 46,
+          "sent": 36
+        },
+        {
+          "date": "26 Nov",
+          "created": 51,
+          "sent": 44
+        },
+        {
+          "date": "27 Nov",
+          "created": 45,
+          "sent": 37
+        },
+        {
+          "date": "28 Nov",
+          "created": 53,
+          "sent": 44
+        },
+        {
+          "date": "29 Nov",
+          "created": 48,
+          "sent": 38
+        },
+        {
+          "date": "30 Nov",
+          "created": 35,
+          "sent": 28
+        },
+        {
+          "date": "1 Dec",
+          "created": 55,
+          "sent": 47
+        },
+        {
+          "date": "2 Dec",
+          "created": 49,
+          "sent": 40
+        },
+        {
+          "date": "3 Dec",
+          "created": 42,
+          "sent": 32
+        },
+        {
+          "date": "4 Dec",
+          "created": 58,
+          "sent": 51
+        },
+        {
+          "date": "5 Dec",
+          "created": 52,
+          "sent": 44
+        },
+        {
+          "date": "6 Dec",
+          "created": 46,
+          "sent": 37
+        },
+        {
+          "date": "7 Dec",
+          "created": 61,
+          "sent": 51
+        },
+        {
+          "date": "8 Dec",
+          "created": 54,
+          "sent": 47
+        },
+        {
+          "date": "9 Dec",
+          "created": 39,
+          "sent": 31
+        },
+        {
+          "date": "10 Dec",
+          "created": 44,
+          "sent": 35
+        },
+        {
+          "date": "11 Dec",
+          "created": 57,
+          "sent": 47
+        },
+        {
+          "date": "12 Dec",
+          "created": 63,
+          "sent": 56
+        },
+        {
+          "date": "13 Dec",
+          "created": 58,
+          "sent": 50
+        },
+        {
+          "date": "14 Dec",
+          "created": 66,
+          "sent": 57
+        },
+        {
+          "date": "15 Dec",
+          "created": 60,
+          "sent": 50
+        },
+        {
+          "date": "16 Dec",
+          "created": 48,
+          "sent": 41
+        },
+        {
+          "date": "17 Dec",
+          "created": 69,
+          "sent": 61
+        }
+      ],
+      "hourly_day": {
+        "web": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          5,
+          7,
+          9,
+          10,
+          8,
+          7,
+          8,
+          9,
+          11,
+          12,
+          10,
+          9,
+          11,
+          8,
+          5,
+          3
+        ],
+        "inc": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "combined": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          4,
+          6,
+          8,
+          11,
+          12,
+          9,
+          8,
+          9,
+          11,
+          13,
+          14,
+          12,
+          11,
+          13,
+          9,
+          6,
+          4
+        ]
+      },
+      "hourly_prev": {
+        "web": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          4,
+          6,
+          8,
+          8,
+          7,
+          6,
+          7,
+          8,
+          9,
+          10,
+          8,
+          8,
+          9,
+          7,
+          4,
+          3
+        ],
+        "inc": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "combined": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          4,
+          5,
+          7,
+          9,
+          9,
+          8,
+          7,
+          8,
+          9,
+          11,
+          12,
+          9,
+          9,
+          11,
+          8,
+          5,
+          4
+        ]
+      },
+      "top_products": [
+        {
+          "sku": "SKU-2400",
+          "name": "Cotton Three Piece - Maroon",
+          "return_pct": 4.2,
+          "qty": 142
+        },
+        {
+          "sku": "SKU-2411",
+          "name": "Men's Panjabi - White",
+          "return_pct": 4.9,
+          "qty": 133
+        },
+        {
+          "sku": "SKU-2422",
+          "name": "Women's Kurti - Floral",
+          "return_pct": 5.6,
+          "qty": 124
+        },
+        {
+          "sku": "SKU-2433",
+          "name": "Denim Pant - Slim Fit",
+          "return_pct": 6.3,
+          "qty": 115
+        },
+        {
+          "sku": "SKU-2444",
+          "name": "Saree - Jamdani Style",
+          "return_pct": 7.0,
+          "qty": 106
+        },
+        {
+          "sku": "SKU-2455",
+          "name": "Kids T-Shirt Pack of 3",
+          "return_pct": 7.7,
+          "qty": 97
+        },
+        {
+          "sku": "SKU-2466",
+          "name": "Hoodie - Winter Edition",
+          "return_pct": 8.4,
+          "qty": 88
+        },
+        {
+          "sku": "SKU-2477",
+          "name": "Leather Sandal",
+          "return_pct": 9.1,
+          "qty": 79
+        },
+        {
+          "sku": "SKU-2488",
+          "name": "Premium Polo Shirt",
+          "return_pct": 9.8,
+          "qty": 70
+        },
+        {
+          "sku": "SKU-2499",
+          "name": "Abaya - Black",
+          "return_pct": 10.5,
+          "qty": 61
+        },
+        {
+          "sku": "SKU-2510",
+          "name": "Linen Shirt - Sky Blue",
+          "return_pct": 11.2,
+          "qty": 52
+        },
+        {
+          "sku": "SKU-2521",
+          "name": "Georgette Hijab",
+          "return_pct": 11.9,
+          "qty": 43
+        }
+      ]
+    },
+    "history": {
+      "orders": 6240,
+      "booked_value": 3712400,
+      "delivered": 4986,
+      "revenue": 2846500,
+      "returned": 412,
+      "cancelled": 538
+    },
+    "ov": {
+      "received": 812,
+      "approved": 684,
+      "processing": 142,
+      "shipped": 118,
+      "delivered": 424,
+      "cancelled": 71,
+      "cancelled_pct": 8.7,
+      "returned": 58,
+      "incomplete": 24,
+      "web": 630,
+      "revenue": 486250,
+      "revenue_prev": 438900,
+      "revenue_pct": 10.8,
+      "profit": 128400,
+      "ad_spend": 36400,
+      "courier_cost": 52100,
+      "pending_cod": 98400,
+      "sent": 600
+    },
+    "dc": {
+      "confidence": 86,
+      "live_rules": 14,
+      "breaching": 2,
+      "open_tasks": 18,
+      "critical_open": 3,
+      "verdict": "some"
+    },
+    "ops": {
+      "stuck": [
+        {
+          "label": "Pending over 24 hours",
+          "count": 23,
+          "rules": [
+            "pending_old"
+          ],
+          "assignee": null
+        },
+        {
+          "label": "No answer - call again",
+          "count": 17,
+          "rules": [
+            "no_answer"
+          ],
+          "assignee": null
+        },
+        {
+          "label": "Ready but not sent",
+          "count": 12,
+          "rules": [
+            "not_sent"
+          ],
+          "assignee": null
+        },
+        {
+          "label": "Return pending",
+          "count": 9,
+          "rules": [
+            "return_pending"
+          ],
+          "assignee": null
+        },
+        {
+          "label": "Address unclear",
+          "count": 6,
+          "rules": [
+            "bad_address"
+          ],
+          "assignee": null
+        },
+        {
+          "label": "Advance not collected",
+          "count": 4,
+          "rules": [
+            "advance_due"
+          ],
+          "assignee": null
+        }
+      ],
+      "not_sent_total": 12,
+      "courier_rows": [
+        {
+          "invoice": "INV-26000",
+          "name": "Pathao",
+          "courier": "Pathao",
+          "status": "Pending"
+        },
+        {
+          "invoice": "INV-26017",
+          "name": "Steadfast",
+          "courier": "Steadfast",
+          "status": "Processing"
+        },
+        {
+          "invoice": "INV-26034",
+          "name": "Paperfly",
+          "courier": "Paperfly",
+          "status": "Shipped"
+        },
+        {
+          "invoice": "INV-26051",
+          "name": "Carrybee",
+          "courier": "Carrybee",
+          "status": "Delivered"
+        },
+        {
+          "invoice": "INV-26068",
+          "name": "Pathao",
+          "courier": "Pathao",
+          "status": "Delivered"
+        },
+        {
+          "invoice": "INV-26085",
+          "name": "Steadfast",
+          "courier": "Steadfast",
+          "status": "Processing"
+        },
+        {
+          "invoice": "INV-26102",
+          "name": "Paperfly",
+          "courier": "Paperfly",
+          "status": "Shipped"
+        },
+        {
+          "invoice": "INV-26119",
+          "name": "Carrybee",
+          "courier": "Carrybee",
+          "status": "Pending"
+        },
+        {
+          "invoice": "INV-26136",
+          "name": "Pathao",
+          "courier": "Pathao",
+          "status": "Delivered"
+        },
+        {
+          "invoice": "INV-26153",
+          "name": "Steadfast",
+          "courier": "Steadfast",
+          "status": "Returned"
+        },
+        {
+          "invoice": "INV-26170",
+          "name": "Paperfly",
+          "courier": "Paperfly",
+          "status": "Cancelled"
+        },
+        {
+          "invoice": "INV-26187",
+          "name": "Carrybee",
+          "courier": "Carrybee",
+          "status": "Delivered"
+        }
+      ],
+      "couriers": [
+        "Pathao",
+        "Steadfast",
+        "Paperfly"
+      ]
+    },
+    "prod": {
+      "top": [
+        {
+          "name": "Cotton Three Piece - Maroon",
+          "qty": 142
+        },
+        {
+          "name": "Men's Panjabi - White",
+          "qty": 133
+        },
+        {
+          "name": "Women's Kurti - Floral",
+          "qty": 124
+        },
+        {
+          "name": "Denim Pant - Slim Fit",
+          "qty": 115
+        },
+        {
+          "name": "Saree - Jamdani Style",
+          "qty": 106
+        },
+        {
+          "name": "Kids T-Shirt Pack of 3",
+          "qty": 97
+        },
+        {
+          "name": "Hoodie - Winter Edition",
+          "qty": 88
+        },
+        {
+          "name": "Leather Sandal",
+          "qty": 79
+        },
+        {
+          "name": "Premium Polo Shirt",
+          "qty": 70
+        },
+        {
+          "name": "Abaya - Black",
+          "qty": 61
+        },
+        {
+          "name": "Linen Shirt - Sky Blue",
+          "qty": 52
+        },
+        {
+          "name": "Georgette Hijab",
+          "qty": 43
+        }
+      ],
+      "low_rows": [
+        {
+          "name": "Cotton Three Piece - Maroon",
+          "stock": 4,
+          "sold": 186
+        },
+        {
+          "name": "Men's Panjabi - White",
+          "stock": 13,
+          "sold": 3
+        },
+        {
+          "name": "Women's Kurti - Floral",
+          "stock": 22,
+          "sold": 1240
+        },
+        {
+          "name": "Denim Pant - Slim Fit",
+          "stock": 31,
+          "sold": 960
+        },
+        {
+          "name": "Saree - Jamdani Style",
+          "stock": 40,
+          "sold": 58
+        },
+        {
+          "name": "Kids T-Shirt Pack of 3",
+          "stock": 49,
+          "sold": 186
+        },
+        {
+          "name": "Hoodie - Winter Edition",
+          "stock": 58,
+          "sold": 3
+        },
+        {
+          "name": "Leather Sandal",
+          "stock": 67,
+          "sold": 1240
+        },
+        {
+          "name": "Premium Polo Shirt",
+          "stock": 76,
+          "sold": 960
+        },
+        {
+          "name": "Abaya - Black",
+          "stock": 85,
+          "sold": 58
+        },
+        {
+          "name": "Linen Shirt - Sky Blue",
+          "stock": 94,
+          "sold": 186
+        },
+        {
+          "name": "Georgette Hijab",
+          "stock": 103,
+          "sold": 3
+        }
+      ],
+      "low_total_stock": 86,
+      "low_count": 9,
+      "total_sold": 9842
+    },
+    "mkt": {
+      "profit_days": [
+        {
+          "label": "4 Dec",
+          "profit": 6420
+        },
+        {
+          "label": "5 Dec",
+          "profit": 7180
+        },
+        {
+          "label": "6 Dec",
+          "profit": 5940
+        },
+        {
+          "label": "7 Dec",
+          "profit": 8210
+        },
+        {
+          "label": "8 Dec",
+          "profit": 7640
+        },
+        {
+          "label": "9 Dec",
+          "profit": 4230
+        },
+        {
+          "label": "10 Dec",
+          "profit": 5110
+        },
+        {
+          "label": "11 Dec",
+          "profit": 8930
+        },
+        {
+          "label": "12 Dec",
+          "profit": 9420
+        },
+        {
+          "label": "13 Dec",
+          "profit": 7860
+        },
+        {
+          "label": "14 Dec",
+          "profit": 10240
+        },
+        {
+          "label": "15 Dec",
+          "profit": 9110
+        },
+        {
+          "label": "16 Dec",
+          "profit": 6380
+        },
+        {
+          "label": "17 Dec",
+          "profit": 11460
+        }
+      ],
+      "ad_spend": 36400,
+      "ad_revenue": 248600,
+      "heatmap_hours": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        1,
+        3,
+        5,
+        8,
+        11,
+        14,
+        16,
+        12,
+        10,
+        11,
+        13,
+        17,
+        19,
+        15,
+        13,
+        16,
+        12,
+        7,
+        4
+      ],
+      "heatmap_weekday": "Thursday"
+    },
+    "team": {
+      "agents": [
+        {
+          "rank": 1,
+          "name": "Rahim Uddin",
+          "processed": 214,
+          "processing_pct": 92.4,
+          "revenue": 128400
+        },
+        {
+          "rank": 2,
+          "name": "Fatema Begum",
+          "processed": 192,
+          "processing_pct": 90.3,
+          "revenue": 113800
+        },
+        {
+          "rank": 3,
+          "name": "Karim Hossain",
+          "processed": 170,
+          "processing_pct": 88.2,
+          "revenue": 99200
+        },
+        {
+          "rank": 4,
+          "name": "Nasrin Akter",
+          "processed": 148,
+          "processing_pct": 86.1,
+          "revenue": 84600
+        },
+        {
+          "rank": 5,
+          "name": "Tanvir Hasan",
+          "processed": 126,
+          "processing_pct": 84.0,
+          "revenue": 70000
+        },
+        {
+          "rank": 6,
+          "name": "Sharmin Sultana",
+          "processed": 104,
+          "processing_pct": 81.9,
+          "revenue": 55400
+        }
+      ],
+      "customers": {
+        "total": 4218,
+        "repeat": 1184,
+        "one": 2762,
+        "none": 272,
+        "repeat_rate": 28.1,
+        "district_label": "Dhaka",
+        "district_count": 1642
+      }
+    },
+    "act": {
+      "feed": [
+        {
+          "text": "Customer confirmed on call, deliver after 4 PM.",
+          "invoice": "INV-26000",
+          "when": "12 minutes ago"
+        },
+        {
+          "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "invoice": "INV-26017",
+          "when": "1 hour ago"
+        },
+        {
+          "text": "Size L available ache, order confirm korbo?",
+          "invoice": "INV-26034",
+          "when": "3 hours ago"
+        },
+        {
+          "text": "Please call before delivery.",
+          "invoice": "INV-26051",
+          "when": "Yesterday"
+        },
+        {
+          "text": "Repeat customer, handle with care.",
+          "invoice": "INV-26068",
+          "when": "2 days ago"
+        },
+        {
+          "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "invoice": "INV-26085",
+          "when": "12 minutes ago"
+        },
+        {
+          "text": "Customer confirmed on call, deliver after 4 PM.",
+          "invoice": "INV-26102",
+          "when": "1 hour ago"
+        },
+        {
+          "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "invoice": "INV-26119",
+          "when": "3 hours ago"
+        },
+        {
+          "text": "Size L available ache, order confirm korbo?",
+          "invoice": "INV-26136",
+          "when": "Yesterday"
+        },
+        {
+          "text": "Please call before delivery.",
+          "invoice": "INV-26153",
+          "when": "2 days ago"
+        },
+        {
+          "text": "Repeat customer, handle with care.",
+          "invoice": "INV-26170",
+          "when": "12 minutes ago"
+        },
+        {
+          "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "invoice": "INV-26187",
+          "when": "1 hour ago"
+        }
+      ],
+      "web_day": 48,
+      "inc_day": 9,
+      "created_day": 69,
+      "sent_day": 54
+    }
+  }
+}

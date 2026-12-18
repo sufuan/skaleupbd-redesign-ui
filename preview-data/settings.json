@@ -1,0 +1,2848 @@
+{
+  "Settings/Index": {
+    "home": {
+      "checks": [
+        {
+          "label": "New order received",
+          "done": true
+        },
+        {
+          "label": "Delivery update",
+          "done": true
+        },
+        {
+          "label": "Low stock alert",
+          "done": true
+        },
+        {
+          "label": "Points top-up approved",
+          "done": true
+        },
+        {
+          "label": "Missed call",
+          "done": false
+        },
+        {
+          "label": "Courier payment received",
+          "done": true
+        },
+        {
+          "label": "New order received",
+          "done": true
+        },
+        {
+          "label": "Delivery update",
+          "done": true
+        },
+        {
+          "label": "Low stock alert",
+          "done": true
+        },
+        {
+          "label": "Points top-up approved",
+          "done": false
+        },
+        {
+          "label": "Missed call",
+          "done": true
+        },
+        {
+          "label": "Courier payment received",
+          "done": true
+        }
+      ],
+      "cards": [
+        {
+          "label": "New order received",
+          "value": {
+            "auto": true,
+            "draft": "Sample",
+            "off": "Sample"
+          },
+          "pill": "Sample"
+        },
+        {
+          "label": "Delivery update",
+          "value": {
+            "auto": true,
+            "draft": "Regular",
+            "off": "Regular"
+          },
+          "pill": "Regular"
+        },
+        {
+          "label": "Low stock alert",
+          "value": {
+            "auto": true,
+            "draft": "Standard",
+            "off": "Standard"
+          },
+          "pill": "Standard"
+        },
+        {
+          "label": "Points top-up approved",
+          "value": {
+            "auto": true,
+            "draft": "General",
+            "off": "General"
+          },
+          "pill": "General"
+        },
+        {
+          "label": "Missed call",
+          "value": {
+            "auto": false,
+            "draft": "Sample",
+            "off": "Sample"
+          },
+          "pill": "Sample"
+        },
+        {
+          "label": "Courier payment received",
+          "value": {
+            "auto": true,
+            "draft": "Regular",
+            "off": "Regular"
+          },
+          "pill": "Regular"
+        },
+        {
+          "label": "New order received",
+          "value": {
+            "auto": true,
+            "draft": "Standard",
+            "off": "Standard"
+          },
+          "pill": "Standard"
+        },
+        {
+          "label": "Delivery update",
+          "value": {
+            "auto": true,
+            "draft": "General",
+            "off": "General"
+          },
+          "pill": "General"
+        },
+        {
+          "label": "Low stock alert",
+          "value": {
+            "auto": true,
+            "draft": "Sample",
+            "off": "Sample"
+          },
+          "pill": "Sample"
+        },
+        {
+          "label": "Points top-up approved",
+          "value": {
+            "auto": false,
+            "draft": "Regular",
+            "off": "Regular"
+          },
+          "pill": "Regular"
+        },
+        {
+          "label": "Missed call",
+          "value": {
+            "auto": true,
+            "draft": "Standard",
+            "off": "Standard"
+          },
+          "pill": "Standard"
+        },
+        {
+          "label": "Courier payment received",
+          "value": {
+            "auto": true,
+            "draft": "General",
+            "off": "General"
+          },
+          "pill": "General"
+        },
+        {
+          "label": "New order received",
+          "value": {
+            "auto": true,
+            "draft": "Sample",
+            "off": "Sample"
+          },
+          "pill": "Sample"
+        },
+        {
+          "label": "Delivery update",
+          "value": {
+            "auto": true,
+            "draft": "Regular",
+            "off": "Regular"
+          },
+          "pill": "Regular"
+        }
+      ]
+    },
+    "hasShop": true,
+    "integration": {
+      "endpoint": 1240,
+      "api_key": {
+        "last4": "4821",
+        "label": "New order received",
+        "last_used_at": "2026-12-17T10:00:00+06:00"
+      }
+    },
+    "woo": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "pixel": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "group": "home",
+    "couriers": {
+      "methods": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ],
+      "rules": [
+        {
+          "id": 1000,
+          "scope": "Sample",
+          "product_id": 1003,
+          "category": "Women's Fashion",
+          "district": "Dhaka",
+          "area": "Mirpur 10",
+          "method_id": 1003,
+          "method_label": "bKash",
+          "priority": "High"
+        },
+        {
+          "id": 1007,
+          "scope": "Regular",
+          "product_id": 1010,
+          "category": "Men's Fashion",
+          "district": "Chattogram",
+          "area": "Uttara Sector 7",
+          "method_id": 1010,
+          "method_label": "Nagad",
+          "priority": "Medium"
+        },
+        {
+          "id": 1014,
+          "scope": "Standard",
+          "product_id": 1017,
+          "category": "Kids",
+          "district": "Khulna",
+          "area": "Dhanmondi 27",
+          "method_id": 1017,
+          "method_label": "Cash on Delivery",
+          "priority": "Low"
+        },
+        {
+          "id": 1021,
+          "scope": "General",
+          "product_id": 1024,
+          "category": "Footwear",
+          "district": "Rajshahi",
+          "area": "Mohammadpur",
+          "method_id": 1024,
+          "method_label": "Bank Transfer",
+          "priority": "Urgent"
+        },
+        {
+          "id": 1028,
+          "scope": "Sample",
+          "product_id": 1031,
+          "category": "Accessories",
+          "district": "Sylhet",
+          "area": "Badda",
+          "method_id": 1031,
+          "method_label": "bKash",
+          "priority": "High"
+        },
+        {
+          "id": 1035,
+          "scope": "Regular",
+          "product_id": 1038,
+          "category": "Women's Fashion",
+          "district": "Barishal",
+          "area": "Agrabad",
+          "method_id": 1038,
+          "method_label": "Nagad",
+          "priority": "Medium"
+        },
+        {
+          "id": 1042,
+          "scope": "Standard",
+          "product_id": 1045,
+          "category": "Men's Fashion",
+          "district": "Rangpur",
+          "area": "Sonadanga",
+          "method_id": 1045,
+          "method_label": "Cash on Delivery",
+          "priority": "Low"
+        },
+        {
+          "id": 1049,
+          "scope": "General",
+          "product_id": 1052,
+          "category": "Kids",
+          "district": "Cumilla",
+          "area": "Shaheb Bazar",
+          "method_id": 1052,
+          "method_label": "Bank Transfer",
+          "priority": "Urgent"
+        },
+        {
+          "id": 1056,
+          "scope": "Sample",
+          "product_id": 1059,
+          "category": "Footwear",
+          "district": "Narayanganj",
+          "area": "Zindabazar",
+          "method_id": 1059,
+          "method_label": "bKash",
+          "priority": "High"
+        },
+        {
+          "id": 1063,
+          "scope": "Regular",
+          "product_id": 1066,
+          "category": "Accessories",
+          "district": "Gazipur",
+          "area": "Nathullabad",
+          "method_id": 1066,
+          "method_label": "Nagad",
+          "priority": "Medium"
+        },
+        {
+          "id": 1070,
+          "scope": "Standard",
+          "product_id": 1073,
+          "category": "Women's Fashion",
+          "district": "Mymensingh",
+          "area": "Dhap",
+          "method_id": 1073,
+          "method_label": "Cash on Delivery",
+          "priority": "Low"
+        },
+        {
+          "id": 1077,
+          "scope": "General",
+          "product_id": 1080,
+          "category": "Men's Fashion",
+          "district": "Bogura",
+          "area": "Kandirpar",
+          "method_id": 1080,
+          "method_label": "Bank Transfer",
+          "priority": "Urgent"
+        }
+      ],
+      "products": [
+        {
+          "id": 1000,
+          "name": "Pathao",
+          "sku": "SKU-2400"
+        },
+        {
+          "id": 1007,
+          "name": "Steadfast",
+          "sku": "SKU-2411"
+        },
+        {
+          "id": 1014,
+          "name": "Paperfly",
+          "sku": "SKU-2422"
+        },
+        {
+          "id": 1021,
+          "name": "Carrybee",
+          "sku": "SKU-2433"
+        },
+        {
+          "id": 1028,
+          "name": "Pathao",
+          "sku": "SKU-2444"
+        },
+        {
+          "id": 1035,
+          "name": "Steadfast",
+          "sku": "SKU-2455"
+        },
+        {
+          "id": 1042,
+          "name": "Paperfly",
+          "sku": "SKU-2466"
+        },
+        {
+          "id": 1049,
+          "name": "Carrybee",
+          "sku": "SKU-2477"
+        },
+        {
+          "id": 1056,
+          "name": "Pathao",
+          "sku": "SKU-2488"
+        },
+        {
+          "id": 1063,
+          "name": "Steadfast",
+          "sku": "SKU-2499"
+        },
+        {
+          "id": 1070,
+          "name": "Paperfly",
+          "sku": "SKU-2510"
+        },
+        {
+          "id": 1077,
+          "name": "Carrybee",
+          "sku": "SKU-2521"
+        }
+      ]
+    },
+    "autoApprove": {
+      "enabled": true,
+      "threshold": 6
+    },
+    "orderArchive": {
+      "enabled": true,
+      "days": 6
+    },
+    "ai": {
+      "rules": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin",
+          "trigger_type": "order",
+          "match_text": "Customer confirmed on call, deliver after 4 PM.",
+          "action": "approved",
+          "reply_template": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+          "channel": "facebook",
+          "active": true
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum",
+          "trigger_type": "delivery",
+          "match_text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "action": "updated",
+          "reply_template": "Customer asked for delivery after 4 PM.",
+          "channel": "instagram",
+          "active": true
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain",
+          "trigger_type": "payment",
+          "match_text": "Size L available ache, order confirm korbo?",
+          "action": "called",
+          "reply_template": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+          "channel": "whatsapp",
+          "active": true
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter",
+          "trigger_type": "stock",
+          "match_text": "Please call before delivery.",
+          "action": "sent",
+          "reply_template": "Repeat customer - 6 orders, 5 delivered.",
+          "channel": "facebook",
+          "active": true
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan",
+          "trigger_type": "order",
+          "match_text": "Repeat customer, handle with care.",
+          "action": "approved",
+          "reply_template": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+          "channel": "instagram",
+          "active": false
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana",
+          "trigger_type": "delivery",
+          "match_text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "action": "updated",
+          "reply_template": "Customer asked for delivery after 4 PM.",
+          "channel": "whatsapp",
+          "active": true
+        },
+        {
+          "id": 1042,
+          "name": "Arif Chowdhury",
+          "trigger_type": "payment",
+          "match_text": "Customer confirmed on call, deliver after 4 PM.",
+          "action": "called",
+          "reply_template": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+          "channel": "facebook",
+          "active": true
+        },
+        {
+          "id": 1049,
+          "name": "Mim Akter",
+          "trigger_type": "stock",
+          "match_text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "action": "sent",
+          "reply_template": "Repeat customer - 6 orders, 5 delivered.",
+          "channel": "instagram",
+          "active": true
+        },
+        {
+          "id": 1056,
+          "name": "Sakib Rahman",
+          "trigger_type": "order",
+          "match_text": "Size L available ache, order confirm korbo?",
+          "action": "approved",
+          "reply_template": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+          "channel": "whatsapp",
+          "active": true
+        },
+        {
+          "id": 1063,
+          "name": "Rupa Das",
+          "trigger_type": "delivery",
+          "match_text": "Please call before delivery.",
+          "action": "updated",
+          "reply_template": "Customer asked for delivery after 4 PM.",
+          "channel": "facebook",
+          "active": false
+        },
+        {
+          "id": 1070,
+          "name": "Imran Hossain",
+          "trigger_type": "payment",
+          "match_text": "Repeat customer, handle with care.",
+          "action": "called",
+          "reply_template": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+          "channel": "instagram",
+          "active": true
+        },
+        {
+          "id": 1077,
+          "name": "Jannat Ferdous",
+          "trigger_type": "stock",
+          "match_text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "action": "sent",
+          "reply_template": "Repeat customer - 6 orders, 5 delivered.",
+          "channel": "whatsapp",
+          "active": true
+        }
+      ],
+      "autonomy": {
+        "facebook": "Sample",
+        "whatsapp": "01700000000",
+        "instagram": "Sample",
+        "comment": "Customer confirmed on call, deliver after 4 PM.",
+        "panic": true,
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      "talker": {
+        "enabled": true,
+        "normal_provider": "bKash",
+        "normal_model": "Sample",
+        "complex_provider": "bKash",
+        "complex_model": "Sample",
+        "route_angry": true,
+        "route_long_bargain": true,
+        "gemini_key_set": true,
+        "claude_key_set": true
+      },
+      "talkerEditable": 45,
+      "behavior": {
+        "angry_holding": "Sample",
+        "honorific": "Sample",
+        "daily_llm_cap": "Sample",
+        "debounce_seconds": 45
+      },
+      "working_hours": 6,
+      "negotiation": {
+        "max": 6,
+        "step": 6,
+        "free_delivery_min": 6
+      },
+      "knowledge": [
+        {
+          "id": 1000,
+          "title": "New order received",
+          "body": "Customer confirmed on call, deliver after 4 PM."
+        },
+        {
+          "id": 1007,
+          "title": "Delivery update",
+          "body": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?"
+        },
+        {
+          "id": 1014,
+          "title": "Low stock alert",
+          "body": "Size L available ache, order confirm korbo?"
+        },
+        {
+          "id": 1021,
+          "title": "Points top-up approved",
+          "body": "Please call before delivery."
+        },
+        {
+          "id": 1028,
+          "title": "Missed call",
+          "body": "Repeat customer, handle with care."
+        },
+        {
+          "id": 1035,
+          "title": "Courier payment received",
+          "body": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?"
+        },
+        {
+          "id": 1042,
+          "title": "New order received",
+          "body": "Customer confirmed on call, deliver after 4 PM."
+        },
+        {
+          "id": 1049,
+          "title": "Delivery update",
+          "body": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?"
+        },
+        {
+          "id": 1056,
+          "title": "Low stock alert",
+          "body": "Size L available ache, order confirm korbo?"
+        },
+        {
+          "id": 1063,
+          "title": "Points top-up approved",
+          "body": "Please call before delivery."
+        },
+        {
+          "id": 1070,
+          "title": "Missed call",
+          "body": "Repeat customer, handle with care."
+        },
+        {
+          "id": 1077,
+          "title": "Courier payment received",
+          "body": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?"
+        }
+      ],
+      "training": {
+        "shop_rules": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "tone": "Sample",
+        "language": "bn",
+        "delivery_inside": 60,
+        "delivery_outside": 120,
+        "delivery_time_inside": "Sample",
+        "delivery_time_outside": "Sample",
+        "cod_enabled": true,
+        "advance_amount": 850,
+        "bkash_number": 850,
+        "exchange_rule": "Sample",
+        "return_rule": "Sample",
+        "shop_address": "House 12, Road 3, Mirpur 10, Dhaka",
+        "opening_hours": 6,
+        "suggestions": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ]
+      },
+      "proposals": [
+        {
+          "id": 1000,
+          "title": "New order received",
+          "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+          "status": "Pending",
+          "actionable": true
+        },
+        {
+          "id": 1007,
+          "title": "Delivery update",
+          "detail": "Customer asked for delivery after 4 PM.",
+          "status": "Processing",
+          "actionable": true
+        },
+        {
+          "id": 1014,
+          "title": "Low stock alert",
+          "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+          "status": "Shipped",
+          "actionable": true
+        },
+        {
+          "id": 1021,
+          "title": "Points top-up approved",
+          "detail": "Repeat customer - 6 orders, 5 delivered.",
+          "status": "Delivered",
+          "actionable": true
+        },
+        {
+          "id": 1028,
+          "title": "Missed call",
+          "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+          "status": "Delivered",
+          "actionable": false
+        },
+        {
+          "id": 1035,
+          "title": "Courier payment received",
+          "detail": "Customer asked for delivery after 4 PM.",
+          "status": "Processing",
+          "actionable": true
+        },
+        {
+          "id": 1042,
+          "title": "New order received",
+          "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+          "status": "Shipped",
+          "actionable": true
+        },
+        {
+          "id": 1049,
+          "title": "Delivery update",
+          "detail": "Repeat customer - 6 orders, 5 delivered.",
+          "status": "Pending",
+          "actionable": true
+        },
+        {
+          "id": 1056,
+          "title": "Low stock alert",
+          "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+          "status": "Delivered",
+          "actionable": true
+        },
+        {
+          "id": 1063,
+          "title": "Points top-up approved",
+          "detail": "Customer asked for delivery after 4 PM.",
+          "status": "Returned",
+          "actionable": false
+        },
+        {
+          "id": 1070,
+          "title": "Missed call",
+          "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+          "status": "Cancelled",
+          "actionable": true
+        },
+        {
+          "id": 1077,
+          "title": "Courier payment received",
+          "detail": "Repeat customer - 6 orders, 5 delivered.",
+          "status": "Delivered",
+          "actionable": true
+        }
+      ]
+    },
+    "staffRoles": {
+      "can_manage": true,
+      "roles": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin",
+          "ticks": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "staff_count": 14
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum",
+          "ticks": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "staff_count": 27
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain",
+          "ticks": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "staff_count": 40
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter",
+          "ticks": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "staff_count": 53
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan",
+          "ticks": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "staff_count": 66
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana",
+          "ticks": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "staff_count": 79
+        },
+        {
+          "id": 1042,
+          "name": "Arif Chowdhury",
+          "ticks": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "staff_count": 92
+        },
+        {
+          "id": 1049,
+          "name": "Mim Akter",
+          "ticks": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "staff_count": 105
+        },
+        {
+          "id": 1056,
+          "name": "Sakib Rahman",
+          "ticks": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "staff_count": 118
+        },
+        {
+          "id": 1063,
+          "name": "Rupa Das",
+          "ticks": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "staff_count": 131
+        },
+        {
+          "id": 1070,
+          "name": "Imran Hossain",
+          "ticks": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "staff_count": 144
+        },
+        {
+          "id": 1077,
+          "name": "Jannat Ferdous",
+          "ticks": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "staff_count": 157
+        }
+      ],
+      "staff": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin",
+          "email": "seller1@example.com",
+          "is_owner": true,
+          "role_id": 1003,
+          "role_name": "admin",
+          "view_modules": "Sample",
+          "monthly_salary": 22000,
+          "staff_active": true,
+          "is_self": true
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum",
+          "email": "seller2@example.com",
+          "is_owner": true,
+          "role_id": 1010,
+          "role_name": "manager",
+          "view_modules": "Regular",
+          "monthly_salary": 24500,
+          "staff_active": true,
+          "is_self": true
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain",
+          "email": "seller3@example.com",
+          "is_owner": true,
+          "role_id": 1017,
+          "role_name": "staff",
+          "view_modules": "Standard",
+          "monthly_salary": 27000,
+          "staff_active": true,
+          "is_self": true
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter",
+          "email": "seller4@example.com",
+          "is_owner": true,
+          "role_id": 1024,
+          "role_name": "accountant",
+          "view_modules": "General",
+          "monthly_salary": 29500,
+          "staff_active": true,
+          "is_self": true
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan",
+          "email": "seller5@example.com",
+          "is_owner": false,
+          "role_id": 1031,
+          "role_name": "admin",
+          "view_modules": "Sample",
+          "monthly_salary": 32000,
+          "staff_active": false,
+          "is_self": false
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana",
+          "email": "seller6@example.com",
+          "is_owner": true,
+          "role_id": 1038,
+          "role_name": "manager",
+          "view_modules": "Regular",
+          "monthly_salary": 34500,
+          "staff_active": true,
+          "is_self": true
+        },
+        {
+          "id": 1042,
+          "name": "Arif Chowdhury",
+          "email": "seller7@example.com",
+          "is_owner": true,
+          "role_id": 1045,
+          "role_name": "staff",
+          "view_modules": "Standard",
+          "monthly_salary": 37000,
+          "staff_active": true,
+          "is_self": true
+        },
+        {
+          "id": 1049,
+          "name": "Mim Akter",
+          "email": "seller8@example.com",
+          "is_owner": true,
+          "role_id": 1052,
+          "role_name": "accountant",
+          "view_modules": "General",
+          "monthly_salary": 39500,
+          "staff_active": true,
+          "is_self": true
+        },
+        {
+          "id": 1056,
+          "name": "Sakib Rahman",
+          "email": "seller9@example.com",
+          "is_owner": true,
+          "role_id": 1059,
+          "role_name": "admin",
+          "view_modules": "Sample",
+          "monthly_salary": 42000,
+          "staff_active": true,
+          "is_self": true
+        },
+        {
+          "id": 1063,
+          "name": "Rupa Das",
+          "email": "seller10@example.com",
+          "is_owner": false,
+          "role_id": 1066,
+          "role_name": "manager",
+          "view_modules": "Regular",
+          "monthly_salary": 44500,
+          "staff_active": false,
+          "is_self": false
+        },
+        {
+          "id": 1070,
+          "name": "Imran Hossain",
+          "email": "seller11@example.com",
+          "is_owner": true,
+          "role_id": 1073,
+          "role_name": "staff",
+          "view_modules": "Standard",
+          "monthly_salary": 47000,
+          "staff_active": true,
+          "is_self": true
+        },
+        {
+          "id": 1077,
+          "name": "Jannat Ferdous",
+          "email": "seller12@example.com",
+          "is_owner": true,
+          "role_id": 1080,
+          "role_name": "accountant",
+          "view_modules": "General",
+          "monthly_salary": 49500,
+          "staff_active": true,
+          "is_self": true
+        }
+      ],
+      "modules": [
+        {
+          "key": "orders",
+          "label": "New order received",
+          "owner_only": true
+        },
+        {
+          "key": "delivery",
+          "label": "Delivery update",
+          "owner_only": true
+        },
+        {
+          "key": "finance",
+          "label": "Low stock alert",
+          "owner_only": true
+        },
+        {
+          "key": "messages",
+          "label": "Points top-up approved",
+          "owner_only": true
+        },
+        {
+          "key": "orders",
+          "label": "Missed call",
+          "owner_only": false
+        },
+        {
+          "key": "delivery",
+          "label": "Courier payment received",
+          "owner_only": true
+        },
+        {
+          "key": "finance",
+          "label": "New order received",
+          "owner_only": true
+        },
+        {
+          "key": "messages",
+          "label": "Delivery update",
+          "owner_only": true
+        },
+        {
+          "key": "orders",
+          "label": "Low stock alert",
+          "owner_only": true
+        },
+        {
+          "key": "delivery",
+          "label": "Points top-up approved",
+          "owner_only": false
+        },
+        {
+          "key": "finance",
+          "label": "Missed call",
+          "owner_only": true
+        },
+        {
+          "key": "messages",
+          "label": "Courier payment received",
+          "owner_only": true
+        }
+      ],
+      "actions": "Sample"
+    },
+    "totpEnabled": true,
+    "totpEnrolled": true,
+    "devices": {
+      "Pending": 86,
+      "Processing": 142,
+      "Shipped": 118,
+      "Delivered": 764,
+      "Returned": 58,
+      "require_device_approval": true,
+      "can_manage": true,
+      "pending": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ],
+      "approved": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ],
+      "rejected": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ]
+    },
+    "isPlatform": true,
+    "paymentGateway": {
+      "bkash_number_set": 850,
+      "bkash_number": 850,
+      "bkash_enabled": true,
+      "nagad_number_set": 850,
+      "nagad_number": 850,
+      "nagad_enabled": true,
+      "rocket_number_set": "Sample",
+      "rocket_number": "Sample",
+      "rocket_enabled": true,
+      "ssl_store_id_set": "Sample",
+      "ssl_store_id": 1003,
+      "ssl_enabled": true,
+      "ssl_password_set": "",
+      "shurjo_username_set": "Sample",
+      "shurjo_username": "Sample",
+      "shurjo_enabled": true,
+      "shurjo_password_set": "",
+      "instructions": "Sample"
+    },
+    "platformPaymentGateway": {
+      "bkash_number_set": 850,
+      "bkash_number": 850,
+      "bkash_enabled": true,
+      "nagad_number_set": 850,
+      "nagad_number": 850,
+      "nagad_enabled": true,
+      "rocket_number_set": "Sample",
+      "rocket_number": "Sample",
+      "rocket_enabled": true,
+      "ssl_store_id_set": "Sample",
+      "ssl_store_id": 1003,
+      "ssl_enabled": true,
+      "ssl_password_set": "",
+      "shurjo_username_set": "Sample",
+      "shurjo_username": "Sample",
+      "shurjo_enabled": true,
+      "shurjo_password_set": "",
+      "instructions": "Sample"
+    },
+    "channels": [
+      {
+        "value": 850,
+        "app_id": 1003,
+        "facebook": {
+          "account_id": 1003,
+          "page_name": 6,
+          "token_set": null
+        },
+        "whatsapp": {
+          "account_id": 1003,
+          "waba_id": 1003,
+          "phone_number": "01700000000",
+          "token_set": null
+        },
+        "instagram": {
+          "account_id": 1003,
+          "username": "shop1005",
+          "token_set": null
+        },
+        "webhook_url": "https://example.com/sample",
+        "verify_token": null,
+        "app_secret_set": null,
+        "key": "orders",
+        "old": "Sample",
+        "new": 8,
+        "by": "Rahim Uddin",
+        "when": "12 minutes ago"
+      },
+      {
+        "value": 1220,
+        "app_id": 1010,
+        "facebook": {
+          "account_id": 1010,
+          "page_name": 17,
+          "token_set": null
+        },
+        "whatsapp": {
+          "account_id": 1010,
+          "waba_id": 1010,
+          "phone_number": "01700000013",
+          "token_set": null
+        },
+        "instagram": {
+          "account_id": 1010,
+          "username": "shop1006",
+          "token_set": null
+        },
+        "webhook_url": "https://example.com/sample",
+        "verify_token": null,
+        "app_secret_set": null,
+        "key": "delivery",
+        "old": "Regular",
+        "new": 25,
+        "by": "Fatema Begum",
+        "when": "1 hour ago"
+      },
+      {
+        "value": 1590,
+        "app_id": 1017,
+        "facebook": {
+          "account_id": 1017,
+          "page_name": 28,
+          "token_set": null
+        },
+        "whatsapp": {
+          "account_id": 1017,
+          "waba_id": 1017,
+          "phone_number": "01700000026",
+          "token_set": null
+        },
+        "instagram": {
+          "account_id": 1017,
+          "username": "shop1007",
+          "token_set": null
+        },
+        "webhook_url": "https://example.com/sample",
+        "verify_token": null,
+        "app_secret_set": null,
+        "key": "finance",
+        "old": "Standard",
+        "new": 42,
+        "by": "Karim Hossain",
+        "when": "3 hours ago"
+      },
+      {
+        "value": 1960,
+        "app_id": 1024,
+        "facebook": {
+          "account_id": 1024,
+          "page_name": 39,
+          "token_set": null
+        },
+        "whatsapp": {
+          "account_id": 1024,
+          "waba_id": 1024,
+          "phone_number": "01700000039",
+          "token_set": null
+        },
+        "instagram": {
+          "account_id": 1024,
+          "username": "shop1008",
+          "token_set": null
+        },
+        "webhook_url": "https://example.com/sample",
+        "verify_token": null,
+        "app_secret_set": null,
+        "key": "messages",
+        "old": "General",
+        "new": 59,
+        "by": "Nasrin Akter",
+        "when": "Yesterday"
+      },
+      {
+        "value": 2330,
+        "app_id": 1031,
+        "facebook": {
+          "account_id": 1031,
+          "page_name": 50,
+          "token_set": null
+        },
+        "whatsapp": {
+          "account_id": 1031,
+          "waba_id": 1031,
+          "phone_number": "01700000042",
+          "token_set": null
+        },
+        "instagram": {
+          "account_id": 1031,
+          "username": "shop1009",
+          "token_set": null
+        },
+        "webhook_url": "https://example.com/sample",
+        "verify_token": null,
+        "app_secret_set": null,
+        "key": "orders",
+        "old": "Sample",
+        "new": 76,
+        "by": "Tanvir Hasan",
+        "when": "2 days ago"
+      },
+      {
+        "value": 2700,
+        "app_id": 1038,
+        "facebook": {
+          "account_id": 1038,
+          "page_name": 61,
+          "token_set": null
+        },
+        "whatsapp": {
+          "account_id": 1038,
+          "waba_id": 1038,
+          "phone_number": "01700000055",
+          "token_set": null
+        },
+        "instagram": {
+          "account_id": 1038,
+          "username": "shop1010",
+          "token_set": null
+        },
+        "webhook_url": "https://example.com/sample",
+        "verify_token": null,
+        "app_secret_set": null,
+        "key": "delivery",
+        "old": "Regular",
+        "new": 93,
+        "by": "Sharmin Sultana",
+        "when": "12 minutes ago"
+      },
+      {
+        "value": 3070,
+        "app_id": 1045,
+        "facebook": {
+          "account_id": 1045,
+          "page_name": 72,
+          "token_set": null
+        },
+        "whatsapp": {
+          "account_id": 1045,
+          "waba_id": 1045,
+          "phone_number": "01700000068",
+          "token_set": null
+        },
+        "instagram": {
+          "account_id": 1045,
+          "username": "shop1011",
+          "token_set": null
+        },
+        "webhook_url": "https://example.com/sample",
+        "verify_token": null,
+        "app_secret_set": null,
+        "key": "finance",
+        "old": "Standard",
+        "new": 110,
+        "by": "Arif Chowdhury",
+        "when": "1 hour ago"
+      },
+      {
+        "value": 3440,
+        "app_id": 1052,
+        "facebook": {
+          "account_id": 1052,
+          "page_name": 83,
+          "token_set": null
+        },
+        "whatsapp": {
+          "account_id": 1052,
+          "waba_id": 1052,
+          "phone_number": "01700000071",
+          "token_set": null
+        },
+        "instagram": {
+          "account_id": 1052,
+          "username": "shop1012",
+          "token_set": null
+        },
+        "webhook_url": "https://example.com/sample",
+        "verify_token": null,
+        "app_secret_set": null,
+        "key": "messages",
+        "old": "General",
+        "new": 127,
+        "by": "Mim Akter",
+        "when": "3 hours ago"
+      },
+      {
+        "value": 3810,
+        "app_id": 1059,
+        "facebook": {
+          "account_id": 1059,
+          "page_name": 94,
+          "token_set": null
+        },
+        "whatsapp": {
+          "account_id": 1059,
+          "waba_id": 1059,
+          "phone_number": "01700000084",
+          "token_set": null
+        },
+        "instagram": {
+          "account_id": 1059,
+          "username": "shop1013",
+          "token_set": null
+        },
+        "webhook_url": "https://example.com/sample",
+        "verify_token": null,
+        "app_secret_set": null,
+        "key": "orders",
+        "old": "Sample",
+        "new": 144,
+        "by": "Sakib Rahman",
+        "when": "Yesterday"
+      },
+      {
+        "value": 980,
+        "app_id": 1066,
+        "facebook": {
+          "account_id": 1066,
+          "page_name": 105,
+          "token_set": null
+        },
+        "whatsapp": {
+          "account_id": 1066,
+          "waba_id": 1066,
+          "phone_number": "01700000097",
+          "token_set": null
+        },
+        "instagram": {
+          "account_id": 1066,
+          "username": "shop1014",
+          "token_set": null
+        },
+        "webhook_url": "https://example.com/sample",
+        "verify_token": null,
+        "app_secret_set": null,
+        "key": "delivery",
+        "old": "Regular",
+        "new": 161,
+        "by": "Rupa Das",
+        "when": "2 days ago"
+      },
+      {
+        "value": 1350,
+        "app_id": 1073,
+        "facebook": {
+          "account_id": 1073,
+          "page_name": 116,
+          "token_set": null
+        },
+        "whatsapp": {
+          "account_id": 1073,
+          "waba_id": 1073,
+          "phone_number": "01700000000",
+          "token_set": null
+        },
+        "instagram": {
+          "account_id": 1073,
+          "username": "shop1015",
+          "token_set": null
+        },
+        "webhook_url": "https://example.com/sample",
+        "verify_token": null,
+        "app_secret_set": null,
+        "key": "finance",
+        "old": "Standard",
+        "new": 178,
+        "by": "Imran Hossain",
+        "when": "12 minutes ago"
+      },
+      {
+        "value": 1720,
+        "app_id": 1080,
+        "facebook": {
+          "account_id": 1080,
+          "page_name": 127,
+          "token_set": null
+        },
+        "whatsapp": {
+          "account_id": 1080,
+          "waba_id": 1080,
+          "phone_number": "01700000013",
+          "token_set": null
+        },
+        "instagram": {
+          "account_id": 1080,
+          "username": "shop1016",
+          "token_set": null
+        },
+        "webhook_url": "https://example.com/sample",
+        "verify_token": null,
+        "app_secret_set": null,
+        "key": "messages",
+        "old": "General",
+        "new": 195,
+        "by": "Jannat Ferdous",
+        "when": "1 hour ago"
+      }
+    ],
+    "myChannels": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "channelsPlatform": true,
+    "packagesData": {
+      "packs": [
+        {
+          "id": 1000,
+          "name": "Startup Lite",
+          "price_bdt": 850,
+          "credits": 850,
+          "validity_type": "order",
+          "rate": 62.5,
+          "active": true,
+          "features": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "feature_labels": "Sample",
+          "sellers": 6
+        },
+        {
+          "id": 1007,
+          "name": "Startup Max",
+          "price_bdt": 1220,
+          "credits": 1220,
+          "validity_type": "delivery",
+          "rate": 69.5,
+          "active": true,
+          "features": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "feature_labels": "Regular",
+          "sellers": 17
+        },
+        {
+          "id": 1014,
+          "name": "Growth",
+          "price_bdt": 1590,
+          "credits": 1590,
+          "validity_type": "payment",
+          "rate": 76.5,
+          "active": true,
+          "features": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "feature_labels": "Standard",
+          "sellers": 28
+        },
+        {
+          "id": 1021,
+          "name": "Enterprise",
+          "price_bdt": 1960,
+          "credits": 1960,
+          "validity_type": "stock",
+          "rate": 83.5,
+          "active": true,
+          "features": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "feature_labels": "General",
+          "sellers": 39
+        },
+        {
+          "id": 1028,
+          "name": "Startup Lite",
+          "price_bdt": 2330,
+          "credits": 2330,
+          "validity_type": "order",
+          "rate": 90.5,
+          "active": false,
+          "features": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "feature_labels": "Sample",
+          "sellers": 50
+        },
+        {
+          "id": 1035,
+          "name": "Startup Max",
+          "price_bdt": 2700,
+          "credits": 2700,
+          "validity_type": "delivery",
+          "rate": 63.5,
+          "active": true,
+          "features": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "feature_labels": "Regular",
+          "sellers": 61
+        },
+        {
+          "id": 1042,
+          "name": "Growth",
+          "price_bdt": 3070,
+          "credits": 3070,
+          "validity_type": "payment",
+          "rate": 70.5,
+          "active": true,
+          "features": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "feature_labels": "Standard",
+          "sellers": 72
+        },
+        {
+          "id": 1049,
+          "name": "Enterprise",
+          "price_bdt": 3440,
+          "credits": 3440,
+          "validity_type": "stock",
+          "rate": 77.5,
+          "active": true,
+          "features": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "feature_labels": "General",
+          "sellers": 83
+        },
+        {
+          "id": 1056,
+          "name": "Startup Lite",
+          "price_bdt": 3810,
+          "credits": 3810,
+          "validity_type": "order",
+          "rate": 84.5,
+          "active": true,
+          "features": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "feature_labels": "Sample",
+          "sellers": 94
+        },
+        {
+          "id": 1063,
+          "name": "Startup Max",
+          "price_bdt": 980,
+          "credits": 980,
+          "validity_type": "delivery",
+          "rate": 91.5,
+          "active": false,
+          "features": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "feature_labels": "Regular",
+          "sellers": 105
+        },
+        {
+          "id": 1070,
+          "name": "Growth",
+          "price_bdt": 1350,
+          "credits": 1350,
+          "validity_type": "payment",
+          "rate": 64.5,
+          "active": true,
+          "features": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "feature_labels": "Standard",
+          "sellers": 116
+        },
+        {
+          "id": 1077,
+          "name": "Enterprise",
+          "price_bdt": 1720,
+          "credits": 1720,
+          "validity_type": "stock",
+          "rate": 71.5,
+          "active": true,
+          "features": [
+            {
+              "id": 1000,
+              "name": "Rahim Uddin"
+            },
+            {
+              "id": 1007,
+              "name": "Fatema Begum"
+            },
+            {
+              "id": 1014,
+              "name": "Karim Hossain"
+            },
+            {
+              "id": 1021,
+              "name": "Nasrin Akter"
+            },
+            {
+              "id": 1028,
+              "name": "Tanvir Hasan"
+            },
+            {
+              "id": 1035,
+              "name": "Sharmin Sultana"
+            }
+          ],
+          "feature_labels": "General",
+          "sellers": 127
+        }
+      ],
+      "pricing": {
+        "points_per_order": 1240,
+        "onboarding_fee_bdt": 60,
+        "onboarding_fee_enabled": true,
+        "low_balance_threshold": 486250,
+        "payment_instructions": "Sample",
+        "enforcement_enabled": true
+      },
+      "registration": {
+        "verify_enabled": true,
+        "verify_channel": "Sample"
+      }
+    },
+    "m2": {
+      "business": {
+        "name": "Ruposhi Fashion House",
+        "mobile": "01700000000",
+        "address": "House 12, Road 3, Mirpur 10, Dhaka",
+        "invoice_slug": "INV-26000",
+        "default_delivery_cost": 850,
+        "default_delivery_cost_outside": 850,
+        "owner_name": "Rahim Uddin",
+        "email": "seller1@example.com",
+        "category": "Women's Fashion",
+        "website": "https://example.com/sample",
+        "currency": "BDT",
+        "timezone": "Sample",
+        "language": "bn",
+        "facebook_page": 6
+      },
+      "features_menu": {
+        "hidden": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ]
+      },
+      "merchant": {
+        "trade_licence": "Sample",
+        "tin": "Sample",
+        "bank_account_name": 850,
+        "bank_branch": "Main Warehouse - Mirpur",
+        "account_number": 6
+      },
+      "sources": [
+        {
+          "id": 1000,
+          "code": "FB",
+          "label": "Facebook",
+          "is_visible": true,
+          "order_count": 14,
+          "is_system": true
+        },
+        {
+          "id": 1007,
+          "code": "WEB",
+          "label": "Website",
+          "is_visible": true,
+          "order_count": 27,
+          "is_system": true
+        },
+        {
+          "id": 1014,
+          "code": "WA",
+          "label": "WhatsApp",
+          "is_visible": true,
+          "order_count": 40,
+          "is_system": true
+        },
+        {
+          "id": 1021,
+          "code": "MANUAL",
+          "label": "Manual",
+          "is_visible": true,
+          "order_count": 53,
+          "is_system": true
+        },
+        {
+          "id": 1028,
+          "code": "POS",
+          "label": "Facebook",
+          "is_visible": false,
+          "order_count": 66,
+          "is_system": false
+        },
+        {
+          "id": 1035,
+          "code": "FB",
+          "label": "Website",
+          "is_visible": true,
+          "order_count": 79,
+          "is_system": true
+        },
+        {
+          "id": 1042,
+          "code": "WEB",
+          "label": "POS",
+          "is_visible": true,
+          "order_count": 92,
+          "is_system": true
+        },
+        {
+          "id": 1049,
+          "code": "WA",
+          "label": "Messenger",
+          "is_visible": true,
+          "order_count": 105,
+          "is_system": true
+        },
+        {
+          "id": 1056,
+          "code": "MANUAL",
+          "label": "Facebook",
+          "is_visible": true,
+          "order_count": 118,
+          "is_system": true
+        },
+        {
+          "id": 1063,
+          "code": "POS",
+          "label": "Website",
+          "is_visible": false,
+          "order_count": 131,
+          "is_system": false
+        },
+        {
+          "id": 1070,
+          "code": "FB",
+          "label": "WhatsApp",
+          "is_visible": true,
+          "order_count": 144,
+          "is_system": true
+        },
+        {
+          "id": 1077,
+          "code": "WEB",
+          "label": "Manual",
+          "is_visible": true,
+          "order_count": 157,
+          "is_system": true
+        }
+      ],
+      "templates": {
+        "reminder": "Sample",
+        "advance": 850,
+        "invoice_template": "INV-26000",
+        "slip_template": "Sample",
+        "shipping_label_template": "Sample",
+        "purchase_voucher_template": "Sample"
+      },
+      "advanced": {
+        "invoice_show_sku": true,
+        "default_source": "Facebook",
+        "auto_call_enabled": true
+      },
+      "integrations": {
+        "woo": {
+          "status": "Pending",
+          "site_url": "https://example.com/sample",
+          "last_event_at": "2026-12-17T10:00:00+06:00"
+        },
+        "couriers_active": 6,
+        "couriers_total": 850,
+        "facebook": "Sample",
+        "whatsapp": "01700000000",
+        "instagram": true,
+        "sms_has_key": true,
+        "sms_mode": "Sample",
+        "gateway": true,
+        "api_key": null
+      },
+      "inventory": {
+        "branch_stock_enabled": true,
+        "warehouse_cartons": true,
+        "stock_management_disabled": true,
+        "valuation": "Sample"
+      },
+      "finance": {
+        "daily_closing": true,
+        "advance_account_id": 1003,
+        "accounts": [
+          {
+            "id": 1000,
+            "name": "Cash in Hand"
+          },
+          {
+            "id": 1007,
+            "name": "bKash Merchant"
+          },
+          {
+            "id": 1014,
+            "name": "Nagad"
+          }
+        ]
+      },
+      "marketing_sms": {
+        "rate": 62.5,
+        "cap_day": 6,
+        "cap_week": 6,
+        "balance": 486250,
+        "provider": "bKash",
+        "mode": "hosted",
+        "sender_id": 1003,
+        "has_key": true,
+        "has_webhook_secret": null
+      },
+      "toggles": {
+        "show_email": true,
+        "show_alt_number": true,
+        "mandatory_source": true,
+        "mandatory_shipping_note": true,
+        "mandatory_advance_txn": true,
+        "cross_sale": true
+      },
+      "deletionLogs": [
+        {
+          "id": 1000,
+          "type": "order",
+          "ref": "INV-26000",
+          "by": "Rahim Uddin",
+          "reason": "Customer did not answer",
+          "when": "12 minutes ago",
+          "date": "2026-12-17",
+          "restorable": true,
+          "restored": true
+        },
+        {
+          "id": 1007,
+          "type": "delivery",
+          "ref": "INV-26017",
+          "by": "Fatema Begum",
+          "reason": "Wrong address",
+          "when": "1 hour ago",
+          "date": "2026-12-16",
+          "restorable": true,
+          "restored": true
+        },
+        {
+          "id": 1014,
+          "type": "payment",
+          "ref": "INV-26034",
+          "by": "Karim Hossain",
+          "reason": "Customer changed mind",
+          "when": "3 hours ago",
+          "date": "2026-12-15",
+          "restorable": true,
+          "restored": true
+        },
+        {
+          "id": 1021,
+          "type": "stock",
+          "ref": "INV-26051",
+          "by": "Nasrin Akter",
+          "reason": "Price issue",
+          "when": "Yesterday",
+          "date": "2026-12-14",
+          "restorable": true,
+          "restored": true
+        },
+        {
+          "id": 1028,
+          "type": "order",
+          "ref": "INV-26068",
+          "by": "Tanvir Hasan",
+          "reason": "Customer did not answer",
+          "when": "2 days ago",
+          "date": "2026-12-13",
+          "restorable": false,
+          "restored": false
+        },
+        {
+          "id": 1035,
+          "type": "delivery",
+          "ref": "INV-26085",
+          "by": "Sharmin Sultana",
+          "reason": "Wrong address",
+          "when": "12 minutes ago",
+          "date": "2026-12-12",
+          "restorable": true,
+          "restored": true
+        },
+        {
+          "id": 1042,
+          "type": "payment",
+          "ref": "INV-26102",
+          "by": "Arif Chowdhury",
+          "reason": "Customer changed mind",
+          "when": "1 hour ago",
+          "date": "2026-12-11",
+          "restorable": true,
+          "restored": true
+        },
+        {
+          "id": 1049,
+          "type": "stock",
+          "ref": "INV-26119",
+          "by": "Mim Akter",
+          "reason": "Price issue",
+          "when": "3 hours ago",
+          "date": "2026-12-10",
+          "restorable": true,
+          "restored": true
+        },
+        {
+          "id": 1056,
+          "type": "order",
+          "ref": "INV-26136",
+          "by": "Sakib Rahman",
+          "reason": "Customer did not answer",
+          "when": "Yesterday",
+          "date": "2026-12-09",
+          "restorable": true,
+          "restored": true
+        },
+        {
+          "id": 1063,
+          "type": "delivery",
+          "ref": "INV-26153",
+          "by": "Rupa Das",
+          "reason": "Wrong address",
+          "when": "2 days ago",
+          "date": "2026-12-08",
+          "restorable": false,
+          "restored": false
+        },
+        {
+          "id": 1070,
+          "type": "payment",
+          "ref": "INV-26170",
+          "by": "Imran Hossain",
+          "reason": "Customer changed mind",
+          "when": "12 minutes ago",
+          "date": "2026-12-07",
+          "restorable": true,
+          "restored": true
+        },
+        {
+          "id": 1077,
+          "type": "stock",
+          "ref": "INV-26187",
+          "by": "Jannat Ferdous",
+          "reason": "Price issue",
+          "when": "1 hour ago",
+          "date": "2026-12-06",
+          "restorable": true,
+          "restored": true
+        }
+      ],
+      "changeHistory": [
+        {
+          "key": "orders",
+          "old": "Sample",
+          "new": "Sample",
+          "by": "Rahim Uddin",
+          "when": "12 minutes ago"
+        },
+        {
+          "key": "delivery",
+          "old": "Regular",
+          "new": "Regular",
+          "by": "Fatema Begum",
+          "when": "1 hour ago"
+        },
+        {
+          "key": "finance",
+          "old": "Standard",
+          "new": "Standard",
+          "by": "Karim Hossain",
+          "when": "3 hours ago"
+        },
+        {
+          "key": "messages",
+          "old": "General",
+          "new": "General",
+          "by": "Nasrin Akter",
+          "when": "Yesterday"
+        },
+        {
+          "key": "orders",
+          "old": "Sample",
+          "new": "Sample",
+          "by": "Tanvir Hasan",
+          "when": "2 days ago"
+        },
+        {
+          "key": "delivery",
+          "old": "Regular",
+          "new": "Regular",
+          "by": "Sharmin Sultana",
+          "when": "12 minutes ago"
+        },
+        {
+          "key": "finance",
+          "old": "Standard",
+          "new": "Standard",
+          "by": "Arif Chowdhury",
+          "when": "1 hour ago"
+        },
+        {
+          "key": "messages",
+          "old": "General",
+          "new": "General",
+          "by": "Mim Akter",
+          "when": "3 hours ago"
+        },
+        {
+          "key": "orders",
+          "old": "Sample",
+          "new": "Sample",
+          "by": "Sakib Rahman",
+          "when": "Yesterday"
+        },
+        {
+          "key": "delivery",
+          "old": "Regular",
+          "new": "Regular",
+          "by": "Rupa Das",
+          "when": "2 days ago"
+        },
+        {
+          "key": "finance",
+          "old": "Standard",
+          "new": "Standard",
+          "by": "Imran Hossain",
+          "when": "12 minutes ago"
+        },
+        {
+          "key": "messages",
+          "old": "General",
+          "new": "General",
+          "by": "Jannat Ferdous",
+          "when": "1 hour ago"
+        },
+        {
+          "key": "orders",
+          "old": "Sample",
+          "new": "Sample",
+          "by": "Mahmudul Hasan",
+          "when": "3 hours ago"
+        },
+        {
+          "key": "delivery",
+          "old": "Regular",
+          "new": "Regular",
+          "by": "Sumaiya Islam",
+          "when": "Yesterday"
+        }
+      ]
+    }
+  }
+}

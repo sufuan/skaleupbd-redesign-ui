@@ -1,0 +1,801 @@
+{
+  "Storefront/Connect": {
+    "sf": {
+      "id": 1000,
+      "status": "Pending",
+      "subdomain": "ruposhi-fashion",
+      "subdomainUrl": "ruposhi-fashion",
+      "customDomain": "ruposhi-fashion.example.com",
+      "domainStatus": "ruposhi-fashion.example.com",
+      "domainTxtToken": "ruposhi-fashion.example.com",
+      "customDomainUrl": "ruposhi-fashion.example.com",
+      "publishedAt": "17 Dec 2026",
+      "unpublishedReason": "Customer did not answer",
+      "platformDomain": "ruposhi-fashion.example.com",
+      "serverIp": "203.0.113.10",
+      "cnameTarget": "shops.example.com",
+      "domainLocked": true,
+      "hasPaid": true
+    },
+    "endpoint": 1240,
+    "businessPublicId": "SNB10005",
+    "apiKey": {
+      "last4": "4821",
+      "label": "New order received",
+      "last_used_at": "2026-12-17T10:00:00+06:00",
+      "webhook_url": "https://example.com/sample"
+    },
+    "freshKey": null,
+    "apiOrders": [
+      {
+        "invoice": "INV-26000",
+        "customer": "Rahim Uddin",
+        "total": 850,
+        "status": "Pending",
+        "at": "17 Dec 2026"
+      },
+      {
+        "invoice": "INV-26017",
+        "customer": "Fatema Begum",
+        "total": 1220,
+        "status": "Processing",
+        "at": "01 Dec 2026"
+      },
+      {
+        "invoice": "INV-26034",
+        "customer": "Karim Hossain",
+        "total": 1590,
+        "status": "Shipped",
+        "at": "30 Nov 2026"
+      },
+      {
+        "invoice": "INV-26051",
+        "customer": "Nasrin Akter",
+        "total": 1960,
+        "status": "Delivered",
+        "at": "17 Dec 2026"
+      },
+      {
+        "invoice": "INV-26068",
+        "customer": "Tanvir Hasan",
+        "total": 2330,
+        "status": "Delivered",
+        "at": "01 Dec 2026"
+      },
+      {
+        "invoice": "INV-26085",
+        "customer": "Sharmin Sultana",
+        "total": 2700,
+        "status": "Processing",
+        "at": "30 Nov 2026"
+      },
+      {
+        "invoice": "INV-26102",
+        "customer": "Arif Chowdhury",
+        "total": 3070,
+        "status": "Shipped",
+        "at": "17 Dec 2026"
+      },
+      {
+        "invoice": "INV-26119",
+        "customer": "Mim Akter",
+        "total": 3440,
+        "status": "Pending",
+        "at": "01 Dec 2026"
+      },
+      {
+        "invoice": "INV-26136",
+        "customer": "Sakib Rahman",
+        "total": 3810,
+        "status": "Delivered",
+        "at": "30 Nov 2026"
+      },
+      {
+        "invoice": "INV-26153",
+        "customer": "Rupa Das",
+        "total": 980,
+        "status": "Returned",
+        "at": "17 Dec 2026"
+      },
+      {
+        "invoice": "INV-26170",
+        "customer": "Imran Hossain",
+        "total": 1350,
+        "status": "Cancelled",
+        "at": "01 Dec 2026"
+      },
+      {
+        "invoice": "INV-26187",
+        "customer": "Jannat Ferdous",
+        "total": 1720,
+        "status": "Delivered",
+        "at": "30 Nov 2026"
+      }
+    ],
+    "state": "Pending",
+    "wooState": {
+      "configured": true
+    },
+    "healthConnections": [
+      {
+        "id": 1000,
+        "platform": "Meta"
+      },
+      {
+        "id": 1007,
+        "platform": "Meta"
+      },
+      {
+        "id": 1014,
+        "platform": "Meta"
+      },
+      {
+        "id": 1021,
+        "platform": "Meta"
+      },
+      {
+        "id": 1028,
+        "platform": "Meta"
+      },
+      {
+        "id": 1035,
+        "platform": "Meta"
+      },
+      {
+        "id": 1042,
+        "platform": "Meta"
+      },
+      {
+        "id": 1049,
+        "platform": "Meta"
+      },
+      {
+        "id": 1056,
+        "platform": "Meta"
+      },
+      {
+        "id": 1063,
+        "platform": "Meta"
+      },
+      {
+        "id": 1070,
+        "platform": "Meta"
+      },
+      {
+        "id": 1077,
+        "platform": "Meta"
+      }
+    ],
+    "topUpUrl": "https://example.com/sample"
+  },
+  "Storefront/Editor": {
+    "sf": {
+      "id": 1000,
+      "status": "Pending",
+      "subdomain": "ruposhi-fashion",
+      "subdomainUrl": "ruposhi-fashion",
+      "customDomain": "ruposhi-fashion.example.com",
+      "domainStatus": "ruposhi-fashion.example.com",
+      "domainTxtToken": "ruposhi-fashion.example.com",
+      "customDomainUrl": "ruposhi-fashion.example.com",
+      "publishedAt": "17 Dec 2026",
+      "unpublishedReason": "Customer did not answer",
+      "platformDomain": "ruposhi-fashion.example.com",
+      "serverIp": "203.0.113.10",
+      "cnameTarget": "shops.example.com",
+      "domainLocked": true,
+      "hasPaid": true
+    },
+    "page": [
+      {
+        "id": 1000,
+        "at": "17 Dec 2026",
+        "draft": {
+          "blocks": "Sample"
+        },
+        "published": {
+          "blocks": "Sample"
+        },
+        "status": "Pending",
+        "name": "Ruposhi Fashion House",
+        "url": "https://example.com/sample",
+        "versions": 6
+      },
+      {
+        "id": 1007,
+        "at": "01 Dec 2026",
+        "draft": {
+          "blocks": "Regular"
+        },
+        "published": {
+          "blocks": "Regular"
+        },
+        "status": "Processing",
+        "name": "Dhaka Dress Point",
+        "url": "https://example.com/sample",
+        "versions": 17
+      },
+      {
+        "id": 1014,
+        "at": "30 Nov 2026",
+        "draft": {
+          "blocks": "Standard"
+        },
+        "published": {
+          "blocks": "Standard"
+        },
+        "status": "Shipped",
+        "name": "Noor Collection",
+        "url": "https://example.com/sample",
+        "versions": 28
+      },
+      {
+        "id": 1021,
+        "at": "17 Dec 2026",
+        "draft": {
+          "blocks": "General"
+        },
+        "published": {
+          "blocks": "General"
+        },
+        "status": "Delivered",
+        "name": "Shapla Garments",
+        "url": "https://example.com/sample",
+        "versions": 39
+      },
+      {
+        "id": 1028,
+        "at": "01 Dec 2026",
+        "draft": {
+          "blocks": "Sample"
+        },
+        "published": {
+          "blocks": "Sample"
+        },
+        "status": "Delivered",
+        "name": "Maa Fashion Gallery",
+        "url": "https://example.com/sample",
+        "versions": 50
+      },
+      {
+        "id": 1035,
+        "at": "30 Nov 2026",
+        "draft": {
+          "blocks": "Regular"
+        },
+        "published": {
+          "blocks": "Regular"
+        },
+        "status": "Processing",
+        "name": "Anika Boutique",
+        "url": "https://example.com/sample",
+        "versions": 61
+      },
+      {
+        "id": 1042,
+        "at": "17 Dec 2026",
+        "draft": {
+          "blocks": "Standard"
+        },
+        "published": {
+          "blocks": "Standard"
+        },
+        "status": "Shipped",
+        "name": "Green Fashion BD",
+        "url": "https://example.com/sample",
+        "versions": 72
+      },
+      {
+        "id": 1049,
+        "at": "01 Dec 2026",
+        "draft": {
+          "blocks": "General"
+        },
+        "published": {
+          "blocks": "General"
+        },
+        "status": "Pending",
+        "name": "Sultan Clothing",
+        "url": "https://example.com/sample",
+        "versions": 83
+      },
+      {
+        "id": 1056,
+        "at": "30 Nov 2026",
+        "draft": {
+          "blocks": "Sample"
+        },
+        "published": {
+          "blocks": "Sample"
+        },
+        "status": "Delivered",
+        "name": "Rongdhonu Fashion",
+        "url": "https://example.com/sample",
+        "versions": 94
+      },
+      {
+        "id": 1063,
+        "at": "17 Dec 2026",
+        "draft": {
+          "blocks": "Regular"
+        },
+        "published": {
+          "blocks": "Regular"
+        },
+        "status": "Returned",
+        "name": "Hossain Traders",
+        "url": "https://example.com/sample",
+        "versions": 105
+      },
+      {
+        "id": 1070,
+        "at": "01 Dec 2026",
+        "draft": {
+          "blocks": "Standard"
+        },
+        "published": {
+          "blocks": "Standard"
+        },
+        "status": "Cancelled",
+        "name": "Jamdani House",
+        "url": "https://example.com/sample",
+        "versions": 116
+      },
+      {
+        "id": 1077,
+        "at": "30 Nov 2026",
+        "draft": {
+          "blocks": "General"
+        },
+        "published": {
+          "blocks": "General"
+        },
+        "status": "Delivered",
+        "name": "Narsingdi Textile Point",
+        "url": "https://example.com/sample",
+        "versions": 127
+      }
+    ],
+    "branding": {
+      "display_name": "Rahim Uddin",
+      "theme_color": "#411550",
+      "pixel_id": 1003,
+      "ga4_id": 1003,
+      "footer_text": "Customer confirmed on call, deliver after 4 PM.",
+      "delivery_inside": 60,
+      "delivery_outside": 120
+    },
+    "presetColors": "Maroon",
+    "previewUrl": "https://example.com/sample",
+    "products": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "price": 850,
+        "stock": 4
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "price": 1220,
+        "stock": 13
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "price": 1590,
+        "stock": 22
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "price": 1960,
+        "stock": 31
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "price": 2330,
+        "stock": 40
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "price": 2700,
+        "stock": 49
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "price": 3070,
+        "stock": 58
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "price": 3440,
+        "stock": 67
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "price": 3810,
+        "stock": 76
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "price": 980,
+        "stock": 85
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "price": 1350,
+        "stock": 94
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "price": 1720,
+        "stock": 103
+      }
+    ]
+  },
+  "Storefront/Overview": {
+    "sf": {
+      "id": 1000,
+      "status": "published",
+      "subdomain": "ruposhi-fashion",
+      "subdomainUrl": "https://ruposhi-fashion.example.com",
+      "customDomain": "ruposhifashion.example.com",
+      "domainStatus": "verified",
+      "domainTxtToken": "sk-verify-8f2k9p",
+      "customDomainUrl": "https://ruposhifashion.example.com",
+      "publishedAt": "17 Dec 2026",
+      "unpublishedReason": null,
+      "platformDomain": "example.com",
+      "serverIp": "203.0.113.10",
+      "cnameTarget": "shops.example.com",
+      "domainLocked": false,
+      "hasPaid": true
+    },
+    "orderCount": 218,
+    "openReports": 0,
+    "hasAddress": true,
+    "state": {
+      "hasStore": true
+    },
+    "pageCount": 6,
+    "livePageCount": 5,
+    "viewsTotal": 18420,
+    "shopUrl": "https://ruposhi-fashion.example.com"
+  },
+  "Storefront/Pages": {
+    "sf": {
+      "id": 1000,
+      "status": "Pending",
+      "subdomain": "ruposhi-fashion",
+      "subdomainUrl": "ruposhi-fashion",
+      "customDomain": "ruposhi-fashion.example.com",
+      "domainStatus": "ruposhi-fashion.example.com",
+      "domainTxtToken": "ruposhi-fashion.example.com",
+      "customDomainUrl": "ruposhi-fashion.example.com",
+      "publishedAt": "17 Dec 2026",
+      "unpublishedReason": "Customer did not answer",
+      "platformDomain": "ruposhi-fashion.example.com",
+      "serverIp": "203.0.113.10",
+      "cnameTarget": "shops.example.com",
+      "domainLocked": true,
+      "hasPaid": true
+    },
+    "pages": [
+      {
+        "id": 1000,
+        "name": "Ruposhi Fashion House",
+        "slug": "ruposhi-fashion",
+        "template": "classic",
+        "status": "Pending",
+        "url": "https://example.com/sample",
+        "views": 18400,
+        "orders": 6,
+        "isRoot": true,
+        "hasUnpublishedChanges": true,
+        "publishedAt": "17 Dec 2026",
+        "updated": "17 Dec 2026"
+      },
+      {
+        "id": 1007,
+        "name": "Dhaka Dress Point",
+        "slug": "noor-collection",
+        "template": "modern",
+        "status": "Processing",
+        "url": "https://example.com/sample",
+        "views": 20700,
+        "orders": 17,
+        "isRoot": true,
+        "hasUnpublishedChanges": true,
+        "publishedAt": "01 Dec 2026",
+        "updated": "16 Dec 2026"
+      },
+      {
+        "id": 1014,
+        "name": "Noor Collection",
+        "slug": "shapla-garments",
+        "template": "minimal",
+        "status": "Shipped",
+        "url": "https://example.com/sample",
+        "views": 23000,
+        "orders": 28,
+        "isRoot": true,
+        "hasUnpublishedChanges": true,
+        "publishedAt": "30 Nov 2026",
+        "updated": "15 Dec 2026"
+      },
+      {
+        "id": 1021,
+        "name": "Shapla Garments",
+        "slug": "ruposhi-fashion",
+        "template": "classic",
+        "status": "Delivered",
+        "url": "https://example.com/sample",
+        "views": 25300,
+        "orders": 39,
+        "isRoot": true,
+        "hasUnpublishedChanges": true,
+        "publishedAt": "17 Dec 2026",
+        "updated": "14 Dec 2026"
+      },
+      {
+        "id": 1028,
+        "name": "Maa Fashion Gallery",
+        "slug": "noor-collection",
+        "template": "modern",
+        "status": "Delivered",
+        "url": "https://example.com/sample",
+        "views": 27600,
+        "orders": 50,
+        "isRoot": true,
+        "hasUnpublishedChanges": true,
+        "publishedAt": "01 Dec 2026",
+        "updated": "13 Dec 2026"
+      },
+      {
+        "id": 1035,
+        "name": "Anika Boutique",
+        "slug": "shapla-garments",
+        "template": "minimal",
+        "status": "Processing",
+        "url": "https://example.com/sample",
+        "views": 29900,
+        "orders": 61,
+        "isRoot": true,
+        "hasUnpublishedChanges": true,
+        "publishedAt": "30 Nov 2026",
+        "updated": "12 Dec 2026"
+      },
+      {
+        "id": 1042,
+        "name": "Green Fashion BD",
+        "slug": "ruposhi-fashion",
+        "template": "classic",
+        "status": "Shipped",
+        "url": "https://example.com/sample",
+        "views": 32200,
+        "orders": 72,
+        "isRoot": true,
+        "hasUnpublishedChanges": true,
+        "publishedAt": "17 Dec 2026",
+        "updated": "17 Dec 2026"
+      },
+      {
+        "id": 1049,
+        "name": "Sultan Clothing",
+        "slug": "noor-collection",
+        "template": "modern",
+        "status": "Pending",
+        "url": "https://example.com/sample",
+        "views": 34500,
+        "orders": 83,
+        "isRoot": true,
+        "hasUnpublishedChanges": true,
+        "publishedAt": "01 Dec 2026",
+        "updated": "16 Dec 2026"
+      },
+      {
+        "id": 1056,
+        "name": "Rongdhonu Fashion",
+        "slug": "shapla-garments",
+        "template": "minimal",
+        "status": "Delivered",
+        "url": "https://example.com/sample",
+        "views": 36800,
+        "orders": 94,
+        "isRoot": true,
+        "hasUnpublishedChanges": true,
+        "publishedAt": "30 Nov 2026",
+        "updated": "15 Dec 2026"
+      },
+      {
+        "id": 1063,
+        "name": "Hossain Traders",
+        "slug": "ruposhi-fashion",
+        "template": "classic",
+        "status": "Returned",
+        "url": "https://example.com/sample",
+        "views": 39100,
+        "orders": 105,
+        "isRoot": true,
+        "hasUnpublishedChanges": true,
+        "publishedAt": "17 Dec 2026",
+        "updated": "14 Dec 2026"
+      },
+      {
+        "id": 1070,
+        "name": "Jamdani House",
+        "slug": "noor-collection",
+        "template": "modern",
+        "status": "Cancelled",
+        "url": "https://example.com/sample",
+        "views": 41400,
+        "orders": 116,
+        "isRoot": true,
+        "hasUnpublishedChanges": true,
+        "publishedAt": "01 Dec 2026",
+        "updated": "13 Dec 2026"
+      },
+      {
+        "id": 1077,
+        "name": "Narsingdi Textile Point",
+        "slug": "shapla-garments",
+        "template": "minimal",
+        "status": "Delivered",
+        "url": "https://example.com/sample",
+        "views": 43700,
+        "orders": 127,
+        "isRoot": true,
+        "hasUnpublishedChanges": true,
+        "publishedAt": "30 Nov 2026",
+        "updated": "12 Dec 2026"
+      }
+    ],
+    "state": "Pending"
+  },
+  "Storefront/Published": {
+    "sf": {
+      "id": 1000,
+      "status": "Pending",
+      "subdomain": "ruposhi-fashion",
+      "subdomainUrl": "ruposhi-fashion",
+      "customDomain": "ruposhi-fashion.example.com",
+      "domainStatus": "ruposhi-fashion.example.com",
+      "domainTxtToken": "ruposhi-fashion.example.com",
+      "customDomainUrl": "ruposhi-fashion.example.com",
+      "publishedAt": "17 Dec 2026",
+      "unpublishedReason": "Customer did not answer",
+      "platformDomain": "ruposhi-fashion.example.com",
+      "serverIp": "203.0.113.10",
+      "cnameTarget": "shops.example.com",
+      "domainLocked": true,
+      "hasPaid": true
+    },
+    "url": "https://example.com/sample"
+  },
+  "Storefront/Settings": {
+    "sf": {
+      "id": 1000,
+      "status": "published",
+      "subdomain": "ruposhi-fashion",
+      "subdomainUrl": "https://ruposhi-fashion.example.com",
+      "customDomain": "ruposhifashion.example.com",
+      "domainStatus": "verified",
+      "domainTxtToken": "sk-verify-8f2k9p",
+      "customDomainUrl": "https://ruposhifashion.example.com",
+      "publishedAt": "17 Dec 2026",
+      "unpublishedReason": null,
+      "platformDomain": "example.com",
+      "serverIp": "203.0.113.10",
+      "cnameTarget": "shops.example.com",
+      "domainLocked": false,
+      "hasPaid": true
+    },
+    "identity": {
+      "display_name": "Ruposhi Fashion House",
+      "logo": null,
+      "logoUrl": null,
+      "theme_color": "#411550"
+    },
+    "contact": {
+      "phone": "01700000000",
+      "whatsapp": "01700000000",
+      "facebook": "https://facebook.com/ruposhifashion.example",
+      "address": "House 12, Road 3, Mirpur 10, Dhaka",
+      "return_policy": "Size or colour problem hole 3 diner moddhe exchange kora jabe. Product unused thakte hobe.",
+      "footer_text": "Ruposhi Fashion House - Mirpur 10, Dhaka. Hotline 01700000000."
+    },
+    "tracking": {
+      "pixel_id": "123456789012345",
+      "ga4_id": "G-ABC123XYZ9",
+      "capi_token_set": true
+    },
+    "charges": {
+      "delivery_inside": 60,
+      "delivery_outside": 120
+    },
+    "presetColors": [
+      "#411550",
+      "#7C2D12",
+      "#14532D",
+      "#1E3A8A",
+      "#831843",
+      "#111827",
+      "#B45309",
+      "#0F766E"
+    ],
+    "imageUsageMb": 184,
+    "imageQuotaMb": 1024,
+    "state": {
+      "mode": "hosted"
+    },
+    "domains": [
+      {
+        "id": 1000,
+        "domain": "ruposhifashion.example.com",
+        "status": "verified",
+        "isPrimary": true,
+        "txtValue": "sk-verify-8f2k9p"
+      },
+      {
+        "id": 1007,
+        "domain": "ruposhi.example.com",
+        "status": "pending",
+        "isPrimary": false,
+        "txtValue": "sk-verify-3m7x1q"
+      }
+    ],
+    "reports": [
+      {
+        "id": 1000,
+        "reason": "Customer could not find the size chart",
+        "status": "closed",
+        "created": "12 Dec 2026"
+      }
+    ],
+    "pageConnected": true
+  },
+  "Storefront/Setup": {
+    "shopName": "Ruposhi Fashion House",
+    "callCenter": {
+      "included": true,
+      "connected": true,
+      "number": "01700000000"
+    }
+  },
+  "Storefront/Wizard": {
+    "sf": {
+      "id": 1000,
+      "status": "Pending",
+      "subdomain": "ruposhi-fashion",
+      "subdomainUrl": "ruposhi-fashion",
+      "customDomain": "ruposhi-fashion.example.com",
+      "domainStatus": "ruposhi-fashion.example.com",
+      "domainTxtToken": "ruposhi-fashion.example.com",
+      "customDomainUrl": "ruposhi-fashion.example.com",
+      "publishedAt": "17 Dec 2026",
+      "unpublishedReason": "Customer did not answer",
+      "platformDomain": "ruposhi-fashion.example.com",
+      "serverIp": "203.0.113.10",
+      "cnameTarget": "shops.example.com",
+      "domainLocked": true,
+      "hasPaid": true,
+      "logoUrl": "https://example.com/sample"
+    },
+    "shopName": "Ruposhi Fashion House",
+    "onboarding": {
+      "step": 6,
+      "payload": "Sample"
+    },
+    "presetColors": "Maroon",
+    "state": "Pending"
+  }
+}

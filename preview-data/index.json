@@ -1,0 +1,908 @@
+{
+  "Account/Status": {
+    "file": "account.json",
+    "component": "Account/Status",
+    "routes": [
+      "GET /account/status"
+    ],
+    "shared": "shared.json"
+  },
+  "Ads/Dashboard": {
+    "file": "ads.json",
+    "component": "Ads/Dashboard",
+    "routes": [
+      "GET /ads"
+    ],
+    "shared": "shared.json"
+  },
+  "Ads/Meta": {
+    "file": "ads.json",
+    "component": "Ads/Meta",
+    "routes": [
+      "GET /ads/meta"
+    ],
+    "shared": "shared.json"
+  },
+  "Ads/Platform": {
+    "file": "ads.json",
+    "component": "Ads/Platform",
+    "routes": [
+      "GET /ads/tiktok",
+      "GET /ads/google"
+    ],
+    "shared": "shared.json"
+  },
+  "Ads/Profit": {
+    "file": "ads.json",
+    "component": "Ads/Profit",
+    "routes": [
+      "GET /ads/ad-profit"
+    ],
+    "shared": "shared.json"
+  },
+  "Ads/RecordSpend": {
+    "file": "ads.json",
+    "component": "Ads/RecordSpend",
+    "routes": [
+      "GET /ads/record-spend"
+    ],
+    "shared": "shared.json"
+  },
+  "Auth/ConfirmPassword": {
+    "file": "auth.json",
+    "component": "Auth/ConfirmPassword",
+    "routes": [
+      "GET /confirm-password"
+    ],
+    "shared": "shared.json"
+  },
+  "Auth/ForgotPassword": {
+    "file": "auth.json",
+    "component": "Auth/ForgotPassword",
+    "routes": [
+      "GET /forgot-password"
+    ],
+    "shared": "shared.json"
+  },
+  "Auth/Login": {
+    "file": "auth.json",
+    "component": "Auth/Login",
+    "routes": [
+      "GET /admin/login"
+    ],
+    "shared": "shared.json"
+  },
+  "Auth/Register": {
+    "file": "auth.json",
+    "component": "Auth/Register",
+    "routes": [
+      "GET /register"
+    ],
+    "shared": "shared.json"
+  },
+  "Auth/ResetPassword": {
+    "file": "auth.json",
+    "component": "Auth/ResetPassword",
+    "routes": [
+      "GET /reset-password/{token}"
+    ],
+    "shared": "shared.json"
+  },
+  "Auth/TotpChallenge": {
+    "file": "auth.json",
+    "component": "Auth/TotpChallenge",
+    "routes": [
+      "GET /totp/challenge"
+    ],
+    "shared": "shared.json"
+  },
+  "Auth/TotpSetup": {
+    "file": "auth.json",
+    "component": "Auth/TotpSetup",
+    "routes": [
+      "GET /totp/setup"
+    ],
+    "shared": "shared.json"
+  },
+  "Auth/VerifyEmail": {
+    "file": "auth.json",
+    "component": "Auth/VerifyEmail",
+    "routes": [
+      "GET /verify-email"
+    ],
+    "shared": "shared.json"
+  },
+  "Auth/VerifyRegistration": {
+    "file": "auth.json",
+    "component": "Auth/VerifyRegistration",
+    "routes": [
+      "GET /register/verify"
+    ],
+    "shared": "shared.json"
+  },
+  "Billing/Index": {
+    "file": "billing.json",
+    "component": "Billing/Index",
+    "routes": [
+      "GET /billing"
+    ],
+    "shared": "shared.json"
+  },
+  "Billing/PaySimulation": {
+    "file": "billing.json",
+    "component": "Billing/PaySimulation",
+    "routes": [
+      "GET /billing/pay/{claim}"
+    ],
+    "shared": "shared.json"
+  },
+  "CallCenter/Dashboard": {
+    "file": "call-center.json",
+    "component": "CallCenter/Dashboard",
+    "routes": [
+      "GET /call-center/dashboard"
+    ],
+    "shared": "shared.json"
+  },
+  "CallCenter/History": {
+    "file": "call-center.json",
+    "component": "CallCenter/History",
+    "routes": [
+      "GET /call-center/history"
+    ],
+    "shared": "shared.json"
+  },
+  "CallCenter/Inactive": {
+    "file": "call-center.json",
+    "component": "CallCenter/Inactive",
+    "routes": [
+      "GET /call-center/dashboard",
+      "GET /call-center/orders",
+      "GET /call-center/missed",
+      "GET /call-center/history",
+      "GET /call-center/report",
+      "GET /call-center/setup",
+      "GET /call-center/auto",
+      "GET /call-center/ai-review",
+      "GET /call-center/team"
+    ],
+    "shared": "shared.json"
+  },
+  "CallCenter/Missed": {
+    "file": "call-center.json",
+    "component": "CallCenter/Missed",
+    "routes": [
+      "GET /call-center/missed"
+    ],
+    "shared": "shared.json"
+  },
+  "CallCenter/Orders": {
+    "file": "call-center.json",
+    "component": "CallCenter/Orders",
+    "routes": [
+      "GET /call-center/orders"
+    ],
+    "shared": "shared.json"
+  },
+  "CallCenter/Report": {
+    "file": "call-center.json",
+    "component": "CallCenter/Report",
+    "routes": [
+      "GET /call-center/report"
+    ],
+    "shared": "shared.json"
+  },
+  "CallCenter/Setup": {
+    "file": "call-center.json",
+    "component": "CallCenter/Setup",
+    "routes": [
+      "GET /call-center/setup"
+    ],
+    "shared": "shared.json"
+  },
+  "Customers/Index": {
+    "file": "customers.json",
+    "component": "Customers/Index",
+    "routes": [
+      "GET /customers"
+    ],
+    "shared": "shared.json"
+  },
+  "Customers/Show": {
+    "file": "customers.json",
+    "component": "Customers/Show",
+    "routes": [
+      "GET /customers/{customer}"
+    ],
+    "shared": "shared.json"
+  },
+  "Customers/Upload": {
+    "file": "customers.json",
+    "component": "Customers/Upload",
+    "routes": [
+      "GET /customers/upload"
+    ],
+    "shared": "shared.json"
+  },
+  "Dashboard": {
+    "file": "dashboard.json",
+    "component": "Dashboard",
+    "routes": [
+      "GET /dashboard"
+    ],
+    "shared": "shared.json"
+  },
+  "Delivery/InvoiceUpload": {
+    "file": "delivery.json",
+    "component": "Delivery/InvoiceUpload",
+    "routes": [
+      "GET /delivery/invoice"
+    ],
+    "shared": "shared.json"
+  },
+  "Delivery/Ledger": {
+    "file": "delivery.json",
+    "component": "Delivery/Ledger",
+    "routes": [
+      "GET /delivery/ledger"
+    ],
+    "shared": "shared.json"
+  },
+  "Delivery/Parcels": {
+    "file": "delivery.json",
+    "component": "Delivery/Parcels",
+    "routes": [
+      "GET /delivery/parcels"
+    ],
+    "shared": "shared.json"
+  },
+  "Delivery/ReadyToShip": {
+    "file": "delivery.json",
+    "component": "Delivery/ReadyToShip",
+    "routes": [
+      "GET /delivery/ready"
+    ],
+    "shared": "shared.json"
+  },
+  "Delivery/Scan": {
+    "file": "delivery.json",
+    "component": "Delivery/Scan",
+    "routes": [
+      "GET /delivery/scan"
+    ],
+    "shared": "shared.json"
+  },
+  "Finance/Accounts": {
+    "file": "finance.json",
+    "component": "Finance/Accounts",
+    "routes": [
+      "GET /finance/accounts"
+    ],
+    "shared": "shared.json"
+  },
+  "Finance/CashFlow": {
+    "file": "finance.json",
+    "component": "Finance/CashFlow",
+    "routes": [
+      "GET /finance/cash-flow"
+    ],
+    "shared": "shared.json"
+  },
+  "Finance/Dashboard": {
+    "file": "finance.json",
+    "component": "Finance/Dashboard",
+    "routes": [
+      "GET /finance"
+    ],
+    "shared": "shared.json"
+  },
+  "Finance/IncomeExpense": {
+    "file": "finance.json",
+    "component": "Finance/IncomeExpense",
+    "routes": [
+      "GET /finance/income-expense"
+    ],
+    "shared": "shared.json"
+  },
+  "Hrm/Attendance": {
+    "file": "hrm.json",
+    "component": "Hrm/Attendance",
+    "routes": [
+      "GET /hrm/attendance"
+    ],
+    "shared": "shared.json"
+  },
+  "Hrm/Dashboard": {
+    "file": "hrm.json",
+    "component": "Hrm/Dashboard",
+    "routes": [
+      "GET /hrm"
+    ],
+    "shared": "shared.json"
+  },
+  "Hrm/Departments": {
+    "file": "hrm.json",
+    "component": "Hrm/Departments",
+    "routes": [
+      "GET /hrm/departments"
+    ],
+    "shared": "shared.json"
+  },
+  "Hrm/Payroll": {
+    "file": "hrm.json",
+    "component": "Hrm/Payroll",
+    "routes": [
+      "GET /hrm/payroll"
+    ],
+    "shared": "shared.json"
+  },
+  "Hrm/Settings": {
+    "file": "hrm.json",
+    "component": "Hrm/Settings",
+    "routes": [
+      "GET /hrm/settings"
+    ],
+    "shared": "shared.json"
+  },
+  "Inventory/AddProduct": {
+    "file": "inventory.json",
+    "component": "Inventory/AddProduct",
+    "routes": [
+      "GET /inventory/products/create"
+    ],
+    "shared": "shared.json"
+  },
+  "Inventory/Branches": {
+    "file": "inventory.json",
+    "component": "Inventory/Branches",
+    "routes": [
+      "GET /inventory/branches"
+    ],
+    "shared": "shared.json"
+  },
+  "Inventory/Dashboard": {
+    "file": "inventory.json",
+    "component": "Inventory/Dashboard",
+    "routes": [
+      "GET /inventory/dashboard"
+    ],
+    "shared": "shared.json"
+  },
+  "Inventory/Ledger": {
+    "file": "inventory.json",
+    "component": "Inventory/Ledger",
+    "routes": [
+      "GET /inventory/ledger"
+    ],
+    "shared": "shared.json"
+  },
+  "Inventory/Products": {
+    "file": "inventory.json",
+    "component": "Inventory/Products",
+    "routes": [
+      "GET /inventory/products"
+    ],
+    "shared": "shared.json"
+  },
+  "Inventory/Warranty": {
+    "file": "inventory.json",
+    "component": "Inventory/Warranty",
+    "routes": [
+      "GET /inventory/warranty"
+    ],
+    "shared": "shared.json"
+  },
+  "Marketing/Automation": {
+    "file": "marketing.json",
+    "component": "Marketing/Automation",
+    "routes": [
+      "GET /marketing"
+    ],
+    "shared": "shared.json"
+  },
+  "Marketing/Growth": {
+    "file": "marketing.json",
+    "component": "Marketing/Growth",
+    "routes": [
+      "GET /marketing/growth"
+    ],
+    "shared": "shared.json"
+  },
+  "Marketing/Report": {
+    "file": "marketing.json",
+    "component": "Marketing/Report",
+    "routes": [
+      "GET /marketing/report"
+    ],
+    "shared": "shared.json"
+  },
+  "Marketing/Sms": {
+    "file": "marketing.json",
+    "component": "Marketing/Sms",
+    "routes": [
+      "GET /marketing/sms"
+    ],
+    "shared": "shared.json"
+  },
+  "Messages/AiActivity": {
+    "file": "messages.json",
+    "component": "Messages/AiActivity",
+    "routes": [
+      "GET /messages/activity"
+    ],
+    "shared": "shared.json"
+  },
+  "Messages/Comments": {
+    "file": "messages.json",
+    "component": "Messages/Comments",
+    "routes": [
+      "GET /messages/comments"
+    ],
+    "shared": "shared.json"
+  },
+  "Messages/Inbox": {
+    "file": "messages.json",
+    "component": "Messages/Inbox",
+    "routes": [
+      "GET /messages/inbox"
+    ],
+    "shared": "shared.json"
+  },
+  "Module/Placeholder": {
+    "file": "module.json",
+    "component": "Module/Placeholder",
+    "routes": [
+      "GET /module/{slug}"
+    ],
+    "shared": "shared.json"
+  },
+  "Orders/AutoCall": {
+    "file": "orders.json",
+    "component": "Orders/AutoCall",
+    "routes": [
+      "GET /orders/autocall"
+    ],
+    "shared": "shared.json"
+  },
+  "Orders/AutoPick": {
+    "file": "orders.json",
+    "component": "Orders/AutoPick",
+    "routes": [
+      "GET /orders/autopick"
+    ],
+    "shared": "shared.json"
+  },
+  "Orders/BlockList": {
+    "file": "orders.json",
+    "component": "Orders/BlockList",
+    "routes": [
+      "GET /orders/block-list"
+    ],
+    "shared": "shared.json"
+  },
+  "Orders/Create": {
+    "file": "orders.json",
+    "component": "Orders/Create",
+    "routes": [
+      "GET /orders/create"
+    ],
+    "shared": "shared.json"
+  },
+  "Orders/Dashboard": {
+    "file": "orders.json",
+    "component": "Orders/Dashboard",
+    "routes": [
+      "GET /orders/dashboard"
+    ],
+    "shared": "shared.json"
+  },
+  "Orders/Index": {
+    "file": "orders.json",
+    "component": "Orders/Index",
+    "routes": [
+      "GET /orders"
+    ],
+    "shared": "shared.json"
+  },
+  "Orders/Invoice": {
+    "file": "orders.json",
+    "component": "Orders/Invoice",
+    "routes": [
+      "GET /orders/{order}/invoice"
+    ],
+    "shared": "shared.json"
+  },
+  "Orders/PackingSlip": {
+    "file": "orders.json",
+    "component": "Orders/PackingSlip",
+    "routes": [
+      "GET /orders/{order}/packing-slip"
+    ],
+    "shared": "shared.json"
+  },
+  "Orders/PosIndex": {
+    "file": "orders.json",
+    "component": "Orders/PosIndex",
+    "routes": [
+      "GET /orders/pos"
+    ],
+    "shared": "shared.json"
+  },
+  "Orders/Preorders": {
+    "file": "orders.json",
+    "component": "Orders/Preorders",
+    "routes": [
+      "GET /orders/preorders"
+    ],
+    "shared": "shared.json"
+  },
+  "Orders/Show": {
+    "file": "orders.json",
+    "component": "Orders/Show",
+    "routes": [
+      "GET /orders/{order}"
+    ],
+    "shared": "shared.json"
+  },
+  "Orders/SuperEdit": {
+    "file": "orders.json",
+    "component": "Orders/SuperEdit",
+    "routes": [
+      "GET /orders/super-edit"
+    ],
+    "shared": "shared.json"
+  },
+  "Platform/AuditLog": {
+    "file": "platform.json",
+    "component": "Platform/AuditLog",
+    "routes": [
+      "GET /admin/audit-log"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/CallCenter/Approvals": {
+    "file": "platform.json",
+    "component": "Platform/CallCenter/Approvals",
+    "routes": [
+      "GET /admin/call-center/approvals"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/CallCenter/Audit": {
+    "file": "platform.json",
+    "component": "Platform/CallCenter/Audit",
+    "routes": [
+      "GET /admin/call-center/activity-log"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/CallCenter/Leads": {
+    "file": "platform.json",
+    "component": "Platform/CallCenter/Leads",
+    "routes": [
+      "GET /admin/call-center/contact-leads"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/CallCenter/Numbers": {
+    "file": "platform.json",
+    "component": "Platform/CallCenter/Numbers",
+    "routes": [
+      "GET /admin/call-center/number-stock"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/CallCenter/Overview": {
+    "file": "platform.json",
+    "component": "Platform/CallCenter/Overview",
+    "routes": [
+      "GET /admin/call-center"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/CallCenter/Pricing": {
+    "file": "platform.json",
+    "component": "Platform/CallCenter/Pricing",
+    "routes": [
+      "GET /admin/call-center/packages-pricing"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/CallCenter/Sellers": {
+    "file": "platform.json",
+    "component": "Platform/CallCenter/Sellers",
+    "routes": [
+      "GET /admin/call-center/sellers"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/CallCenter/Usage": {
+    "file": "platform.json",
+    "component": "Platform/CallCenter/Usage",
+    "routes": [
+      "GET /admin/call-center/usage-reports"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/Claims": {
+    "file": "platform.json",
+    "component": "Platform/Claims",
+    "routes": [
+      "GET /admin/claims"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/Dashboard": {
+    "file": "platform.json",
+    "component": "Platform/Dashboard",
+    "routes": [
+      "GET /dashboard",
+      "GET /admin"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/SellerDetail": {
+    "file": "platform.json",
+    "component": "Platform/SellerDetail",
+    "routes": [
+      "GET /admin/sellers/{business}"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/Sellers": {
+    "file": "platform.json",
+    "component": "Platform/Sellers",
+    "routes": [
+      "GET /admin/sellers"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Platform/Storefronts": {
+    "file": "platform.json",
+    "component": "Platform/Storefronts",
+    "routes": [
+      "GET /admin/storefronts"
+    ],
+    "shared": "shared-platform.json"
+  },
+  "Pos/Index": {
+    "file": "pos.json",
+    "component": "Pos/Index",
+    "routes": [
+      "GET /pos"
+    ],
+    "shared": "shared.json"
+  },
+  "Profile/Edit": {
+    "file": "profile.json",
+    "component": "Profile/Edit",
+    "routes": [
+      "GET /profile"
+    ],
+    "shared": "shared.json"
+  },
+  "Purchase/Create": {
+    "file": "purchase.json",
+    "component": "Purchase/Create",
+    "routes": [
+      "GET /purchases/create"
+    ],
+    "shared": "shared.json"
+  },
+  "Purchase/Dashboard": {
+    "file": "purchase.json",
+    "component": "Purchase/Dashboard",
+    "routes": [
+      "GET /purchase"
+    ],
+    "shared": "shared.json"
+  },
+  "Purchase/Index": {
+    "file": "purchase.json",
+    "component": "Purchase/Index",
+    "routes": [
+      "GET /purchases"
+    ],
+    "shared": "shared.json"
+  },
+  "Purchase/QuickStock": {
+    "file": "purchase.json",
+    "component": "Purchase/QuickStock",
+    "routes": [
+      "GET /purchases/quick"
+    ],
+    "shared": "shared.json"
+  },
+  "Purchase/Receive": {
+    "file": "purchase.json",
+    "component": "Purchase/Receive",
+    "routes": [
+      "GET /purchases/{purchase}/receive"
+    ],
+    "shared": "shared.json"
+  },
+  "Purchase/Show": {
+    "file": "purchase.json",
+    "component": "Purchase/Show",
+    "routes": [
+      "GET /purchases/{purchase}"
+    ],
+    "shared": "shared.json"
+  },
+  "Purchase/Suppliers": {
+    "file": "purchase.json",
+    "component": "Purchase/Suppliers",
+    "routes": [
+      "GET /suppliers"
+    ],
+    "shared": "shared.json"
+  },
+  "Purchase/Voucher": {
+    "file": "purchase.json",
+    "component": "Purchase/Voucher",
+    "routes": [
+      "GET /purchases/{purchase}/voucher"
+    ],
+    "shared": "shared.json"
+  },
+  "Reports/Call": {
+    "file": "reports.json",
+    "component": "Reports/Call",
+    "routes": [
+      "GET /reports/call"
+    ],
+    "shared": "shared.json"
+  },
+  "Reports/Courier": {
+    "file": "reports.json",
+    "component": "Reports/Courier",
+    "routes": [
+      "GET /reports/courier"
+    ],
+    "shared": "shared.json"
+  },
+  "Reports/Customer": {
+    "file": "reports.json",
+    "component": "Reports/Customer",
+    "routes": [
+      "GET /reports/customer"
+    ],
+    "shared": "shared.json"
+  },
+  "Reports/Employee": {
+    "file": "reports.json",
+    "component": "Reports/Employee",
+    "routes": [
+      "GET /reports/employee"
+    ],
+    "shared": "shared.json"
+  },
+  "Reports/Limits": {
+    "file": "reports.json",
+    "component": "Reports/Limits",
+    "routes": [
+      "GET /reports/limits"
+    ],
+    "shared": "shared.json"
+  },
+  "Reports/Order": {
+    "file": "reports.json",
+    "component": "Reports/Order",
+    "routes": [
+      "GET /reports/order"
+    ],
+    "shared": "shared.json"
+  },
+  "Reports/Pl": {
+    "file": "reports.json",
+    "component": "Reports/Pl",
+    "routes": [
+      "GET /reports"
+    ],
+    "shared": "shared.json"
+  },
+  "Reports/Product": {
+    "file": "reports.json",
+    "component": "Reports/Product",
+    "routes": [
+      "GET /reports/product"
+    ],
+    "shared": "shared.json"
+  },
+  "Settings/Index": {
+    "file": "settings.json",
+    "component": "Settings/Index",
+    "routes": [
+      "GET /settings"
+    ],
+    "shared": "shared.json"
+  },
+  "Storefront/Connect": {
+    "file": "storefront.json",
+    "component": "Storefront/Connect",
+    "routes": [
+      "GET /storefront/connect"
+    ],
+    "shared": "shared.json"
+  },
+  "Storefront/Editor": {
+    "file": "storefront.json",
+    "component": "Storefront/Editor",
+    "routes": [
+      "GET /storefront/pages/{page}/edit"
+    ],
+    "shared": "shared.json"
+  },
+  "Storefront/Overview": {
+    "file": "storefront.json",
+    "component": "Storefront/Overview",
+    "routes": [
+      "GET /storefront"
+    ],
+    "shared": "shared.json"
+  },
+  "Storefront/Pages": {
+    "file": "storefront.json",
+    "component": "Storefront/Pages",
+    "routes": [
+      "GET /storefront/pages"
+    ],
+    "shared": "shared.json"
+  },
+  "Storefront/Published": {
+    "file": "storefront.json",
+    "component": "Storefront/Published",
+    "routes": [
+      "GET /storefront/published"
+    ],
+    "shared": "shared.json"
+  },
+  "Storefront/Settings": {
+    "file": "storefront.json",
+    "component": "Storefront/Settings",
+    "routes": [
+      "GET /storefront/settings"
+    ],
+    "shared": "shared.json"
+  },
+  "Storefront/Setup": {
+    "file": "storefront.json",
+    "component": "Storefront/Setup",
+    "routes": [
+      "GET /storefront/setup"
+    ],
+    "shared": "shared.json"
+  },
+  "Storefront/Wizard": {
+    "file": "storefront.json",
+    "component": "Storefront/Wizard",
+    "routes": [
+      "GET /storefront/wizard"
+    ],
+    "shared": "shared.json"
+  },
+  "WorkInbox/Control": {
+    "file": "work-inbox.json",
+    "component": "WorkInbox/Control",
+    "routes": [
+      "GET /work-inbox/control"
+    ],
+    "shared": "shared.json"
+  },
+  "WorkInbox/MyWork": {
+    "file": "work-inbox.json",
+    "component": "WorkInbox/MyWork",
+    "routes": [
+      "GET /work-inbox/my"
+    ],
+    "shared": "shared.json"
+  },
+  "WorkInbox/Settings": {
+    "file": "work-inbox.json",
+    "component": "WorkInbox/Settings",
+    "routes": [
+      "GET /work-inbox/settings"
+    ],
+    "shared": "shared.json"
+  }
+}

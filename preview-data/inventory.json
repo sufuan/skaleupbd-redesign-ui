@@ -1,0 +1,3743 @@
+{
+  "Inventory/AddProduct": {
+    "categories": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "brands": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "allProducts": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400"
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "sku": "SKU-2411"
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "sku": "SKU-2422"
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433"
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "sku": "SKU-2444"
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455"
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "sku": "SKU-2466"
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "sku": "SKU-2477"
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "sku": "SKU-2488"
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "sku": "SKU-2499"
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510"
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "sku": "SKU-2521"
+      }
+    ],
+    "businessName": "Ruposhi Fashion House"
+  },
+  "Inventory/Branches": {
+    "branches": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "type": "order",
+        "address": "House 12, Road 3, Mirpur 10, Dhaka",
+        "phone": "01700000000",
+        "products_count": 14,
+        "total_qty": 850,
+        "is_active": true
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "type": "delivery",
+        "address": "House 13, Road 4, Uttara Sector 7, Chattogram",
+        "phone": "01700000013",
+        "products_count": 27,
+        "total_qty": 1220,
+        "is_active": true
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "type": "payment",
+        "address": "House 14, Road 5, Dhanmondi 27, Khulna",
+        "phone": "01700000026",
+        "products_count": 40,
+        "total_qty": 1590,
+        "is_active": true
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "type": "stock",
+        "address": "House 15, Road 6, Mohammadpur, Rajshahi",
+        "phone": "01700000039",
+        "products_count": 53,
+        "total_qty": 1960,
+        "is_active": true
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "type": "order",
+        "address": "House 16, Road 7, Badda, Sylhet",
+        "phone": "01700000042",
+        "products_count": 66,
+        "total_qty": 2330,
+        "is_active": false
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "type": "delivery",
+        "address": "House 17, Road 8, Agrabad, Barishal",
+        "phone": "01700000055",
+        "products_count": 79,
+        "total_qty": 2700,
+        "is_active": true
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "type": "payment",
+        "address": "House 18, Road 9, Sonadanga, Rangpur",
+        "phone": "01700000068",
+        "products_count": 92,
+        "total_qty": 3070,
+        "is_active": true
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "type": "stock",
+        "address": "House 19, Road 10, Shaheb Bazar, Cumilla",
+        "phone": "01700000071",
+        "products_count": 105,
+        "total_qty": 3440,
+        "is_active": true
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "type": "order",
+        "address": "House 20, Road 11, Zindabazar, Narayanganj",
+        "phone": "01700000084",
+        "products_count": 118,
+        "total_qty": 3810,
+        "is_active": true
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "type": "delivery",
+        "address": "House 21, Road 3, Nathullabad, Gazipur",
+        "phone": "01700000097",
+        "products_count": 131,
+        "total_qty": 980,
+        "is_active": false
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "type": "payment",
+        "address": "House 22, Road 4, Dhap, Mymensingh",
+        "phone": "01700000000",
+        "products_count": 144,
+        "total_qty": 1350,
+        "is_active": true
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "type": "stock",
+        "address": "House 23, Road 5, Kandirpar, Bogura",
+        "phone": "01700000013",
+        "products_count": 157,
+        "total_qty": 1720,
+        "is_active": true
+      }
+    ],
+    "stats": {
+      "branches": "Main Warehouse - Mirpur",
+      "stores": 6,
+      "warehouses": "Main Warehouse - Mirpur",
+      "central": 6
+    },
+    "branchStockEnabled": true,
+    "cartonsEnabled": true,
+    "transfers": [
+      {
+        "id": 1000,
+        "from_branch_id": 1003,
+        "to_branch_id": 1003,
+        "product_id": 1003,
+        "qty": 4,
+        "cartons": 8,
+        "status": "Pending",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "created_at": "2026-12-17T10:00:00+06:00"
+      },
+      {
+        "id": 1007,
+        "from_branch_id": 1010,
+        "to_branch_id": 1010,
+        "product_id": 1010,
+        "qty": 13,
+        "cartons": 25,
+        "status": "Processing",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "created_at": "2026-12-16T11:13:00+06:00"
+      },
+      {
+        "id": 1014,
+        "from_branch_id": 1017,
+        "to_branch_id": 1017,
+        "product_id": 1017,
+        "qty": 22,
+        "cartons": 42,
+        "status": "Shipped",
+        "note": "Size L available ache, order confirm korbo?",
+        "created_at": "2026-12-15T12:26:00+06:00"
+      },
+      {
+        "id": 1021,
+        "from_branch_id": 1024,
+        "to_branch_id": 1024,
+        "product_id": 1024,
+        "qty": 31,
+        "cartons": 59,
+        "status": "Delivered",
+        "note": "Please call before delivery.",
+        "created_at": "2026-12-14T13:39:00+06:00"
+      },
+      {
+        "id": 1028,
+        "from_branch_id": 1031,
+        "to_branch_id": 1031,
+        "product_id": 1031,
+        "qty": 40,
+        "cartons": 76,
+        "status": "Delivered",
+        "note": "Repeat customer, handle with care.",
+        "created_at": "2026-12-13T14:52:00+06:00"
+      },
+      {
+        "id": 1035,
+        "from_branch_id": 1038,
+        "to_branch_id": 1038,
+        "product_id": 1038,
+        "qty": 49,
+        "cartons": 93,
+        "status": "Processing",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "created_at": "2026-12-12T15:05:00+06:00"
+      },
+      {
+        "id": 1042,
+        "from_branch_id": 1045,
+        "to_branch_id": 1045,
+        "product_id": 1045,
+        "qty": 58,
+        "cartons": 110,
+        "status": "Shipped",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "created_at": "2026-12-11T16:18:00+06:00"
+      },
+      {
+        "id": 1049,
+        "from_branch_id": 1052,
+        "to_branch_id": 1052,
+        "product_id": 1052,
+        "qty": 67,
+        "cartons": 127,
+        "status": "Pending",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "created_at": "2026-12-10T17:31:00+06:00"
+      },
+      {
+        "id": 1056,
+        "from_branch_id": 1059,
+        "to_branch_id": 1059,
+        "product_id": 1059,
+        "qty": 76,
+        "cartons": 144,
+        "status": "Delivered",
+        "note": "Size L available ache, order confirm korbo?",
+        "created_at": "2026-12-09T18:44:00+06:00"
+      },
+      {
+        "id": 1063,
+        "from_branch_id": 1066,
+        "to_branch_id": 1066,
+        "product_id": 1066,
+        "qty": 85,
+        "cartons": 161,
+        "status": "Returned",
+        "note": "Please call before delivery.",
+        "created_at": "2026-12-08T19:57:00+06:00"
+      },
+      {
+        "id": 1070,
+        "from_branch_id": 1073,
+        "to_branch_id": 1073,
+        "product_id": 1073,
+        "qty": 94,
+        "cartons": 178,
+        "status": "Cancelled",
+        "note": "Repeat customer, handle with care.",
+        "created_at": "2026-12-07T10:10:00+06:00"
+      },
+      {
+        "id": 1077,
+        "from_branch_id": 1080,
+        "to_branch_id": 1080,
+        "product_id": 1080,
+        "qty": 103,
+        "cartons": 195,
+        "status": "Delivered",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "created_at": "2026-12-06T11:23:00+06:00"
+      }
+    ],
+    "products": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400",
+        "stock_qty": 4
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "sku": "SKU-2411",
+        "stock_qty": 13
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "sku": "SKU-2422",
+        "stock_qty": 22
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433",
+        "stock_qty": 31
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "sku": "SKU-2444",
+        "stock_qty": 40
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455",
+        "stock_qty": 49
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "sku": "SKU-2466",
+        "stock_qty": 58
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "sku": "SKU-2477",
+        "stock_qty": 67
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "sku": "SKU-2488",
+        "stock_qty": 76
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "sku": "SKU-2499",
+        "stock_qty": 85
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510",
+        "stock_qty": 94
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "sku": "SKU-2521",
+        "stock_qty": 103
+      }
+    ]
+  },
+  "Inventory/Dashboard": {
+    "health": {
+      "total": 850,
+      "healthy": 186,
+      "low": 6,
+      "out": 18450,
+      "negative": 186
+    },
+    "movement": {
+      "sold": 186,
+      "purchased": 186,
+      "returns": 186,
+      "net": 18450,
+      "count": 6
+    },
+    "attention": [
+      {
+        "text": "Customer confirmed on call, deliver after 4 PM.",
+        "product_id": 1003
+      },
+      {
+        "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "product_id": 1010
+      },
+      {
+        "text": "Size L available ache, order confirm korbo?",
+        "product_id": 1017
+      },
+      {
+        "text": "Please call before delivery.",
+        "product_id": 1024
+      },
+      {
+        "text": "Repeat customer, handle with care.",
+        "product_id": 1031
+      },
+      {
+        "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "product_id": 1038
+      },
+      {
+        "text": "Customer confirmed on call, deliver after 4 PM.",
+        "product_id": 1045
+      },
+      {
+        "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "product_id": 1052
+      },
+      {
+        "text": "Size L available ache, order confirm korbo?",
+        "product_id": 1059
+      },
+      {
+        "text": "Please call before delivery.",
+        "product_id": 1066
+      },
+      {
+        "text": "Repeat customer, handle with care.",
+        "product_id": 1073
+      },
+      {
+        "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "product_id": 1080
+      }
+    ],
+    "lowStock": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400",
+        "barcode": 850,
+        "price": 850,
+        "cost": 850,
+        "original_price": 850,
+        "offer_price": 850,
+        "offer_starts_at": "2026-12-17T10:00:00+06:00",
+        "offer_ends_at": "2026-12-17T10:00:00+06:00",
+        "aliases": "Sample",
+        "max_discount_pct": 58.4,
+        "ai_score": 72,
+        "ai_missing": "Sample",
+        "stock_qty": 4,
+        "reserved_qty": 4,
+        "available": 6,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 4,
+        "featured": true,
+        "type": "order",
+        "image": null,
+        "gallery": "Sample",
+        "category_id": 1003,
+        "brand_id": 1003,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Customer confirmed on call, deliver after 4 PM.",
+        "long_description": "Customer confirmed on call, deliver after 4 PM.",
+        "shipping_note": "Customer confirmed on call, deliver after 4 PM.",
+        "admin_note": "Customer confirmed on call, deliver after 4 PM.",
+        "warranty_policy": "Sample",
+        "warranty_coverage": 6
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "sku": "SKU-2411",
+        "barcode": 1220,
+        "price": 1220,
+        "cost": 1220,
+        "original_price": 1220,
+        "offer_price": 1220,
+        "offer_starts_at": "2026-12-16T11:13:00+06:00",
+        "offer_ends_at": "2026-12-16T11:13:00+06:00",
+        "aliases": "Regular",
+        "max_discount_pct": 67.4,
+        "ai_score": 75,
+        "ai_missing": "Regular",
+        "stock_qty": 13,
+        "reserved_qty": 13,
+        "available": 17,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 13,
+        "featured": true,
+        "type": "delivery",
+        "image": null,
+        "gallery": "Regular",
+        "category_id": 1010,
+        "brand_id": 1010,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "long_description": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "shipping_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "admin_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "warranty_policy": "Regular",
+        "warranty_coverage": 17
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "sku": "SKU-2422",
+        "barcode": 1590,
+        "price": 1590,
+        "cost": 1590,
+        "original_price": 1590,
+        "offer_price": 1590,
+        "offer_starts_at": "2026-12-15T12:26:00+06:00",
+        "offer_ends_at": "2026-12-15T12:26:00+06:00",
+        "aliases": "Standard",
+        "max_discount_pct": 76.4,
+        "ai_score": 78,
+        "ai_missing": "Standard",
+        "stock_qty": 22,
+        "reserved_qty": 22,
+        "available": 28,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 22,
+        "featured": true,
+        "type": "payment",
+        "image": null,
+        "gallery": "Standard",
+        "category_id": 1017,
+        "brand_id": 1017,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Size L available ache, order confirm korbo?",
+        "long_description": "Size L available ache, order confirm korbo?",
+        "shipping_note": "Size L available ache, order confirm korbo?",
+        "admin_note": "Size L available ache, order confirm korbo?",
+        "warranty_policy": "Standard",
+        "warranty_coverage": 28
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433",
+        "barcode": 1960,
+        "price": 1960,
+        "cost": 1960,
+        "original_price": 1960,
+        "offer_price": 1960,
+        "offer_starts_at": "2026-12-14T13:39:00+06:00",
+        "offer_ends_at": "2026-12-14T13:39:00+06:00",
+        "aliases": "General",
+        "max_discount_pct": 85.4,
+        "ai_score": 81,
+        "ai_missing": "General",
+        "stock_qty": 31,
+        "reserved_qty": 31,
+        "available": 39,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 31,
+        "featured": true,
+        "type": "stock",
+        "image": null,
+        "gallery": "General",
+        "category_id": 1024,
+        "brand_id": 1024,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Please call before delivery.",
+        "long_description": "Please call before delivery.",
+        "shipping_note": "Please call before delivery.",
+        "admin_note": "Please call before delivery.",
+        "warranty_policy": "General",
+        "warranty_coverage": 39
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "sku": "SKU-2444",
+        "barcode": 2330,
+        "price": 2330,
+        "cost": 2330,
+        "original_price": 2330,
+        "offer_price": 2330,
+        "offer_starts_at": "2026-12-13T14:52:00+06:00",
+        "offer_ends_at": "2026-12-13T14:52:00+06:00",
+        "aliases": "Sample",
+        "max_discount_pct": 94.4,
+        "ai_score": 84,
+        "ai_missing": "Sample",
+        "stock_qty": 40,
+        "reserved_qty": 40,
+        "available": 50,
+        "has_variants": false,
+        "is_active": false,
+        "manage_stock": false,
+        "alert_qty": 40,
+        "featured": false,
+        "type": "order",
+        "image": null,
+        "gallery": "Sample",
+        "category_id": 1031,
+        "brand_id": 1031,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Repeat customer, handle with care.",
+        "long_description": "Repeat customer, handle with care.",
+        "shipping_note": "Repeat customer, handle with care.",
+        "admin_note": "Repeat customer, handle with care.",
+        "warranty_policy": "Sample",
+        "warranty_coverage": 50
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455",
+        "barcode": 2700,
+        "price": 2700,
+        "cost": 2700,
+        "original_price": 2700,
+        "offer_price": 2700,
+        "offer_starts_at": "2026-12-12T15:05:00+06:00",
+        "offer_ends_at": "2026-12-12T15:05:00+06:00",
+        "aliases": "Regular",
+        "max_discount_pct": 65.4,
+        "ai_score": 87,
+        "ai_missing": "Regular",
+        "stock_qty": 49,
+        "reserved_qty": 49,
+        "available": 61,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 49,
+        "featured": true,
+        "type": "delivery",
+        "image": null,
+        "gallery": "Regular",
+        "category_id": 1038,
+        "brand_id": 1038,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "long_description": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "shipping_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "admin_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "warranty_policy": "Regular",
+        "warranty_coverage": 61
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "sku": "SKU-2466",
+        "barcode": 3070,
+        "price": 3070,
+        "cost": 3070,
+        "original_price": 3070,
+        "offer_price": 3070,
+        "offer_starts_at": "2026-12-11T16:18:00+06:00",
+        "offer_ends_at": "2026-12-11T16:18:00+06:00",
+        "aliases": "Standard",
+        "max_discount_pct": 74.4,
+        "ai_score": 90,
+        "ai_missing": "Standard",
+        "stock_qty": 58,
+        "reserved_qty": 58,
+        "available": 72,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 58,
+        "featured": true,
+        "type": "payment",
+        "image": null,
+        "gallery": "Standard",
+        "category_id": 1045,
+        "brand_id": 1045,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Customer confirmed on call, deliver after 4 PM.",
+        "long_description": "Customer confirmed on call, deliver after 4 PM.",
+        "shipping_note": "Customer confirmed on call, deliver after 4 PM.",
+        "admin_note": "Customer confirmed on call, deliver after 4 PM.",
+        "warranty_policy": "Standard",
+        "warranty_coverage": 72
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "sku": "SKU-2477",
+        "barcode": 3440,
+        "price": 3440,
+        "cost": 3440,
+        "original_price": 3440,
+        "offer_price": 3440,
+        "offer_starts_at": "2026-12-10T17:31:00+06:00",
+        "offer_ends_at": "2026-12-10T17:31:00+06:00",
+        "aliases": "General",
+        "max_discount_pct": 83.4,
+        "ai_score": 93,
+        "ai_missing": "General",
+        "stock_qty": 67,
+        "reserved_qty": 67,
+        "available": 83,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 67,
+        "featured": true,
+        "type": "stock",
+        "image": null,
+        "gallery": "General",
+        "category_id": 1052,
+        "brand_id": 1052,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "long_description": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "shipping_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "admin_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "warranty_policy": "General",
+        "warranty_coverage": 83
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "sku": "SKU-2488",
+        "barcode": 3810,
+        "price": 3810,
+        "cost": 3810,
+        "original_price": 3810,
+        "offer_price": 3810,
+        "offer_starts_at": "2026-12-09T18:44:00+06:00",
+        "offer_ends_at": "2026-12-09T18:44:00+06:00",
+        "aliases": "Sample",
+        "max_discount_pct": 92.4,
+        "ai_score": 96,
+        "ai_missing": "Sample",
+        "stock_qty": 76,
+        "reserved_qty": 76,
+        "available": 94,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 76,
+        "featured": true,
+        "type": "order",
+        "image": null,
+        "gallery": "Sample",
+        "category_id": 1059,
+        "brand_id": 1059,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Size L available ache, order confirm korbo?",
+        "long_description": "Size L available ache, order confirm korbo?",
+        "shipping_note": "Size L available ache, order confirm korbo?",
+        "admin_note": "Size L available ache, order confirm korbo?",
+        "warranty_policy": "Sample",
+        "warranty_coverage": 94
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "sku": "SKU-2499",
+        "barcode": 980,
+        "price": 980,
+        "cost": 980,
+        "original_price": 980,
+        "offer_price": 980,
+        "offer_starts_at": "2026-12-08T19:57:00+06:00",
+        "offer_ends_at": "2026-12-08T19:57:00+06:00",
+        "aliases": "Regular",
+        "max_discount_pct": 63.4,
+        "ai_score": 73,
+        "ai_missing": "Regular",
+        "stock_qty": 85,
+        "reserved_qty": 85,
+        "available": 105,
+        "has_variants": false,
+        "is_active": false,
+        "manage_stock": false,
+        "alert_qty": 85,
+        "featured": false,
+        "type": "delivery",
+        "image": null,
+        "gallery": "Regular",
+        "category_id": 1066,
+        "brand_id": 1066,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Please call before delivery.",
+        "long_description": "Please call before delivery.",
+        "shipping_note": "Please call before delivery.",
+        "admin_note": "Please call before delivery.",
+        "warranty_policy": "Regular",
+        "warranty_coverage": 105
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510",
+        "barcode": 1350,
+        "price": 1350,
+        "cost": 1350,
+        "original_price": 1350,
+        "offer_price": 1350,
+        "offer_starts_at": "2026-12-07T10:10:00+06:00",
+        "offer_ends_at": "2026-12-07T10:10:00+06:00",
+        "aliases": "Standard",
+        "max_discount_pct": 72.4,
+        "ai_score": 76,
+        "ai_missing": "Standard",
+        "stock_qty": 94,
+        "reserved_qty": 94,
+        "available": 116,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 94,
+        "featured": true,
+        "type": "payment",
+        "image": null,
+        "gallery": "Standard",
+        "category_id": 1073,
+        "brand_id": 1073,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Repeat customer, handle with care.",
+        "long_description": "Repeat customer, handle with care.",
+        "shipping_note": "Repeat customer, handle with care.",
+        "admin_note": "Repeat customer, handle with care.",
+        "warranty_policy": "Standard",
+        "warranty_coverage": 116
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "sku": "SKU-2521",
+        "barcode": 1720,
+        "price": 1720,
+        "cost": 1720,
+        "original_price": 1720,
+        "offer_price": 1720,
+        "offer_starts_at": "2026-12-06T11:23:00+06:00",
+        "offer_ends_at": "2026-12-06T11:23:00+06:00",
+        "aliases": "General",
+        "max_discount_pct": 81.4,
+        "ai_score": 79,
+        "ai_missing": "General",
+        "stock_qty": 103,
+        "reserved_qty": 103,
+        "available": 127,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 103,
+        "featured": true,
+        "type": "stock",
+        "image": null,
+        "gallery": "General",
+        "category_id": 1080,
+        "brand_id": 1080,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "long_description": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "shipping_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "admin_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "warranty_policy": "General",
+        "warranty_coverage": 127
+      }
+    ],
+    "outStock": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400",
+        "barcode": 850,
+        "price": 850,
+        "cost": 850,
+        "original_price": 850,
+        "offer_price": 850,
+        "offer_starts_at": "2026-12-17T10:00:00+06:00",
+        "offer_ends_at": "2026-12-17T10:00:00+06:00",
+        "aliases": "Sample",
+        "max_discount_pct": 58.4,
+        "ai_score": 72,
+        "ai_missing": "Sample",
+        "stock_qty": 4,
+        "reserved_qty": 4,
+        "available": 6,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 4,
+        "featured": true,
+        "type": "order",
+        "image": null,
+        "gallery": "Sample",
+        "category_id": 1003,
+        "brand_id": 1003,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Customer confirmed on call, deliver after 4 PM.",
+        "long_description": "Customer confirmed on call, deliver after 4 PM.",
+        "shipping_note": "Customer confirmed on call, deliver after 4 PM.",
+        "admin_note": "Customer confirmed on call, deliver after 4 PM.",
+        "warranty_policy": "Sample",
+        "warranty_coverage": 6
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "sku": "SKU-2411",
+        "barcode": 1220,
+        "price": 1220,
+        "cost": 1220,
+        "original_price": 1220,
+        "offer_price": 1220,
+        "offer_starts_at": "2026-12-16T11:13:00+06:00",
+        "offer_ends_at": "2026-12-16T11:13:00+06:00",
+        "aliases": "Regular",
+        "max_discount_pct": 67.4,
+        "ai_score": 75,
+        "ai_missing": "Regular",
+        "stock_qty": 13,
+        "reserved_qty": 13,
+        "available": 17,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 13,
+        "featured": true,
+        "type": "delivery",
+        "image": null,
+        "gallery": "Regular",
+        "category_id": 1010,
+        "brand_id": 1010,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "long_description": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "shipping_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "admin_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "warranty_policy": "Regular",
+        "warranty_coverage": 17
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "sku": "SKU-2422",
+        "barcode": 1590,
+        "price": 1590,
+        "cost": 1590,
+        "original_price": 1590,
+        "offer_price": 1590,
+        "offer_starts_at": "2026-12-15T12:26:00+06:00",
+        "offer_ends_at": "2026-12-15T12:26:00+06:00",
+        "aliases": "Standard",
+        "max_discount_pct": 76.4,
+        "ai_score": 78,
+        "ai_missing": "Standard",
+        "stock_qty": 22,
+        "reserved_qty": 22,
+        "available": 28,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 22,
+        "featured": true,
+        "type": "payment",
+        "image": null,
+        "gallery": "Standard",
+        "category_id": 1017,
+        "brand_id": 1017,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Size L available ache, order confirm korbo?",
+        "long_description": "Size L available ache, order confirm korbo?",
+        "shipping_note": "Size L available ache, order confirm korbo?",
+        "admin_note": "Size L available ache, order confirm korbo?",
+        "warranty_policy": "Standard",
+        "warranty_coverage": 28
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433",
+        "barcode": 1960,
+        "price": 1960,
+        "cost": 1960,
+        "original_price": 1960,
+        "offer_price": 1960,
+        "offer_starts_at": "2026-12-14T13:39:00+06:00",
+        "offer_ends_at": "2026-12-14T13:39:00+06:00",
+        "aliases": "General",
+        "max_discount_pct": 85.4,
+        "ai_score": 81,
+        "ai_missing": "General",
+        "stock_qty": 31,
+        "reserved_qty": 31,
+        "available": 39,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 31,
+        "featured": true,
+        "type": "stock",
+        "image": null,
+        "gallery": "General",
+        "category_id": 1024,
+        "brand_id": 1024,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Please call before delivery.",
+        "long_description": "Please call before delivery.",
+        "shipping_note": "Please call before delivery.",
+        "admin_note": "Please call before delivery.",
+        "warranty_policy": "General",
+        "warranty_coverage": 39
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "sku": "SKU-2444",
+        "barcode": 2330,
+        "price": 2330,
+        "cost": 2330,
+        "original_price": 2330,
+        "offer_price": 2330,
+        "offer_starts_at": "2026-12-13T14:52:00+06:00",
+        "offer_ends_at": "2026-12-13T14:52:00+06:00",
+        "aliases": "Sample",
+        "max_discount_pct": 94.4,
+        "ai_score": 84,
+        "ai_missing": "Sample",
+        "stock_qty": 40,
+        "reserved_qty": 40,
+        "available": 50,
+        "has_variants": false,
+        "is_active": false,
+        "manage_stock": false,
+        "alert_qty": 40,
+        "featured": false,
+        "type": "order",
+        "image": null,
+        "gallery": "Sample",
+        "category_id": 1031,
+        "brand_id": 1031,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Repeat customer, handle with care.",
+        "long_description": "Repeat customer, handle with care.",
+        "shipping_note": "Repeat customer, handle with care.",
+        "admin_note": "Repeat customer, handle with care.",
+        "warranty_policy": "Sample",
+        "warranty_coverage": 50
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455",
+        "barcode": 2700,
+        "price": 2700,
+        "cost": 2700,
+        "original_price": 2700,
+        "offer_price": 2700,
+        "offer_starts_at": "2026-12-12T15:05:00+06:00",
+        "offer_ends_at": "2026-12-12T15:05:00+06:00",
+        "aliases": "Regular",
+        "max_discount_pct": 65.4,
+        "ai_score": 87,
+        "ai_missing": "Regular",
+        "stock_qty": 49,
+        "reserved_qty": 49,
+        "available": 61,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 49,
+        "featured": true,
+        "type": "delivery",
+        "image": null,
+        "gallery": "Regular",
+        "category_id": 1038,
+        "brand_id": 1038,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "long_description": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "shipping_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "admin_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "warranty_policy": "Regular",
+        "warranty_coverage": 61
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "sku": "SKU-2466",
+        "barcode": 3070,
+        "price": 3070,
+        "cost": 3070,
+        "original_price": 3070,
+        "offer_price": 3070,
+        "offer_starts_at": "2026-12-11T16:18:00+06:00",
+        "offer_ends_at": "2026-12-11T16:18:00+06:00",
+        "aliases": "Standard",
+        "max_discount_pct": 74.4,
+        "ai_score": 90,
+        "ai_missing": "Standard",
+        "stock_qty": 58,
+        "reserved_qty": 58,
+        "available": 72,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 58,
+        "featured": true,
+        "type": "payment",
+        "image": null,
+        "gallery": "Standard",
+        "category_id": 1045,
+        "brand_id": 1045,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Customer confirmed on call, deliver after 4 PM.",
+        "long_description": "Customer confirmed on call, deliver after 4 PM.",
+        "shipping_note": "Customer confirmed on call, deliver after 4 PM.",
+        "admin_note": "Customer confirmed on call, deliver after 4 PM.",
+        "warranty_policy": "Standard",
+        "warranty_coverage": 72
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "sku": "SKU-2477",
+        "barcode": 3440,
+        "price": 3440,
+        "cost": 3440,
+        "original_price": 3440,
+        "offer_price": 3440,
+        "offer_starts_at": "2026-12-10T17:31:00+06:00",
+        "offer_ends_at": "2026-12-10T17:31:00+06:00",
+        "aliases": "General",
+        "max_discount_pct": 83.4,
+        "ai_score": 93,
+        "ai_missing": "General",
+        "stock_qty": 67,
+        "reserved_qty": 67,
+        "available": 83,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 67,
+        "featured": true,
+        "type": "stock",
+        "image": null,
+        "gallery": "General",
+        "category_id": 1052,
+        "brand_id": 1052,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "long_description": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "shipping_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "admin_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "warranty_policy": "General",
+        "warranty_coverage": 83
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "sku": "SKU-2488",
+        "barcode": 3810,
+        "price": 3810,
+        "cost": 3810,
+        "original_price": 3810,
+        "offer_price": 3810,
+        "offer_starts_at": "2026-12-09T18:44:00+06:00",
+        "offer_ends_at": "2026-12-09T18:44:00+06:00",
+        "aliases": "Sample",
+        "max_discount_pct": 92.4,
+        "ai_score": 96,
+        "ai_missing": "Sample",
+        "stock_qty": 76,
+        "reserved_qty": 76,
+        "available": 94,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 76,
+        "featured": true,
+        "type": "order",
+        "image": null,
+        "gallery": "Sample",
+        "category_id": 1059,
+        "brand_id": 1059,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Size L available ache, order confirm korbo?",
+        "long_description": "Size L available ache, order confirm korbo?",
+        "shipping_note": "Size L available ache, order confirm korbo?",
+        "admin_note": "Size L available ache, order confirm korbo?",
+        "warranty_policy": "Sample",
+        "warranty_coverage": 94
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "sku": "SKU-2499",
+        "barcode": 980,
+        "price": 980,
+        "cost": 980,
+        "original_price": 980,
+        "offer_price": 980,
+        "offer_starts_at": "2026-12-08T19:57:00+06:00",
+        "offer_ends_at": "2026-12-08T19:57:00+06:00",
+        "aliases": "Regular",
+        "max_discount_pct": 63.4,
+        "ai_score": 73,
+        "ai_missing": "Regular",
+        "stock_qty": 85,
+        "reserved_qty": 85,
+        "available": 105,
+        "has_variants": false,
+        "is_active": false,
+        "manage_stock": false,
+        "alert_qty": 85,
+        "featured": false,
+        "type": "delivery",
+        "image": null,
+        "gallery": "Regular",
+        "category_id": 1066,
+        "brand_id": 1066,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Please call before delivery.",
+        "long_description": "Please call before delivery.",
+        "shipping_note": "Please call before delivery.",
+        "admin_note": "Please call before delivery.",
+        "warranty_policy": "Regular",
+        "warranty_coverage": 105
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510",
+        "barcode": 1350,
+        "price": 1350,
+        "cost": 1350,
+        "original_price": 1350,
+        "offer_price": 1350,
+        "offer_starts_at": "2026-12-07T10:10:00+06:00",
+        "offer_ends_at": "2026-12-07T10:10:00+06:00",
+        "aliases": "Standard",
+        "max_discount_pct": 72.4,
+        "ai_score": 76,
+        "ai_missing": "Standard",
+        "stock_qty": 94,
+        "reserved_qty": 94,
+        "available": 116,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 94,
+        "featured": true,
+        "type": "payment",
+        "image": null,
+        "gallery": "Standard",
+        "category_id": 1073,
+        "brand_id": 1073,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "Repeat customer, handle with care.",
+        "long_description": "Repeat customer, handle with care.",
+        "shipping_note": "Repeat customer, handle with care.",
+        "admin_note": "Repeat customer, handle with care.",
+        "warranty_policy": "Standard",
+        "warranty_coverage": 116
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "sku": "SKU-2521",
+        "barcode": 1720,
+        "price": 1720,
+        "cost": 1720,
+        "original_price": 1720,
+        "offer_price": 1720,
+        "offer_starts_at": "2026-12-06T11:23:00+06:00",
+        "offer_ends_at": "2026-12-06T11:23:00+06:00",
+        "aliases": "General",
+        "max_discount_pct": 81.4,
+        "ai_score": 79,
+        "ai_missing": "General",
+        "stock_qty": 103,
+        "reserved_qty": 103,
+        "available": 127,
+        "has_variants": true,
+        "is_active": true,
+        "manage_stock": true,
+        "alert_qty": 103,
+        "featured": true,
+        "type": "stock",
+        "image": null,
+        "gallery": "General",
+        "category_id": 1080,
+        "brand_id": 1080,
+        "weight": 0.5,
+        "weight_unit": 0.5,
+        "short_description": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "long_description": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "shipping_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "admin_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "warranty_policy": "General",
+        "warranty_coverage": 127
+      }
+    ],
+    "allProducts": [
+      {
+        "sku": "SKU-2400",
+        "name": "Cotton Three Piece - Maroon",
+        "id": 1000,
+        "stock_qty": 4,
+        "available": true,
+        "alert_qty": 4,
+        "category_id": 1003,
+        "price": 850,
+        "cost": 850
+      },
+      {
+        "sku": "SKU-2411",
+        "name": "Men's Panjabi - White",
+        "id": 1007,
+        "stock_qty": 13,
+        "available": true,
+        "alert_qty": 13,
+        "category_id": 1010,
+        "price": 1220,
+        "cost": 1220
+      },
+      {
+        "sku": "SKU-2422",
+        "name": "Women's Kurti - Floral",
+        "id": 1014,
+        "stock_qty": 22,
+        "available": true,
+        "alert_qty": 22,
+        "category_id": 1017,
+        "price": 1590,
+        "cost": 1590
+      },
+      {
+        "sku": "SKU-2433",
+        "name": "Denim Pant - Slim Fit",
+        "id": 1021,
+        "stock_qty": 31,
+        "available": true,
+        "alert_qty": 31,
+        "category_id": 1024,
+        "price": 1960,
+        "cost": 1960
+      },
+      {
+        "sku": "SKU-2444",
+        "name": "Saree - Jamdani Style",
+        "id": 1028,
+        "stock_qty": 40,
+        "available": false,
+        "alert_qty": 40,
+        "category_id": 1031,
+        "price": 2330,
+        "cost": 2330
+      },
+      {
+        "sku": "SKU-2455",
+        "name": "Kids T-Shirt Pack of 3",
+        "id": 1035,
+        "stock_qty": 49,
+        "available": true,
+        "alert_qty": 49,
+        "category_id": 1038,
+        "price": 2700,
+        "cost": 2700
+      },
+      {
+        "sku": "SKU-2466",
+        "name": "Hoodie - Winter Edition",
+        "id": 1042,
+        "stock_qty": 58,
+        "available": true,
+        "alert_qty": 58,
+        "category_id": 1045,
+        "price": 3070,
+        "cost": 3070
+      },
+      {
+        "sku": "SKU-2477",
+        "name": "Leather Sandal",
+        "id": 1049,
+        "stock_qty": 67,
+        "available": true,
+        "alert_qty": 67,
+        "category_id": 1052,
+        "price": 3440,
+        "cost": 3440
+      },
+      {
+        "sku": "SKU-2488",
+        "name": "Premium Polo Shirt",
+        "id": 1056,
+        "stock_qty": 76,
+        "available": true,
+        "alert_qty": 76,
+        "category_id": 1059,
+        "price": 3810,
+        "cost": 3810
+      },
+      {
+        "sku": "SKU-2499",
+        "name": "Abaya - Black",
+        "id": 1063,
+        "stock_qty": 85,
+        "available": false,
+        "alert_qty": 85,
+        "category_id": 1066,
+        "price": 980,
+        "cost": 980
+      },
+      {
+        "sku": "SKU-2510",
+        "name": "Linen Shirt - Sky Blue",
+        "id": 1070,
+        "stock_qty": 94,
+        "available": true,
+        "alert_qty": 94,
+        "category_id": 1073,
+        "price": 1350,
+        "cost": 1350
+      },
+      {
+        "sku": "SKU-2521",
+        "name": "Georgette Hijab",
+        "id": 1077,
+        "stock_qty": 103,
+        "available": true,
+        "alert_qty": 103,
+        "category_id": 1080,
+        "price": 1720,
+        "cost": 1720
+      }
+    ],
+    "restock": [
+      {
+        "suggested": 8,
+        "speed": 8,
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400",
+        "available": true,
+        "alert_qty": 4,
+        "sold_30d": "Sample"
+      },
+      {
+        "suggested": 25,
+        "speed": 25,
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "sku": "SKU-2411",
+        "available": true,
+        "alert_qty": 13,
+        "sold_30d": "Regular"
+      },
+      {
+        "suggested": 42,
+        "speed": 42,
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "sku": "SKU-2422",
+        "available": true,
+        "alert_qty": 22,
+        "sold_30d": "Standard"
+      },
+      {
+        "suggested": 59,
+        "speed": 59,
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433",
+        "available": true,
+        "alert_qty": 31,
+        "sold_30d": "General"
+      },
+      {
+        "suggested": 76,
+        "speed": 76,
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "sku": "SKU-2444",
+        "available": false,
+        "alert_qty": 40,
+        "sold_30d": "Sample"
+      },
+      {
+        "suggested": 93,
+        "speed": 93,
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455",
+        "available": true,
+        "alert_qty": 49,
+        "sold_30d": "Regular"
+      },
+      {
+        "suggested": 110,
+        "speed": 110,
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "sku": "SKU-2466",
+        "available": true,
+        "alert_qty": 58,
+        "sold_30d": "Standard"
+      },
+      {
+        "suggested": 127,
+        "speed": 127,
+        "id": 1049,
+        "name": "Leather Sandal",
+        "sku": "SKU-2477",
+        "available": true,
+        "alert_qty": 67,
+        "sold_30d": "General"
+      },
+      {
+        "suggested": 144,
+        "speed": 144,
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "sku": "SKU-2488",
+        "available": true,
+        "alert_qty": 76,
+        "sold_30d": "Sample"
+      },
+      {
+        "suggested": 161,
+        "speed": 161,
+        "id": 1063,
+        "name": "Abaya - Black",
+        "sku": "SKU-2499",
+        "available": false,
+        "alert_qty": 85,
+        "sold_30d": "Regular"
+      },
+      {
+        "suggested": 178,
+        "speed": 178,
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510",
+        "available": true,
+        "alert_qty": 94,
+        "sold_30d": "Standard"
+      },
+      {
+        "suggested": 195,
+        "speed": 195,
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "sku": "SKU-2521",
+        "available": true,
+        "alert_qty": 103,
+        "sold_30d": "General"
+      }
+    ],
+    "branches": [
+      {
+        "name": "Cotton Three Piece - Maroon",
+        "id": 1000
+      },
+      {
+        "name": "Men's Panjabi - White",
+        "id": 1007
+      },
+      {
+        "name": "Women's Kurti - Floral",
+        "id": 1014
+      },
+      {
+        "name": "Denim Pant - Slim Fit",
+        "id": 1021
+      },
+      {
+        "name": "Saree - Jamdani Style",
+        "id": 1028
+      },
+      {
+        "name": "Kids T-Shirt Pack of 3",
+        "id": 1035
+      },
+      {
+        "name": "Hoodie - Winter Edition",
+        "id": 1042
+      },
+      {
+        "name": "Leather Sandal",
+        "id": 1049
+      },
+      {
+        "name": "Premium Polo Shirt",
+        "id": 1056
+      },
+      {
+        "name": "Abaya - Black",
+        "id": 1063
+      },
+      {
+        "name": "Linen Shirt - Sky Blue",
+        "id": 1070
+      },
+      {
+        "name": "Georgette Hijab",
+        "id": 1077
+      }
+    ],
+    "branchStock": [
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "product_id": 1003,
+        "qty": 4
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "product_id": 1010,
+        "qty": 13
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "product_id": 1017,
+        "qty": 22
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "product_id": 1024,
+        "qty": 31
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "product_id": 1031,
+        "qty": 40
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "product_id": 1038,
+        "qty": 49
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "product_id": 1045,
+        "qty": 58
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "product_id": 1052,
+        "qty": 67
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "product_id": 1059,
+        "qty": 76
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "product_id": 1066,
+        "qty": 85
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "product_id": 1073,
+        "qty": 94
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "product_id": 1080,
+        "qty": 103
+      }
+    ],
+    "branchStockEnabled": true,
+    "categories": [
+      {
+        "id": 1000,
+        "name": "Product Purchase"
+      },
+      {
+        "id": 1007,
+        "name": "Delivery Charge"
+      },
+      {
+        "id": 1014,
+        "name": "Ad Spend"
+      },
+      {
+        "id": 1021,
+        "name": "Rent"
+      },
+      {
+        "id": 1028,
+        "name": "Packaging"
+      },
+      {
+        "id": 1035,
+        "name": "SMS"
+      },
+      {
+        "id": 1042,
+        "name": "Salary"
+      },
+      {
+        "id": 1049,
+        "name": "Other Income"
+      },
+      {
+        "id": 1056,
+        "name": "Product Purchase"
+      },
+      {
+        "id": 1063,
+        "name": "Delivery Charge"
+      },
+      {
+        "id": 1070,
+        "name": "Ad Spend"
+      },
+      {
+        "id": 1077,
+        "name": "Rent"
+      }
+    ]
+  },
+  "Inventory/Ledger": {
+    "rows": {
+      "current_page": 1,
+      "data": [
+        {
+          "id": 1000,
+          "created_at": "2026-12-17T10:00:00+06:00",
+          "product": {
+            "image": null,
+            "name": "Cotton Three Piece - Maroon",
+            "sku": "SKU-2400"
+          },
+          "type": "order",
+          "direction": "in",
+          "qty": 4,
+          "prev_stock": 4,
+          "new_stock": 4,
+          "unit_cost": 850,
+          "value_impact": 850,
+          "reference": "INV-26000",
+          "branch": "Main Warehouse - Mirpur",
+          "updated_by": "2026-12-17T10:00:00+06:00",
+          "reason": "Customer did not answer",
+          "note": "Customer confirmed on call, deliver after 4 PM.",
+          "status": "Pending"
+        },
+        {
+          "id": 1007,
+          "created_at": "2026-12-16T11:13:00+06:00",
+          "product": {
+            "image": null,
+            "name": "Men's Panjabi - White",
+            "sku": "SKU-2411"
+          },
+          "type": "delivery",
+          "direction": "out",
+          "qty": 13,
+          "prev_stock": 13,
+          "new_stock": 13,
+          "unit_cost": 1220,
+          "value_impact": 1220,
+          "reference": "INV-26017",
+          "branch": "Baburhat Outlet",
+          "updated_by": "2026-12-16T11:13:00+06:00",
+          "reason": "Wrong address",
+          "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "status": "Processing"
+        },
+        {
+          "id": 1014,
+          "created_at": "2026-12-15T12:26:00+06:00",
+          "product": {
+            "image": null,
+            "name": "Women's Kurti - Floral",
+            "sku": "SKU-2422"
+          },
+          "type": "payment",
+          "direction": "in",
+          "qty": 22,
+          "prev_stock": 22,
+          "new_stock": 22,
+          "unit_cost": 1590,
+          "value_impact": 1590,
+          "reference": "INV-26034",
+          "branch": "Uttara Branch",
+          "updated_by": "2026-12-15T12:26:00+06:00",
+          "reason": "Customer changed mind",
+          "note": "Size L available ache, order confirm korbo?",
+          "status": "Shipped"
+        },
+        {
+          "id": 1021,
+          "created_at": "2026-12-14T13:39:00+06:00",
+          "product": {
+            "image": null,
+            "name": "Denim Pant - Slim Fit",
+            "sku": "SKU-2433"
+          },
+          "type": "stock",
+          "direction": "out",
+          "qty": 31,
+          "prev_stock": 31,
+          "new_stock": 31,
+          "unit_cost": 1960,
+          "value_impact": 1960,
+          "reference": "INV-26051",
+          "branch": "Main Warehouse - Mirpur",
+          "updated_by": "2026-12-14T13:39:00+06:00",
+          "reason": "Price issue",
+          "note": "Please call before delivery.",
+          "status": "Delivered"
+        },
+        {
+          "id": 1028,
+          "created_at": "2026-12-13T14:52:00+06:00",
+          "product": {
+            "image": null,
+            "name": "Saree - Jamdani Style",
+            "sku": "SKU-2444"
+          },
+          "type": "order",
+          "direction": "in",
+          "qty": 40,
+          "prev_stock": 40,
+          "new_stock": 40,
+          "unit_cost": 2330,
+          "value_impact": 2330,
+          "reference": "INV-26068",
+          "branch": "Baburhat Outlet",
+          "updated_by": "2026-12-13T14:52:00+06:00",
+          "reason": "Customer did not answer",
+          "note": "Repeat customer, handle with care.",
+          "status": "Delivered"
+        },
+        {
+          "id": 1035,
+          "created_at": "2026-12-12T15:05:00+06:00",
+          "product": {
+            "image": null,
+            "name": "Kids T-Shirt Pack of 3",
+            "sku": "SKU-2455"
+          },
+          "type": "delivery",
+          "direction": "out",
+          "qty": 49,
+          "prev_stock": 49,
+          "new_stock": 49,
+          "unit_cost": 2700,
+          "value_impact": 2700,
+          "reference": "INV-26085",
+          "branch": "Uttara Branch",
+          "updated_by": "2026-12-12T15:05:00+06:00",
+          "reason": "Wrong address",
+          "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "status": "Processing"
+        },
+        {
+          "id": 1042,
+          "created_at": "2026-12-11T16:18:00+06:00",
+          "product": {
+            "image": null,
+            "name": "Hoodie - Winter Edition",
+            "sku": "SKU-2466"
+          },
+          "type": "payment",
+          "direction": "in",
+          "qty": 58,
+          "prev_stock": 58,
+          "new_stock": 58,
+          "unit_cost": 3070,
+          "value_impact": 3070,
+          "reference": "INV-26102",
+          "branch": "Main Warehouse - Mirpur",
+          "updated_by": "2026-12-11T16:18:00+06:00",
+          "reason": "Customer changed mind",
+          "note": "Customer confirmed on call, deliver after 4 PM.",
+          "status": "Shipped"
+        },
+        {
+          "id": 1049,
+          "created_at": "2026-12-10T17:31:00+06:00",
+          "product": {
+            "image": null,
+            "name": "Leather Sandal",
+            "sku": "SKU-2477"
+          },
+          "type": "stock",
+          "direction": "out",
+          "qty": 67,
+          "prev_stock": 67,
+          "new_stock": 67,
+          "unit_cost": 3440,
+          "value_impact": 3440,
+          "reference": "INV-26119",
+          "branch": "Baburhat Outlet",
+          "updated_by": "2026-12-10T17:31:00+06:00",
+          "reason": "Price issue",
+          "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "status": "Pending"
+        },
+        {
+          "id": 1056,
+          "created_at": "2026-12-09T18:44:00+06:00",
+          "product": {
+            "image": null,
+            "name": "Premium Polo Shirt",
+            "sku": "SKU-2488"
+          },
+          "type": "order",
+          "direction": "in",
+          "qty": 76,
+          "prev_stock": 76,
+          "new_stock": 76,
+          "unit_cost": 3810,
+          "value_impact": 3810,
+          "reference": "INV-26136",
+          "branch": "Uttara Branch",
+          "updated_by": "2026-12-09T18:44:00+06:00",
+          "reason": "Customer did not answer",
+          "note": "Size L available ache, order confirm korbo?",
+          "status": "Delivered"
+        },
+        {
+          "id": 1063,
+          "created_at": "2026-12-08T19:57:00+06:00",
+          "product": {
+            "image": null,
+            "name": "Abaya - Black",
+            "sku": "SKU-2499"
+          },
+          "type": "delivery",
+          "direction": "out",
+          "qty": 85,
+          "prev_stock": 85,
+          "new_stock": 85,
+          "unit_cost": 980,
+          "value_impact": 980,
+          "reference": "INV-26153",
+          "branch": "Main Warehouse - Mirpur",
+          "updated_by": "2026-12-08T19:57:00+06:00",
+          "reason": "Wrong address",
+          "note": "Please call before delivery.",
+          "status": "Returned"
+        },
+        {
+          "id": 1070,
+          "created_at": "2026-12-07T10:10:00+06:00",
+          "product": {
+            "image": null,
+            "name": "Linen Shirt - Sky Blue",
+            "sku": "SKU-2510"
+          },
+          "type": "payment",
+          "direction": "in",
+          "qty": 94,
+          "prev_stock": 94,
+          "new_stock": 94,
+          "unit_cost": 1350,
+          "value_impact": 1350,
+          "reference": "INV-26170",
+          "branch": "Baburhat Outlet",
+          "updated_by": "2026-12-07T10:10:00+06:00",
+          "reason": "Customer changed mind",
+          "note": "Repeat customer, handle with care.",
+          "status": "Cancelled"
+        },
+        {
+          "id": 1077,
+          "created_at": "2026-12-06T11:23:00+06:00",
+          "product": {
+            "image": null,
+            "name": "Georgette Hijab",
+            "sku": "SKU-2521"
+          },
+          "type": "stock",
+          "direction": "out",
+          "qty": 103,
+          "prev_stock": 103,
+          "new_stock": 103,
+          "unit_cost": 1720,
+          "value_impact": 1720,
+          "reference": "INV-26187",
+          "branch": "Uttara Branch",
+          "updated_by": "2026-12-06T11:23:00+06:00",
+          "reason": "Price issue",
+          "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "status": "Delivered"
+        }
+      ],
+      "first_page_url": "https://example.com/?page=1",
+      "from": 1,
+      "last_page": 9,
+      "last_page_url": "https://example.com/?page=9",
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://example.com/?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": "https://example.com/?page=2",
+          "label": "2",
+          "active": false
+        },
+        {
+          "url": "https://example.com/?page=3",
+          "label": "3",
+          "active": false
+        },
+        {
+          "url": "https://example.com/?page=2",
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "next_page_url": "https://example.com/?page=2",
+      "path": "https://example.com",
+      "per_page": 20,
+      "prev_page_url": null,
+      "to": 12,
+      "total": 174
+    },
+    "cards": {
+      "opening": 4218,
+      "stock_in": 640,
+      "stock_out": 812,
+      "closing": 4034,
+      "adjustment": 12,
+      "damage": 4
+    },
+    "rail": {
+      "total_movements": 1284,
+      "manual_today": 3,
+      "accuracy": 97.4
+    },
+    "findings": [
+      {
+        "kind": "order",
+        "product": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400",
+        "text": "Customer confirmed on call, deliver after 4 PM."
+      },
+      {
+        "kind": "delivery",
+        "product": "Men's Panjabi - White",
+        "sku": "SKU-2411",
+        "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?"
+      },
+      {
+        "kind": "payment",
+        "product": "Women's Kurti - Floral",
+        "sku": "SKU-2422",
+        "text": "Size L available ache, order confirm korbo?"
+      },
+      {
+        "kind": "stock",
+        "product": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433",
+        "text": "Please call before delivery."
+      },
+      {
+        "kind": "order",
+        "product": "Saree - Jamdani Style",
+        "sku": "SKU-2444",
+        "text": "Repeat customer, handle with care."
+      },
+      {
+        "kind": "delivery",
+        "product": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455",
+        "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?"
+      },
+      {
+        "kind": "payment",
+        "product": "Hoodie - Winter Edition",
+        "sku": "SKU-2466",
+        "text": "Customer confirmed on call, deliver after 4 PM."
+      },
+      {
+        "kind": "stock",
+        "product": "Leather Sandal",
+        "sku": "SKU-2477",
+        "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?"
+      },
+      {
+        "kind": "order",
+        "product": "Premium Polo Shirt",
+        "sku": "SKU-2488",
+        "text": "Size L available ache, order confirm korbo?"
+      },
+      {
+        "kind": "delivery",
+        "product": "Abaya - Black",
+        "sku": "SKU-2499",
+        "text": "Please call before delivery."
+      },
+      {
+        "kind": "payment",
+        "product": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510",
+        "text": "Repeat customer, handle with care."
+      },
+      {
+        "kind": "stock",
+        "product": "Georgette Hijab",
+        "sku": "SKU-2521",
+        "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?"
+      }
+    ],
+    "products": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400",
+        "stock_qty": 4
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "sku": "SKU-2411",
+        "stock_qty": 13
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "sku": "SKU-2422",
+        "stock_qty": 22
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433",
+        "stock_qty": 31
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "sku": "SKU-2444",
+        "stock_qty": 40
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455",
+        "stock_qty": 49
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "sku": "SKU-2466",
+        "stock_qty": 58
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "sku": "SKU-2477",
+        "stock_qty": 67
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "sku": "SKU-2488",
+        "stock_qty": 76
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "sku": "SKU-2499",
+        "stock_qty": 85
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510",
+        "stock_qty": 94
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "sku": "SKU-2521",
+        "stock_qty": 103
+      }
+    ],
+    "insights": {
+      "low_stock": 4,
+      "stockout_risk": 4,
+      "fast_moving": 6,
+      "high_adjustments": 6
+    },
+    "filters": {
+      "search": "",
+      "type": "",
+      "direction": ""
+    }
+  },
+  "Inventory/Products": {
+    "products": {
+      "current_page": 1,
+      "data": [
+        {
+          "id": 1000,
+          "name": "Cotton Three Piece - Maroon",
+          "sku": "SKU-2400"
+        },
+        {
+          "id": 1007,
+          "name": "Men's Panjabi - White",
+          "sku": "SKU-2411"
+        },
+        {
+          "id": 1014,
+          "name": "Women's Kurti - Floral",
+          "sku": "SKU-2422"
+        },
+        {
+          "id": 1021,
+          "name": "Denim Pant - Slim Fit",
+          "sku": "SKU-2433"
+        },
+        {
+          "id": 1028,
+          "name": "Saree - Jamdani Style",
+          "sku": "SKU-2444"
+        },
+        {
+          "id": 1035,
+          "name": "Kids T-Shirt Pack of 3",
+          "sku": "SKU-2455"
+        },
+        {
+          "id": 1042,
+          "name": "Hoodie - Winter Edition",
+          "sku": "SKU-2466"
+        },
+        {
+          "id": 1049,
+          "name": "Leather Sandal",
+          "sku": "SKU-2477"
+        },
+        {
+          "id": 1056,
+          "name": "Premium Polo Shirt",
+          "sku": "SKU-2488"
+        },
+        {
+          "id": 1063,
+          "name": "Abaya - Black",
+          "sku": "SKU-2499"
+        },
+        {
+          "id": 1070,
+          "name": "Linen Shirt - Sky Blue",
+          "sku": "SKU-2510"
+        },
+        {
+          "id": 1077,
+          "name": "Georgette Hijab",
+          "sku": "SKU-2521"
+        }
+      ],
+      "first_page_url": "https://example.com/?page=1",
+      "from": 1,
+      "last_page": 9,
+      "last_page_url": "https://example.com/?page=9",
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://example.com/?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": "https://example.com/?page=2",
+          "label": "2",
+          "active": false
+        },
+        {
+          "url": "https://example.com/?page=3",
+          "label": "3",
+          "active": false
+        },
+        {
+          "url": "https://example.com/?page=2",
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "next_page_url": "https://example.com/?page=2",
+      "path": "https://example.com",
+      "per_page": 20,
+      "prev_page_url": null,
+      "to": 12,
+      "total": 174
+    },
+    "summary": {
+      "products": 6,
+      "categories": 6,
+      "total_stock": 96400,
+      "est_value": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ],
+      "sell_value": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ],
+      "cost_value": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ],
+      "out_of_stock": 4
+    },
+    "inactive": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "combos": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400",
+        "price": 850,
+        "available": true,
+        "components": [
+          {
+            "product_id": 1003,
+            "qty": 4
+          },
+          {
+            "product_id": 1010,
+            "qty": 13
+          },
+          {
+            "product_id": 1017,
+            "qty": 22
+          }
+        ]
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "sku": "SKU-2411",
+        "price": 1220,
+        "available": true,
+        "components": [
+          {
+            "product_id": 1003,
+            "qty": 4
+          },
+          {
+            "product_id": 1010,
+            "qty": 13
+          },
+          {
+            "product_id": 1017,
+            "qty": 22
+          }
+        ]
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "sku": "SKU-2422",
+        "price": 1590,
+        "available": true,
+        "components": [
+          {
+            "product_id": 1003,
+            "qty": 4
+          },
+          {
+            "product_id": 1010,
+            "qty": 13
+          },
+          {
+            "product_id": 1017,
+            "qty": 22
+          }
+        ]
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433",
+        "price": 1960,
+        "available": true,
+        "components": [
+          {
+            "product_id": 1003,
+            "qty": 4
+          },
+          {
+            "product_id": 1010,
+            "qty": 13
+          },
+          {
+            "product_id": 1017,
+            "qty": 22
+          }
+        ]
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "sku": "SKU-2444",
+        "price": 2330,
+        "available": false,
+        "components": [
+          {
+            "product_id": 1003,
+            "qty": 4
+          },
+          {
+            "product_id": 1010,
+            "qty": 13
+          },
+          {
+            "product_id": 1017,
+            "qty": 22
+          }
+        ]
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455",
+        "price": 2700,
+        "available": true,
+        "components": [
+          {
+            "product_id": 1003,
+            "qty": 4
+          },
+          {
+            "product_id": 1010,
+            "qty": 13
+          },
+          {
+            "product_id": 1017,
+            "qty": 22
+          }
+        ]
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "sku": "SKU-2466",
+        "price": 3070,
+        "available": true,
+        "components": [
+          {
+            "product_id": 1003,
+            "qty": 4
+          },
+          {
+            "product_id": 1010,
+            "qty": 13
+          },
+          {
+            "product_id": 1017,
+            "qty": 22
+          }
+        ]
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "sku": "SKU-2477",
+        "price": 3440,
+        "available": true,
+        "components": [
+          {
+            "product_id": 1003,
+            "qty": 4
+          },
+          {
+            "product_id": 1010,
+            "qty": 13
+          },
+          {
+            "product_id": 1017,
+            "qty": 22
+          }
+        ]
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "sku": "SKU-2488",
+        "price": 3810,
+        "available": true,
+        "components": [
+          {
+            "product_id": 1003,
+            "qty": 4
+          },
+          {
+            "product_id": 1010,
+            "qty": 13
+          },
+          {
+            "product_id": 1017,
+            "qty": 22
+          }
+        ]
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "sku": "SKU-2499",
+        "price": 980,
+        "available": false,
+        "components": [
+          {
+            "product_id": 1003,
+            "qty": 4
+          },
+          {
+            "product_id": 1010,
+            "qty": 13
+          },
+          {
+            "product_id": 1017,
+            "qty": 22
+          }
+        ]
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510",
+        "price": 1350,
+        "available": true,
+        "components": [
+          {
+            "product_id": 1003,
+            "qty": 4
+          },
+          {
+            "product_id": 1010,
+            "qty": 13
+          },
+          {
+            "product_id": 1017,
+            "qty": 22
+          }
+        ]
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "sku": "SKU-2521",
+        "price": 1720,
+        "available": true,
+        "components": [
+          {
+            "product_id": 1003,
+            "qty": 4
+          },
+          {
+            "product_id": 1010,
+            "qty": 13
+          },
+          {
+            "product_id": 1017,
+            "qty": 22
+          }
+        ]
+      }
+    ],
+    "wraps": [
+      {
+        "id": 1000
+      },
+      {
+        "id": 1007
+      },
+      {
+        "id": 1014
+      },
+      {
+        "id": 1021
+      },
+      {
+        "id": 1028
+      },
+      {
+        "id": 1035
+      },
+      {
+        "id": 1042
+      },
+      {
+        "id": 1049
+      },
+      {
+        "id": 1056
+      },
+      {
+        "id": 1063
+      },
+      {
+        "id": 1070
+      },
+      {
+        "id": 1077
+      }
+    ],
+    "variants": [
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400",
+        "price": 850,
+        "cost": 850,
+        "stock_qty": 4,
+        "reserved_qty": 4
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "sku": "SKU-2411",
+        "price": 1220,
+        "cost": 1220,
+        "stock_qty": 13,
+        "reserved_qty": 13
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "sku": "SKU-2422",
+        "price": 1590,
+        "cost": 1590,
+        "stock_qty": 22,
+        "reserved_qty": 22
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433",
+        "price": 1960,
+        "cost": 1960,
+        "stock_qty": 31,
+        "reserved_qty": 31
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "sku": "SKU-2444",
+        "price": 2330,
+        "cost": 2330,
+        "stock_qty": 40,
+        "reserved_qty": 40
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455",
+        "price": 2700,
+        "cost": 2700,
+        "stock_qty": 49,
+        "reserved_qty": 49
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "sku": "SKU-2466",
+        "price": 3070,
+        "cost": 3070,
+        "stock_qty": 58,
+        "reserved_qty": 58
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "id": 1049,
+        "name": "Leather Sandal",
+        "sku": "SKU-2477",
+        "price": 3440,
+        "cost": 3440,
+        "stock_qty": 67,
+        "reserved_qty": 67
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "sku": "SKU-2488",
+        "price": 3810,
+        "cost": 3810,
+        "stock_qty": 76,
+        "reserved_qty": 76
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "id": 1063,
+        "name": "Abaya - Black",
+        "sku": "SKU-2499",
+        "price": 980,
+        "cost": 980,
+        "stock_qty": 85,
+        "reserved_qty": 85
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510",
+        "price": 1350,
+        "cost": 1350,
+        "stock_qty": 94,
+        "reserved_qty": 94
+      },
+      {
+        "Pending": 86,
+        "Processing": 142,
+        "Shipped": 118,
+        "Delivered": 764,
+        "Returned": 58,
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "sku": "SKU-2521",
+        "price": 1720,
+        "cost": 1720,
+        "stock_qty": 103,
+        "reserved_qty": 103
+      }
+    ],
+    "categories": [
+      {
+        "id": 1000,
+        "name": "Product Purchase"
+      },
+      {
+        "id": 1007,
+        "name": "Delivery Charge"
+      },
+      {
+        "id": 1014,
+        "name": "Ad Spend"
+      },
+      {
+        "id": 1021,
+        "name": "Rent"
+      },
+      {
+        "id": 1028,
+        "name": "Packaging"
+      },
+      {
+        "id": 1035,
+        "name": "SMS"
+      },
+      {
+        "id": 1042,
+        "name": "Salary"
+      },
+      {
+        "id": 1049,
+        "name": "Other Income"
+      },
+      {
+        "id": 1056,
+        "name": "Product Purchase"
+      },
+      {
+        "id": 1063,
+        "name": "Delivery Charge"
+      },
+      {
+        "id": 1070,
+        "name": "Ad Spend"
+      },
+      {
+        "id": 1077,
+        "name": "Rent"
+      }
+    ],
+    "brands": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon"
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White"
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral"
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit"
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style"
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3"
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition"
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal"
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt"
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black"
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue"
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab"
+      }
+    ],
+    "allProducts": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "filters": {
+      "search": ""
+    }
+  },
+  "Inventory/Warranty": {
+    "claims": {
+      "current_page": 1,
+      "data": [
+        {
+          "status": "Approved"
+        },
+        {
+          "status": "Pending"
+        },
+        {
+          "status": "Approved"
+        },
+        {
+          "status": "Approved"
+        },
+        {
+          "status": "Pending"
+        },
+        {
+          "status": "Approved"
+        },
+        {
+          "status": "Pending"
+        },
+        {
+          "status": "Approved"
+        },
+        {
+          "status": "Approved"
+        },
+        {
+          "status": "Pending"
+        },
+        {
+          "status": "Approved"
+        },
+        {
+          "status": "Pending"
+        }
+      ],
+      "first_page_url": "https://example.com/?page=1",
+      "from": 1,
+      "last_page": 9,
+      "last_page_url": "https://example.com/?page=9",
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://example.com/?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": "https://example.com/?page=2",
+          "label": "2",
+          "active": false
+        },
+        {
+          "url": "https://example.com/?page=3",
+          "label": "3",
+          "active": false
+        },
+        {
+          "url": "https://example.com/?page=2",
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "next_page_url": "https://example.com/?page=2",
+      "path": "https://example.com",
+      "per_page": 20,
+      "prev_page_url": null,
+      "to": 12,
+      "total": 174
+    },
+    "counts": {
+      "total": 850,
+      "open": 6,
+      "overdue": 850,
+      "closed": 6
+    },
+    "products": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "sku": "SKU-2400"
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "sku": "SKU-2411"
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "sku": "SKU-2422"
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "sku": "SKU-2433"
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "sku": "SKU-2444"
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "sku": "SKU-2455"
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "sku": "SKU-2466"
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "sku": "SKU-2477"
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "sku": "SKU-2488"
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "sku": "SKU-2499"
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "sku": "SKU-2510"
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "sku": "SKU-2521"
+      }
+    ],
+    "vocab": [
+      {
+        "turnaround_days": 6,
+        "types": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "resolutions": "Sample",
+        "reject_reasons": "Customer did not answer",
+        "cancel_reasons": "Customer did not answer",
+        "default_period": "Sample",
+        "default_type": "order",
+        "terms": "Sample"
+      },
+      {
+        "turnaround_days": 17,
+        "types": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "resolutions": "Regular",
+        "reject_reasons": "Wrong address",
+        "cancel_reasons": "Wrong address",
+        "default_period": "Regular",
+        "default_type": "delivery",
+        "terms": "Regular"
+      },
+      {
+        "turnaround_days": 28,
+        "types": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "resolutions": "Standard",
+        "reject_reasons": "Customer changed mind",
+        "cancel_reasons": "Customer changed mind",
+        "default_period": "Standard",
+        "default_type": "payment",
+        "terms": "Standard"
+      },
+      {
+        "turnaround_days": 39,
+        "types": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "resolutions": "General",
+        "reject_reasons": "Price issue",
+        "cancel_reasons": "Price issue",
+        "default_period": "General",
+        "default_type": "stock",
+        "terms": "General"
+      },
+      {
+        "turnaround_days": 50,
+        "types": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "resolutions": "Sample",
+        "reject_reasons": "Customer did not answer",
+        "cancel_reasons": "Customer did not answer",
+        "default_period": "Sample",
+        "default_type": "order",
+        "terms": "Sample"
+      },
+      {
+        "turnaround_days": 61,
+        "types": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "resolutions": "Regular",
+        "reject_reasons": "Wrong address",
+        "cancel_reasons": "Wrong address",
+        "default_period": "Regular",
+        "default_type": "delivery",
+        "terms": "Regular"
+      },
+      {
+        "turnaround_days": 72,
+        "types": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "resolutions": "Standard",
+        "reject_reasons": "Customer changed mind",
+        "cancel_reasons": "Customer changed mind",
+        "default_period": "Standard",
+        "default_type": "payment",
+        "terms": "Standard"
+      },
+      {
+        "turnaround_days": 83,
+        "types": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "resolutions": "General",
+        "reject_reasons": "Price issue",
+        "cancel_reasons": "Price issue",
+        "default_period": "General",
+        "default_type": "stock",
+        "terms": "General"
+      },
+      {
+        "turnaround_days": 94,
+        "types": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "resolutions": "Sample",
+        "reject_reasons": "Customer did not answer",
+        "cancel_reasons": "Customer did not answer",
+        "default_period": "Sample",
+        "default_type": "order",
+        "terms": "Sample"
+      },
+      {
+        "turnaround_days": 105,
+        "types": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "resolutions": "Regular",
+        "reject_reasons": "Wrong address",
+        "cancel_reasons": "Wrong address",
+        "default_period": "Regular",
+        "default_type": "delivery",
+        "terms": "Regular"
+      },
+      {
+        "turnaround_days": 116,
+        "types": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "resolutions": "Standard",
+        "reject_reasons": "Customer changed mind",
+        "cancel_reasons": "Customer changed mind",
+        "default_period": "Standard",
+        "default_type": "payment",
+        "terms": "Standard"
+      },
+      {
+        "turnaround_days": 127,
+        "types": [
+          {
+            "id": 1000,
+            "name": "Rahim Uddin"
+          },
+          {
+            "id": 1007,
+            "name": "Fatema Begum"
+          },
+          {
+            "id": 1014,
+            "name": "Karim Hossain"
+          },
+          {
+            "id": 1021,
+            "name": "Nasrin Akter"
+          },
+          {
+            "id": 1028,
+            "name": "Tanvir Hasan"
+          },
+          {
+            "id": 1035,
+            "name": "Sharmin Sultana"
+          }
+        ],
+        "resolutions": "General",
+        "reject_reasons": "Price issue",
+        "cancel_reasons": "Price issue",
+        "default_period": "General",
+        "default_type": "stock",
+        "terms": "General"
+      }
+    ],
+    "filters": {
+      "search": "",
+      "status": "All"
+    }
+  }
+}

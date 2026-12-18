@@ -1,0 +1,5253 @@
+{
+  "Platform/AuditLog": {
+    "rows": [
+      {
+        "admin_name": "Rahim Uddin",
+        "admin_email": "seller1@example.com",
+        "shop": "Ruposhi Fashion House",
+        "entered_at": "2026-12-17T10:00:00+06:00",
+        "exited_at": "2026-12-17T10:00:00+06:00",
+        "duration": 45,
+        "state": "Pending",
+        "blocked": false
+      },
+      {
+        "admin_name": "Fatema Begum",
+        "admin_email": "seller2@example.com",
+        "shop": "Dhaka Dress Point",
+        "entered_at": "2026-12-16T11:13:00+06:00",
+        "exited_at": "2026-12-16T11:13:00+06:00",
+        "duration": 82,
+        "state": "Processing",
+        "blocked": false
+      },
+      {
+        "admin_name": "Karim Hossain",
+        "admin_email": "seller3@example.com",
+        "shop": "Noor Collection",
+        "entered_at": "2026-12-15T12:26:00+06:00",
+        "exited_at": "2026-12-15T12:26:00+06:00",
+        "duration": 119,
+        "state": "Shipped",
+        "blocked": false
+      },
+      {
+        "admin_name": "Nasrin Akter",
+        "admin_email": "seller4@example.com",
+        "shop": "Shapla Garments",
+        "entered_at": "2026-12-14T13:39:00+06:00",
+        "exited_at": "2026-12-14T13:39:00+06:00",
+        "duration": 156,
+        "state": "Delivered",
+        "blocked": false
+      },
+      {
+        "admin_name": "Tanvir Hasan",
+        "admin_email": "seller5@example.com",
+        "shop": "Maa Fashion Gallery",
+        "entered_at": "2026-12-13T14:52:00+06:00",
+        "exited_at": "2026-12-13T14:52:00+06:00",
+        "duration": 193,
+        "state": "Delivered",
+        "blocked": false
+      },
+      {
+        "admin_name": "Sharmin Sultana",
+        "admin_email": "seller6@example.com",
+        "shop": "Anika Boutique",
+        "entered_at": "2026-12-12T15:05:00+06:00",
+        "exited_at": "2026-12-12T15:05:00+06:00",
+        "duration": 230,
+        "state": "Processing",
+        "blocked": false
+      },
+      {
+        "admin_name": "Arif Chowdhury",
+        "admin_email": "seller7@example.com",
+        "shop": "Green Fashion BD",
+        "entered_at": "2026-12-11T16:18:00+06:00",
+        "exited_at": "2026-12-11T16:18:00+06:00",
+        "duration": 267,
+        "state": "Shipped",
+        "blocked": false
+      },
+      {
+        "admin_name": "Mim Akter",
+        "admin_email": "seller8@example.com",
+        "shop": "Sultan Clothing",
+        "entered_at": "2026-12-10T17:31:00+06:00",
+        "exited_at": "2026-12-10T17:31:00+06:00",
+        "duration": 304,
+        "state": "Pending",
+        "blocked": false
+      },
+      {
+        "admin_name": "Sakib Rahman",
+        "admin_email": "seller9@example.com",
+        "shop": "Rongdhonu Fashion",
+        "entered_at": "2026-12-09T18:44:00+06:00",
+        "exited_at": "2026-12-09T18:44:00+06:00",
+        "duration": 81,
+        "state": "Delivered",
+        "blocked": false
+      },
+      {
+        "admin_name": "Rupa Das",
+        "admin_email": "seller10@example.com",
+        "shop": "Hossain Traders",
+        "entered_at": "2026-12-08T19:57:00+06:00",
+        "exited_at": "2026-12-08T19:57:00+06:00",
+        "duration": 118,
+        "state": "Returned",
+        "blocked": false
+      },
+      {
+        "admin_name": "Imran Hossain",
+        "admin_email": "seller11@example.com",
+        "shop": "Jamdani House",
+        "entered_at": "2026-12-07T10:10:00+06:00",
+        "exited_at": "2026-12-07T10:10:00+06:00",
+        "duration": 155,
+        "state": "Cancelled",
+        "blocked": false
+      },
+      {
+        "admin_name": "Jannat Ferdous",
+        "admin_email": "seller12@example.com",
+        "shop": "Narsingdi Textile Point",
+        "entered_at": "2026-12-06T11:23:00+06:00",
+        "exited_at": "2026-12-06T11:23:00+06:00",
+        "duration": 192,
+        "state": "Delivered",
+        "blocked": false
+      }
+    ],
+    "decisions": [
+      {
+        "admin_name": "Rahim Uddin",
+        "admin_email": "seller1@example.com",
+        "shop": "Ruposhi Fashion House",
+        "action": "approved",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "when": "12 minutes ago"
+      },
+      {
+        "admin_name": "Fatema Begum",
+        "admin_email": "seller2@example.com",
+        "shop": "Dhaka Dress Point",
+        "action": "updated",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "when": "1 hour ago"
+      },
+      {
+        "admin_name": "Karim Hossain",
+        "admin_email": "seller3@example.com",
+        "shop": "Noor Collection",
+        "action": "called",
+        "note": "Size L available ache, order confirm korbo?",
+        "when": "3 hours ago"
+      },
+      {
+        "admin_name": "Nasrin Akter",
+        "admin_email": "seller4@example.com",
+        "shop": "Shapla Garments",
+        "action": "sent",
+        "note": "Please call before delivery.",
+        "when": "Yesterday"
+      },
+      {
+        "admin_name": "Tanvir Hasan",
+        "admin_email": "seller5@example.com",
+        "shop": "Maa Fashion Gallery",
+        "action": "approved",
+        "note": "Repeat customer, handle with care.",
+        "when": "2 days ago"
+      },
+      {
+        "admin_name": "Sharmin Sultana",
+        "admin_email": "seller6@example.com",
+        "shop": "Anika Boutique",
+        "action": "updated",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "when": "12 minutes ago"
+      },
+      {
+        "admin_name": "Arif Chowdhury",
+        "admin_email": "seller7@example.com",
+        "shop": "Green Fashion BD",
+        "action": "called",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "when": "1 hour ago"
+      },
+      {
+        "admin_name": "Mim Akter",
+        "admin_email": "seller8@example.com",
+        "shop": "Sultan Clothing",
+        "action": "sent",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "when": "3 hours ago"
+      },
+      {
+        "admin_name": "Sakib Rahman",
+        "admin_email": "seller9@example.com",
+        "shop": "Rongdhonu Fashion",
+        "action": "approved",
+        "note": "Size L available ache, order confirm korbo?",
+        "when": "Yesterday"
+      },
+      {
+        "admin_name": "Rupa Das",
+        "admin_email": "seller10@example.com",
+        "shop": "Hossain Traders",
+        "action": "updated",
+        "note": "Please call before delivery.",
+        "when": "2 days ago"
+      },
+      {
+        "admin_name": "Imran Hossain",
+        "admin_email": "seller11@example.com",
+        "shop": "Jamdani House",
+        "action": "called",
+        "note": "Repeat customer, handle with care.",
+        "when": "12 minutes ago"
+      },
+      {
+        "admin_name": "Jannat Ferdous",
+        "admin_email": "seller12@example.com",
+        "shop": "Narsingdi Textile Point",
+        "action": "sent",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "when": "1 hour ago"
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "last_page": "2026-12-17T10:00:00+06:00",
+      "total": 850,
+      "from": true,
+      "to": "2026-12-17"
+    }
+  },
+  "Platform/CallCenter/Approvals": {
+    "counts": {
+      "pending": 6,
+      "leadsNew": 6
+    },
+    "settings": {
+      "numFee": 60,
+      "install": 18450,
+      "rate": 62.5,
+      "vat": 8,
+      "minRech": 8,
+      "bkash": "01700000011",
+      "nagad": "01700000011",
+      "shared": true,
+      "late": false
+    },
+    "payments": [
+      {
+        "id": 1000,
+        "businessId": 6,
+        "shop": "Ruposhi Fashion House",
+        "owner": "Rahim Uddin",
+        "kind": "outgoing",
+        "title": "New order received",
+        "amount": 850,
+        "expected": 18450,
+        "method": "bKash",
+        "from": "2026-12-01",
+        "trx": "TXN7000000",
+        "agoMin": 6,
+        "status": "active",
+        "rejectReason": "Customer did not answer",
+        "duplicate": 6,
+        "meta": {
+          "packageName": "Growth",
+          "staffLimit": 6,
+          "number": "01700000000",
+          "ext": "101",
+          "minutes": 480
+        },
+        "balanceMinutes": 480
+      },
+      {
+        "id": 1007,
+        "businessId": 17,
+        "shop": "Dhaka Dress Point",
+        "owner": "Fatema Begum",
+        "kind": "incoming",
+        "title": "Delivery update",
+        "amount": 1220,
+        "expected": 23200,
+        "method": "Nagad",
+        "from": "2026-12-01",
+        "trx": "TXN7012345",
+        "agoMin": 17,
+        "status": "active",
+        "rejectReason": "Wrong address",
+        "duplicate": 17,
+        "meta": {
+          "packageName": "Startup Max",
+          "staffLimit": 17,
+          "number": "01700000013",
+          "ext": "102",
+          "minutes": 457
+        },
+        "balanceMinutes": 457
+      },
+      {
+        "id": 1014,
+        "businessId": 28,
+        "shop": "Noor Collection",
+        "owner": "Karim Hossain",
+        "kind": "outgoing",
+        "title": "Low stock alert",
+        "amount": 1590,
+        "expected": 27950,
+        "method": "Cash on Delivery",
+        "from": "2026-12-01",
+        "trx": "TXN7024690",
+        "agoMin": 28,
+        "status": "active",
+        "rejectReason": "Customer changed mind",
+        "duplicate": 28,
+        "meta": {
+          "packageName": "Enterprise",
+          "staffLimit": 28,
+          "number": "01700000026",
+          "ext": "103",
+          "minutes": 434
+        },
+        "balanceMinutes": 434
+      },
+      {
+        "id": 1021,
+        "businessId": 39,
+        "shop": "Shapla Garments",
+        "owner": "Nasrin Akter",
+        "kind": "outgoing",
+        "title": "Points top-up approved",
+        "amount": 1960,
+        "expected": 32700,
+        "method": "Bank Transfer",
+        "from": "2026-12-01",
+        "trx": "TXN7037035",
+        "agoMin": 39,
+        "status": "expired",
+        "rejectReason": "Price issue",
+        "duplicate": 39,
+        "meta": {
+          "packageName": "Startup Lite",
+          "staffLimit": 39,
+          "number": "01700000039",
+          "ext": "104",
+          "minutes": 411
+        },
+        "balanceMinutes": 411
+      },
+      {
+        "id": 1028,
+        "businessId": 50,
+        "shop": "Maa Fashion Gallery",
+        "owner": "Tanvir Hasan",
+        "kind": "incoming",
+        "title": "Missed call",
+        "amount": 2330,
+        "expected": 37450,
+        "method": "bKash",
+        "from": "2026-12-01",
+        "trx": "TXN7049380",
+        "agoMin": 50,
+        "status": "active",
+        "rejectReason": "Customer did not answer",
+        "duplicate": 50,
+        "meta": {
+          "packageName": "Growth",
+          "staffLimit": 50,
+          "number": "01700000042",
+          "ext": "105",
+          "minutes": 388
+        },
+        "balanceMinutes": 388
+      },
+      {
+        "id": 1035,
+        "businessId": 61,
+        "shop": "Anika Boutique",
+        "owner": "Sharmin Sultana",
+        "kind": "outgoing",
+        "title": "Courier payment received",
+        "amount": 2700,
+        "expected": 42200,
+        "method": "Nagad",
+        "from": "2026-12-01",
+        "trx": "TXN7061725",
+        "agoMin": 61,
+        "status": "none",
+        "rejectReason": "Wrong address",
+        "duplicate": 61,
+        "meta": {
+          "packageName": "Startup Max",
+          "staffLimit": 61,
+          "number": "01700000055",
+          "ext": "106",
+          "minutes": 365
+        },
+        "balanceMinutes": 365
+      },
+      {
+        "id": 1042,
+        "businessId": 72,
+        "shop": "Green Fashion BD",
+        "owner": "Arif Chowdhury",
+        "kind": "outgoing",
+        "title": "New order received",
+        "amount": 3070,
+        "expected": 46950,
+        "method": "Cash on Delivery",
+        "from": "2026-12-01",
+        "trx": "TXN7074070",
+        "agoMin": 72,
+        "status": "active",
+        "rejectReason": "Customer changed mind",
+        "duplicate": 72,
+        "meta": {
+          "packageName": "Enterprise",
+          "staffLimit": 72,
+          "number": "01700000068",
+          "ext": "107",
+          "minutes": 342
+        },
+        "balanceMinutes": 342
+      },
+      {
+        "id": 1049,
+        "businessId": 83,
+        "shop": "Sultan Clothing",
+        "owner": "Mim Akter",
+        "kind": "incoming",
+        "title": "Delivery update",
+        "amount": 3440,
+        "expected": 51700,
+        "method": "Bank Transfer",
+        "from": "2026-12-01",
+        "trx": "TXN7086415",
+        "agoMin": 83,
+        "status": "active",
+        "rejectReason": "Price issue",
+        "duplicate": 83,
+        "meta": {
+          "packageName": "Startup Lite",
+          "staffLimit": 83,
+          "number": "01700000071",
+          "ext": "108",
+          "minutes": 319
+        },
+        "balanceMinutes": 319
+      },
+      {
+        "id": 1056,
+        "businessId": 94,
+        "shop": "Rongdhonu Fashion",
+        "owner": "Sakib Rahman",
+        "kind": "outgoing",
+        "title": "Low stock alert",
+        "amount": 3810,
+        "expected": 56450,
+        "method": "bKash",
+        "from": "2026-12-01",
+        "trx": "TXN7098760",
+        "agoMin": 94,
+        "status": "active",
+        "rejectReason": "Customer did not answer",
+        "duplicate": 94,
+        "meta": {
+          "packageName": "Growth",
+          "staffLimit": 94,
+          "number": "01700000084",
+          "ext": "109",
+          "minutes": 296
+        },
+        "balanceMinutes": 296
+      },
+      {
+        "id": 1063,
+        "businessId": 105,
+        "shop": "Hossain Traders",
+        "owner": "Rupa Das",
+        "kind": "outgoing",
+        "title": "Points top-up approved",
+        "amount": 980,
+        "expected": 18450,
+        "method": "Nagad",
+        "from": "2026-12-01",
+        "trx": "TXN7111105",
+        "agoMin": 105,
+        "status": "expired",
+        "rejectReason": "Wrong address",
+        "duplicate": 105,
+        "meta": {
+          "packageName": "Startup Max",
+          "staffLimit": 105,
+          "number": "01700000097",
+          "ext": "110",
+          "minutes": 273
+        },
+        "balanceMinutes": 273
+      },
+      {
+        "id": 1070,
+        "businessId": 116,
+        "shop": "Jamdani House",
+        "owner": "Imran Hossain",
+        "kind": "incoming",
+        "title": "Missed call",
+        "amount": 1350,
+        "expected": 23200,
+        "method": "Cash on Delivery",
+        "from": "2026-12-01",
+        "trx": "TXN7123450",
+        "agoMin": 116,
+        "status": "active",
+        "rejectReason": "Customer changed mind",
+        "duplicate": 116,
+        "meta": {
+          "packageName": "Enterprise",
+          "staffLimit": 116,
+          "number": "01700000000",
+          "ext": "111",
+          "minutes": 250
+        },
+        "balanceMinutes": 250
+      },
+      {
+        "id": 1077,
+        "businessId": 127,
+        "shop": "Narsingdi Textile Point",
+        "owner": "Jannat Ferdous",
+        "kind": "outgoing",
+        "title": "Courier payment received",
+        "amount": 1720,
+        "expected": 27950,
+        "method": "Bank Transfer",
+        "from": "2026-12-01",
+        "trx": "TXN7135795",
+        "agoMin": 127,
+        "status": "none",
+        "rejectReason": "Price issue",
+        "duplicate": 127,
+        "meta": {
+          "packageName": "Startup Lite",
+          "staffLimit": 127,
+          "number": "01700000013",
+          "ext": "112",
+          "minutes": 227
+        },
+        "balanceMinutes": 227
+      }
+    ]
+  },
+  "Platform/CallCenter/Audit": {
+    "counts": {
+      "pending": 6,
+      "leadsNew": 6
+    },
+    "settings": {
+      "numFee": 60,
+      "install": 18450,
+      "rate": 62.5,
+      "vat": 8,
+      "minRech": 8,
+      "bkash": "01700000011",
+      "nagad": "01700000011",
+      "shared": true,
+      "late": false
+    },
+    "entries": [
+      {
+        "id": 1000,
+        "text": "Customer confirmed on call, deliver after 4 PM.",
+        "who": "Rahim Uddin",
+        "agoMin": 6
+      },
+      {
+        "id": 1007,
+        "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "who": "Fatema Begum",
+        "agoMin": 17
+      },
+      {
+        "id": 1014,
+        "text": "Size L available ache, order confirm korbo?",
+        "who": "Karim Hossain",
+        "agoMin": 28
+      },
+      {
+        "id": 1021,
+        "text": "Please call before delivery.",
+        "who": "Nasrin Akter",
+        "agoMin": 39
+      },
+      {
+        "id": 1028,
+        "text": "Repeat customer, handle with care.",
+        "who": "Tanvir Hasan",
+        "agoMin": 50
+      },
+      {
+        "id": 1035,
+        "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "who": "Sharmin Sultana",
+        "agoMin": 61
+      },
+      {
+        "id": 1042,
+        "text": "Customer confirmed on call, deliver after 4 PM.",
+        "who": "Arif Chowdhury",
+        "agoMin": 72
+      },
+      {
+        "id": 1049,
+        "text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "who": "Mim Akter",
+        "agoMin": 83
+      },
+      {
+        "id": 1056,
+        "text": "Size L available ache, order confirm korbo?",
+        "who": "Sakib Rahman",
+        "agoMin": 94
+      },
+      {
+        "id": 1063,
+        "text": "Please call before delivery.",
+        "who": "Rupa Das",
+        "agoMin": 105
+      },
+      {
+        "id": 1070,
+        "text": "Repeat customer, handle with care.",
+        "who": "Imran Hossain",
+        "agoMin": 116
+      },
+      {
+        "id": 1077,
+        "text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "who": "Jannat Ferdous",
+        "agoMin": 127
+      }
+    ]
+  },
+  "Platform/CallCenter/Leads": {
+    "counts": {
+      "pending": 6,
+      "leadsNew": 6
+    },
+    "settings": {
+      "numFee": 60,
+      "install": 18450,
+      "rate": 62.5,
+      "vat": 8,
+      "minRech": 8,
+      "bkash": "01700000011",
+      "nagad": "01700000011",
+      "shared": true,
+      "late": false
+    },
+    "leads": [
+      {
+        "id": 1000,
+        "name": "Ruposhi Fashion House",
+        "phone": "01700000000",
+        "agoMin": 6,
+        "status": "active",
+        "note": "Customer confirmed on call, deliver after 4 PM."
+      },
+      {
+        "id": 1007,
+        "name": "Dhaka Dress Point",
+        "phone": "01700000013",
+        "agoMin": 17,
+        "status": "active",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?"
+      },
+      {
+        "id": 1014,
+        "name": "Noor Collection",
+        "phone": "01700000026",
+        "agoMin": 28,
+        "status": "active",
+        "note": "Size L available ache, order confirm korbo?"
+      },
+      {
+        "id": 1021,
+        "name": "Shapla Garments",
+        "phone": "01700000039",
+        "agoMin": 39,
+        "status": "expired",
+        "note": "Please call before delivery."
+      },
+      {
+        "id": 1028,
+        "name": "Maa Fashion Gallery",
+        "phone": "01700000042",
+        "agoMin": 50,
+        "status": "active",
+        "note": "Repeat customer, handle with care."
+      },
+      {
+        "id": 1035,
+        "name": "Anika Boutique",
+        "phone": "01700000055",
+        "agoMin": 61,
+        "status": "none",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?"
+      },
+      {
+        "id": 1042,
+        "name": "Green Fashion BD",
+        "phone": "01700000068",
+        "agoMin": 72,
+        "status": "active",
+        "note": "Customer confirmed on call, deliver after 4 PM."
+      },
+      {
+        "id": 1049,
+        "name": "Sultan Clothing",
+        "phone": "01700000071",
+        "agoMin": 83,
+        "status": "active",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?"
+      },
+      {
+        "id": 1056,
+        "name": "Rongdhonu Fashion",
+        "phone": "01700000084",
+        "agoMin": 94,
+        "status": "active",
+        "note": "Size L available ache, order confirm korbo?"
+      },
+      {
+        "id": 1063,
+        "name": "Hossain Traders",
+        "phone": "01700000097",
+        "agoMin": 105,
+        "status": "expired",
+        "note": "Please call before delivery."
+      },
+      {
+        "id": 1070,
+        "name": "Jamdani House",
+        "phone": "01700000000",
+        "agoMin": 116,
+        "status": "active",
+        "note": "Repeat customer, handle with care."
+      },
+      {
+        "id": 1077,
+        "name": "Narsingdi Textile Point",
+        "phone": "01700000013",
+        "agoMin": 127,
+        "status": "none",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?"
+      }
+    ]
+  },
+  "Platform/CallCenter/Numbers": {
+    "counts": {
+      "pending": 6,
+      "leadsNew": 6
+    },
+    "settings": {
+      "numFee": 1500,
+      "install": 500,
+      "rate": 62.5,
+      "vat": 8,
+      "minRech": 200,
+      "bkash": "01700000011",
+      "nagad": "01700000011",
+      "shared": true,
+      "late": false
+    },
+    "numbers": [
+      {
+        "id": 1000,
+        "number": "09638120100",
+        "provider": "HostServerBD",
+        "status": "assigned",
+        "shop": "Ruposhi Fashion House",
+        "packageName": "Growth Call Center",
+        "ext": "101",
+        "sale": 1500,
+        "cost": 950,
+        "host": "pbx.example.com",
+        "username": "shop1005",
+        "hasPassword": true
+      },
+      {
+        "id": 1007,
+        "number": "09638120107",
+        "provider": "HostServerBD",
+        "status": "assigned",
+        "shop": "Dhaka Dress Point",
+        "packageName": "Starter",
+        "ext": "102",
+        "sale": 1500,
+        "cost": 950,
+        "host": "pbx.example.com",
+        "username": "shop1006",
+        "hasPassword": true
+      },
+      {
+        "id": 1014,
+        "number": "09638120114",
+        "provider": "HostServerBD",
+        "status": "assigned",
+        "shop": "Noor Collection",
+        "packageName": "Growth Call Center",
+        "ext": "103",
+        "sale": 1500,
+        "cost": 950,
+        "host": "pbx.example.com",
+        "username": "shop1007",
+        "hasPassword": true
+      },
+      {
+        "id": 1021,
+        "number": "09638120121",
+        "provider": "HostServerBD",
+        "status": "available",
+        "shop": null,
+        "packageName": null,
+        "ext": null,
+        "sale": 1500,
+        "cost": 950,
+        "host": "pbx.example.com",
+        "username": "shop1008",
+        "hasPassword": true
+      },
+      {
+        "id": 1028,
+        "number": "09638120128",
+        "provider": "HostServerBD",
+        "status": "assigned",
+        "shop": "Maa Fashion Gallery",
+        "packageName": "Starter",
+        "ext": "105",
+        "sale": 1500,
+        "cost": 950,
+        "host": "pbx.example.com",
+        "username": "shop1009",
+        "hasPassword": true
+      },
+      {
+        "id": 1035,
+        "number": "09638120135",
+        "provider": "HostServerBD",
+        "status": "available",
+        "shop": null,
+        "packageName": null,
+        "ext": null,
+        "sale": 1500,
+        "cost": 950,
+        "host": "pbx.example.com",
+        "username": "shop1010",
+        "hasPassword": true
+      },
+      {
+        "id": 1042,
+        "number": "09638120142",
+        "provider": "HostServerBD",
+        "status": "requested",
+        "shop": "Green Fashion BD",
+        "packageName": "Starter",
+        "ext": "107",
+        "sale": 1500,
+        "cost": 950,
+        "host": "pbx.example.com",
+        "username": "shop1011",
+        "hasPassword": true
+      },
+      {
+        "id": 1049,
+        "number": "09638120149",
+        "provider": "HostServerBD",
+        "status": "assigned",
+        "shop": "Sultan Clothing",
+        "packageName": "Growth Call Center",
+        "ext": "108",
+        "sale": 1500,
+        "cost": 950,
+        "host": "pbx.example.com",
+        "username": "shop1012",
+        "hasPassword": true
+      },
+      {
+        "id": 1056,
+        "number": "09638120156",
+        "provider": "HostServerBD",
+        "status": "available",
+        "shop": null,
+        "packageName": null,
+        "ext": null,
+        "sale": 1500,
+        "cost": 950,
+        "host": "pbx.example.com",
+        "username": "shop1013",
+        "hasPassword": true
+      },
+      {
+        "id": 1063,
+        "number": "09638120163",
+        "provider": "HostServerBD",
+        "status": "available",
+        "shop": null,
+        "packageName": null,
+        "ext": null,
+        "sale": 1500,
+        "cost": 950,
+        "host": "pbx.example.com",
+        "username": "shop1014",
+        "hasPassword": true
+      },
+      {
+        "id": 1070,
+        "number": "09638120170",
+        "provider": "HostServerBD",
+        "status": "assigned",
+        "shop": "Jamdani House",
+        "packageName": "Starter",
+        "ext": "111",
+        "sale": 1500,
+        "cost": 950,
+        "host": "pbx.example.com",
+        "username": "shop1015",
+        "hasPassword": true
+      },
+      {
+        "id": 1077,
+        "number": "09638120177",
+        "provider": "HostServerBD",
+        "status": "available",
+        "shop": null,
+        "packageName": null,
+        "ext": null,
+        "sale": 1500,
+        "cost": 950,
+        "host": "pbx.example.com",
+        "username": "shop1016",
+        "hasPassword": true
+      }
+    ],
+    "shared": {
+      "number": "09638120000",
+      "users": 14
+    },
+    "income": {
+      "sales": 9000,
+      "profit": 3300,
+      "unsold": 5
+    }
+  },
+  "Platform/CallCenter/Overview": {
+    "counts": {
+      "pending": 6,
+      "leadsNew": 6
+    },
+    "settings": {
+      "numFee": 60,
+      "install": 18450,
+      "rate": 62.5,
+      "vat": 8,
+      "minRech": 8,
+      "bkash": "01700000011",
+      "nagad": "01700000011",
+      "shared": true,
+      "late": false
+    },
+    "stats": {
+      "pending": 6,
+      "active": 121,
+      "totalSellers": 96400,
+      "revenue7": 486250,
+      "minutesHeld": 480
+    },
+    "attention": {
+      "pending": 6,
+      "oldestAgoMin": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ],
+      "dueNames": [
+        {
+          "id": 1000,
+          "name": "Rahim Uddin"
+        },
+        {
+          "id": 1007,
+          "name": "Fatema Begum"
+        },
+        {
+          "id": 1014,
+          "name": "Karim Hossain"
+        },
+        {
+          "id": 1021,
+          "name": "Nasrin Akter"
+        },
+        {
+          "id": 1028,
+          "name": "Tanvir Hasan"
+        },
+        {
+          "id": 1035,
+          "name": "Sharmin Sultana"
+        }
+      ],
+      "low": [
+        {
+          "name": "Ruposhi Fashion House",
+          "minutes": 480
+        },
+        {
+          "name": "Dhaka Dress Point",
+          "minutes": 457
+        },
+        {
+          "name": "Noor Collection",
+          "minutes": 434
+        },
+        {
+          "name": "Shapla Garments",
+          "minutes": 411
+        },
+        {
+          "name": "Maa Fashion Gallery",
+          "minutes": 388
+        },
+        {
+          "name": "Anika Boutique",
+          "minutes": 365
+        },
+        {
+          "name": "Green Fashion BD",
+          "minutes": 342
+        },
+        {
+          "name": "Sultan Clothing",
+          "minutes": 319
+        },
+        {
+          "name": "Rongdhonu Fashion",
+          "minutes": 296
+        },
+        {
+          "name": "Hossain Traders",
+          "minutes": 273
+        },
+        {
+          "name": "Jamdani House",
+          "minutes": 250
+        },
+        {
+          "name": "Narsingdi Textile Point",
+          "minutes": 227
+        }
+      ],
+      "newLeads": 6,
+      "availableNumbers": 6
+    },
+    "chart": [
+      {
+        "amount": 14250,
+        "daysAgo": 6
+      },
+      {
+        "amount": 17520,
+        "daysAgo": 17
+      },
+      {
+        "amount": 20790,
+        "daysAgo": 28
+      },
+      {
+        "amount": 24060,
+        "daysAgo": 39
+      },
+      {
+        "amount": 27330,
+        "daysAgo": 50
+      },
+      {
+        "amount": 30600,
+        "daysAgo": 61
+      },
+      {
+        "amount": 33870,
+        "daysAgo": 72
+      },
+      {
+        "amount": 17190,
+        "daysAgo": 83
+      },
+      {
+        "amount": 20460,
+        "daysAgo": 94
+      },
+      {
+        "amount": 23730,
+        "daysAgo": 105
+      },
+      {
+        "amount": 27000,
+        "daysAgo": 116
+      },
+      {
+        "amount": 30270,
+        "daysAgo": 127
+      },
+      {
+        "amount": 33540,
+        "daysAgo": 138
+      },
+      {
+        "amount": 36810,
+        "daysAgo": 149
+      }
+    ],
+    "stock": {
+      "available": 6,
+      "requested": 6,
+      "assigned": 6,
+      "profit": 486250
+    },
+    "revenueByKind": {
+      "Pending": 86,
+      "Processing": 142,
+      "Shipped": 118,
+      "Delivered": 764,
+      "Returned": 58,
+      "total": 850
+    }
+  },
+  "Platform/CallCenter/Pricing": {
+    "counts": {
+      "pending": 6,
+      "leadsNew": 6
+    },
+    "settings": {
+      "Pending": 86,
+      "Processing": 142,
+      "Shipped": 118,
+      "Delivered": 764,
+      "Returned": 58,
+      "numFee": 60,
+      "install": 18450,
+      "rate": 62.5,
+      "vat": 8,
+      "minRech": 8,
+      "bkash": "01700000011",
+      "nagad": "01700000011",
+      "shared": true,
+      "late": false
+    },
+    "packages": [
+      {
+        "id": 1000,
+        "name": "Startup Lite",
+        "price": 500,
+        "staffLimit": 6,
+        "isActive": true,
+        "isContactOnly": true,
+        "numFee": 60,
+        "install": 18450,
+        "rate": 62.5,
+        "vat": 8,
+        "minRech": 8,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "amount": 850,
+        "isFeatured": true
+      },
+      {
+        "id": 1007,
+        "name": "Startup Max",
+        "price": 1499,
+        "staffLimit": 17,
+        "isActive": true,
+        "isContactOnly": true,
+        "numFee": 80,
+        "install": 23200,
+        "rate": 69.5,
+        "vat": 25,
+        "minRech": 25,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "amount": 1220,
+        "isFeatured": true
+      },
+      {
+        "id": 1014,
+        "name": "Growth",
+        "price": 2999,
+        "staffLimit": 28,
+        "isActive": true,
+        "isContactOnly": true,
+        "numFee": 120,
+        "install": 27950,
+        "rate": 76.5,
+        "vat": 42,
+        "minRech": 42,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "amount": 1590,
+        "isFeatured": true
+      },
+      {
+        "id": 1021,
+        "name": "Enterprise",
+        "price": 6000,
+        "staffLimit": 39,
+        "isActive": true,
+        "isContactOnly": true,
+        "numFee": 130,
+        "install": 32700,
+        "rate": 83.5,
+        "vat": 59,
+        "minRech": 59,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "amount": 1960,
+        "isFeatured": true
+      },
+      {
+        "id": 1028,
+        "name": "Startup Lite",
+        "price": 500,
+        "staffLimit": 50,
+        "isActive": true,
+        "isContactOnly": true,
+        "numFee": 150,
+        "install": 37450,
+        "rate": 90.5,
+        "vat": 76,
+        "minRech": 76,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "amount": 2330,
+        "isFeatured": true
+      },
+      {
+        "id": 1035,
+        "name": "Startup Max",
+        "price": 1499,
+        "staffLimit": 61,
+        "isActive": true,
+        "isContactOnly": true,
+        "numFee": 60,
+        "install": 42200,
+        "rate": 63.5,
+        "vat": 93,
+        "minRech": 93,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "amount": 2700,
+        "isFeatured": true
+      },
+      {
+        "id": 1042,
+        "name": "Growth",
+        "price": 2999,
+        "staffLimit": 72,
+        "isActive": true,
+        "isContactOnly": true,
+        "numFee": 80,
+        "install": 46950,
+        "rate": 70.5,
+        "vat": 110,
+        "minRech": 110,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "amount": 3070,
+        "isFeatured": true
+      },
+      {
+        "id": 1049,
+        "name": "Enterprise",
+        "price": 6000,
+        "staffLimit": 83,
+        "isActive": true,
+        "isContactOnly": true,
+        "numFee": 120,
+        "install": 51700,
+        "rate": 77.5,
+        "vat": 127,
+        "minRech": 127,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "amount": 3440,
+        "isFeatured": true
+      },
+      {
+        "id": 1056,
+        "name": "Startup Lite",
+        "price": 500,
+        "staffLimit": 94,
+        "isActive": true,
+        "isContactOnly": true,
+        "numFee": 130,
+        "install": 56450,
+        "rate": 84.5,
+        "vat": 144,
+        "minRech": 144,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "amount": 3810,
+        "isFeatured": true
+      },
+      {
+        "id": 1063,
+        "name": "Startup Max",
+        "price": 1499,
+        "staffLimit": 105,
+        "isActive": true,
+        "isContactOnly": true,
+        "numFee": 150,
+        "install": 18450,
+        "rate": 91.5,
+        "vat": 161,
+        "minRech": 161,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "amount": 980,
+        "isFeatured": true
+      },
+      {
+        "id": 1070,
+        "name": "Growth",
+        "price": 2999,
+        "staffLimit": 116,
+        "isActive": true,
+        "isContactOnly": true,
+        "numFee": 60,
+        "install": 23200,
+        "rate": 64.5,
+        "vat": 178,
+        "minRech": 178,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "amount": 1350,
+        "isFeatured": true
+      },
+      {
+        "id": 1077,
+        "name": "Enterprise",
+        "price": 6000,
+        "staffLimit": 127,
+        "isActive": true,
+        "isContactOnly": true,
+        "numFee": 80,
+        "install": 27950,
+        "rate": 71.5,
+        "vat": 195,
+        "minRech": 195,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "amount": 1720,
+        "isFeatured": true
+      }
+    ],
+    "packs": [
+      {
+        "id": 1000,
+        "name": "Ruposhi Fashion House",
+        "amount": 850,
+        "isFeatured": true,
+        "isActive": true,
+        "numFee": 60,
+        "install": 18450,
+        "rate": 62.5,
+        "vat": 8,
+        "minRech": 8,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "price": 850,
+        "staffLimit": 6
+      },
+      {
+        "id": 1007,
+        "name": "Dhaka Dress Point",
+        "amount": 1220,
+        "isFeatured": true,
+        "isActive": true,
+        "numFee": 80,
+        "install": 23200,
+        "rate": 69.5,
+        "vat": 25,
+        "minRech": 25,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "price": 1220,
+        "staffLimit": 17
+      },
+      {
+        "id": 1014,
+        "name": "Noor Collection",
+        "amount": 1590,
+        "isFeatured": true,
+        "isActive": true,
+        "numFee": 120,
+        "install": 27950,
+        "rate": 76.5,
+        "vat": 42,
+        "minRech": 42,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "price": 1590,
+        "staffLimit": 28
+      },
+      {
+        "id": 1021,
+        "name": "Shapla Garments",
+        "amount": 1960,
+        "isFeatured": true,
+        "isActive": true,
+        "numFee": 130,
+        "install": 32700,
+        "rate": 83.5,
+        "vat": 59,
+        "minRech": 59,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "price": 1960,
+        "staffLimit": 39
+      },
+      {
+        "id": 1028,
+        "name": "Maa Fashion Gallery",
+        "amount": 2330,
+        "isFeatured": true,
+        "isActive": true,
+        "numFee": 150,
+        "install": 37450,
+        "rate": 90.5,
+        "vat": 76,
+        "minRech": 76,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "price": 2330,
+        "staffLimit": 50
+      },
+      {
+        "id": 1035,
+        "name": "Anika Boutique",
+        "amount": 2700,
+        "isFeatured": true,
+        "isActive": true,
+        "numFee": 60,
+        "install": 42200,
+        "rate": 63.5,
+        "vat": 93,
+        "minRech": 93,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "price": 2700,
+        "staffLimit": 61
+      },
+      {
+        "id": 1042,
+        "name": "Green Fashion BD",
+        "amount": 3070,
+        "isFeatured": true,
+        "isActive": true,
+        "numFee": 80,
+        "install": 46950,
+        "rate": 70.5,
+        "vat": 110,
+        "minRech": 110,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "price": 3070,
+        "staffLimit": 72
+      },
+      {
+        "id": 1049,
+        "name": "Sultan Clothing",
+        "amount": 3440,
+        "isFeatured": true,
+        "isActive": true,
+        "numFee": 120,
+        "install": 51700,
+        "rate": 77.5,
+        "vat": 127,
+        "minRech": 127,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "price": 3440,
+        "staffLimit": 83
+      },
+      {
+        "id": 1056,
+        "name": "Rongdhonu Fashion",
+        "amount": 3810,
+        "isFeatured": true,
+        "isActive": true,
+        "numFee": 130,
+        "install": 56450,
+        "rate": 84.5,
+        "vat": 144,
+        "minRech": 144,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "price": 3810,
+        "staffLimit": 94
+      },
+      {
+        "id": 1063,
+        "name": "Hossain Traders",
+        "amount": 980,
+        "isFeatured": true,
+        "isActive": true,
+        "numFee": 150,
+        "install": 18450,
+        "rate": 91.5,
+        "vat": 161,
+        "minRech": 161,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "price": 980,
+        "staffLimit": 105
+      },
+      {
+        "id": 1070,
+        "name": "Jamdani House",
+        "amount": 1350,
+        "isFeatured": true,
+        "isActive": true,
+        "numFee": 60,
+        "install": 23200,
+        "rate": 64.5,
+        "vat": 178,
+        "minRech": 178,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "price": 1350,
+        "staffLimit": 116
+      },
+      {
+        "id": 1077,
+        "name": "Narsingdi Textile Point",
+        "amount": 1720,
+        "isFeatured": true,
+        "isActive": true,
+        "numFee": 80,
+        "install": 27950,
+        "rate": 71.5,
+        "vat": 195,
+        "minRech": 195,
+        "bkash": "01700000011",
+        "nagad": "01700000011",
+        "shared": true,
+        "late": false,
+        "price": 1720,
+        "staffLimit": 127
+      }
+    ]
+  },
+  "Platform/CallCenter/Sellers": {
+    "counts": {
+      "pending": 6,
+      "leadsNew": 6
+    },
+    "settings": {
+      "numFee": 60,
+      "install": 18450,
+      "rate": 62.5,
+      "vat": 8,
+      "minRech": 8,
+      "bkash": "01700000011",
+      "nagad": "01700000011",
+      "shared": true,
+      "late": false
+    },
+    "sellers": [
+      [
+        {
+          "id": 1000,
+          "shop": "Ruposhi Fashion House",
+          "owner": "Rahim Uddin",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-17T10:00:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1007,
+          "shop": "Dhaka Dress Point",
+          "owner": "Fatema Begum",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-16T11:13:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1014,
+          "shop": "Noor Collection",
+          "owner": "Karim Hossain",
+          "phone": "01700000026",
+          "setup": true,
+          "due": "2026-12-15T12:26:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1021,
+          "shop": "Shapla Garments",
+          "owner": "Nasrin Akter",
+          "phone": "01700000039",
+          "setup": true,
+          "due": "2026-12-14T13:39:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1028,
+          "shop": "Maa Fashion Gallery",
+          "owner": "Tanvir Hasan",
+          "phone": "01700000042",
+          "setup": true,
+          "due": "2026-12-13T14:52:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1035,
+          "shop": "Anika Boutique",
+          "owner": "Sharmin Sultana",
+          "phone": "01700000055",
+          "setup": true,
+          "due": "2026-12-12T15:05:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1042,
+          "shop": "Green Fashion BD",
+          "owner": "Arif Chowdhury",
+          "phone": "01700000068",
+          "setup": true,
+          "due": "2026-12-11T16:18:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1049,
+          "shop": "Sultan Clothing",
+          "owner": "Mim Akter",
+          "phone": "01700000071",
+          "setup": true,
+          "due": "2026-12-10T17:31:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1056,
+          "shop": "Rongdhonu Fashion",
+          "owner": "Sakib Rahman",
+          "phone": "01700000084",
+          "setup": true,
+          "due": "2026-12-09T18:44:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1063,
+          "shop": "Hossain Traders",
+          "owner": "Rupa Das",
+          "phone": "01700000097",
+          "setup": true,
+          "due": "2026-12-08T19:57:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1070,
+          "shop": "Jamdani House",
+          "owner": "Imran Hossain",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-07T10:10:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1077,
+          "shop": "Narsingdi Textile Point",
+          "owner": "Jannat Ferdous",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-06T11:23:00+06:00",
+          "suspended": false
+        }
+      ],
+      [
+        {
+          "id": 1000,
+          "shop": "Ruposhi Fashion House",
+          "owner": "Rahim Uddin",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-17T10:00:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1007,
+          "shop": "Dhaka Dress Point",
+          "owner": "Fatema Begum",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-16T11:13:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1014,
+          "shop": "Noor Collection",
+          "owner": "Karim Hossain",
+          "phone": "01700000026",
+          "setup": true,
+          "due": "2026-12-15T12:26:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1021,
+          "shop": "Shapla Garments",
+          "owner": "Nasrin Akter",
+          "phone": "01700000039",
+          "setup": true,
+          "due": "2026-12-14T13:39:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1028,
+          "shop": "Maa Fashion Gallery",
+          "owner": "Tanvir Hasan",
+          "phone": "01700000042",
+          "setup": true,
+          "due": "2026-12-13T14:52:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1035,
+          "shop": "Anika Boutique",
+          "owner": "Sharmin Sultana",
+          "phone": "01700000055",
+          "setup": true,
+          "due": "2026-12-12T15:05:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1042,
+          "shop": "Green Fashion BD",
+          "owner": "Arif Chowdhury",
+          "phone": "01700000068",
+          "setup": true,
+          "due": "2026-12-11T16:18:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1049,
+          "shop": "Sultan Clothing",
+          "owner": "Mim Akter",
+          "phone": "01700000071",
+          "setup": true,
+          "due": "2026-12-10T17:31:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1056,
+          "shop": "Rongdhonu Fashion",
+          "owner": "Sakib Rahman",
+          "phone": "01700000084",
+          "setup": true,
+          "due": "2026-12-09T18:44:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1063,
+          "shop": "Hossain Traders",
+          "owner": "Rupa Das",
+          "phone": "01700000097",
+          "setup": true,
+          "due": "2026-12-08T19:57:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1070,
+          "shop": "Jamdani House",
+          "owner": "Imran Hossain",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-07T10:10:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1077,
+          "shop": "Narsingdi Textile Point",
+          "owner": "Jannat Ferdous",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-06T11:23:00+06:00",
+          "suspended": false
+        }
+      ],
+      [
+        {
+          "id": 1000,
+          "shop": "Ruposhi Fashion House",
+          "owner": "Rahim Uddin",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-17T10:00:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1007,
+          "shop": "Dhaka Dress Point",
+          "owner": "Fatema Begum",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-16T11:13:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1014,
+          "shop": "Noor Collection",
+          "owner": "Karim Hossain",
+          "phone": "01700000026",
+          "setup": true,
+          "due": "2026-12-15T12:26:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1021,
+          "shop": "Shapla Garments",
+          "owner": "Nasrin Akter",
+          "phone": "01700000039",
+          "setup": true,
+          "due": "2026-12-14T13:39:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1028,
+          "shop": "Maa Fashion Gallery",
+          "owner": "Tanvir Hasan",
+          "phone": "01700000042",
+          "setup": true,
+          "due": "2026-12-13T14:52:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1035,
+          "shop": "Anika Boutique",
+          "owner": "Sharmin Sultana",
+          "phone": "01700000055",
+          "setup": true,
+          "due": "2026-12-12T15:05:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1042,
+          "shop": "Green Fashion BD",
+          "owner": "Arif Chowdhury",
+          "phone": "01700000068",
+          "setup": true,
+          "due": "2026-12-11T16:18:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1049,
+          "shop": "Sultan Clothing",
+          "owner": "Mim Akter",
+          "phone": "01700000071",
+          "setup": true,
+          "due": "2026-12-10T17:31:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1056,
+          "shop": "Rongdhonu Fashion",
+          "owner": "Sakib Rahman",
+          "phone": "01700000084",
+          "setup": true,
+          "due": "2026-12-09T18:44:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1063,
+          "shop": "Hossain Traders",
+          "owner": "Rupa Das",
+          "phone": "01700000097",
+          "setup": true,
+          "due": "2026-12-08T19:57:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1070,
+          "shop": "Jamdani House",
+          "owner": "Imran Hossain",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-07T10:10:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1077,
+          "shop": "Narsingdi Textile Point",
+          "owner": "Jannat Ferdous",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-06T11:23:00+06:00",
+          "suspended": false
+        }
+      ],
+      [
+        {
+          "id": 1000,
+          "shop": "Ruposhi Fashion House",
+          "owner": "Rahim Uddin",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-17T10:00:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1007,
+          "shop": "Dhaka Dress Point",
+          "owner": "Fatema Begum",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-16T11:13:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1014,
+          "shop": "Noor Collection",
+          "owner": "Karim Hossain",
+          "phone": "01700000026",
+          "setup": true,
+          "due": "2026-12-15T12:26:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1021,
+          "shop": "Shapla Garments",
+          "owner": "Nasrin Akter",
+          "phone": "01700000039",
+          "setup": true,
+          "due": "2026-12-14T13:39:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1028,
+          "shop": "Maa Fashion Gallery",
+          "owner": "Tanvir Hasan",
+          "phone": "01700000042",
+          "setup": true,
+          "due": "2026-12-13T14:52:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1035,
+          "shop": "Anika Boutique",
+          "owner": "Sharmin Sultana",
+          "phone": "01700000055",
+          "setup": true,
+          "due": "2026-12-12T15:05:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1042,
+          "shop": "Green Fashion BD",
+          "owner": "Arif Chowdhury",
+          "phone": "01700000068",
+          "setup": true,
+          "due": "2026-12-11T16:18:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1049,
+          "shop": "Sultan Clothing",
+          "owner": "Mim Akter",
+          "phone": "01700000071",
+          "setup": true,
+          "due": "2026-12-10T17:31:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1056,
+          "shop": "Rongdhonu Fashion",
+          "owner": "Sakib Rahman",
+          "phone": "01700000084",
+          "setup": true,
+          "due": "2026-12-09T18:44:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1063,
+          "shop": "Hossain Traders",
+          "owner": "Rupa Das",
+          "phone": "01700000097",
+          "setup": true,
+          "due": "2026-12-08T19:57:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1070,
+          "shop": "Jamdani House",
+          "owner": "Imran Hossain",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-07T10:10:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1077,
+          "shop": "Narsingdi Textile Point",
+          "owner": "Jannat Ferdous",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-06T11:23:00+06:00",
+          "suspended": false
+        }
+      ],
+      [
+        {
+          "id": 1000,
+          "shop": "Ruposhi Fashion House",
+          "owner": "Rahim Uddin",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-17T10:00:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1007,
+          "shop": "Dhaka Dress Point",
+          "owner": "Fatema Begum",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-16T11:13:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1014,
+          "shop": "Noor Collection",
+          "owner": "Karim Hossain",
+          "phone": "01700000026",
+          "setup": true,
+          "due": "2026-12-15T12:26:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1021,
+          "shop": "Shapla Garments",
+          "owner": "Nasrin Akter",
+          "phone": "01700000039",
+          "setup": true,
+          "due": "2026-12-14T13:39:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1028,
+          "shop": "Maa Fashion Gallery",
+          "owner": "Tanvir Hasan",
+          "phone": "01700000042",
+          "setup": true,
+          "due": "2026-12-13T14:52:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1035,
+          "shop": "Anika Boutique",
+          "owner": "Sharmin Sultana",
+          "phone": "01700000055",
+          "setup": true,
+          "due": "2026-12-12T15:05:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1042,
+          "shop": "Green Fashion BD",
+          "owner": "Arif Chowdhury",
+          "phone": "01700000068",
+          "setup": true,
+          "due": "2026-12-11T16:18:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1049,
+          "shop": "Sultan Clothing",
+          "owner": "Mim Akter",
+          "phone": "01700000071",
+          "setup": true,
+          "due": "2026-12-10T17:31:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1056,
+          "shop": "Rongdhonu Fashion",
+          "owner": "Sakib Rahman",
+          "phone": "01700000084",
+          "setup": true,
+          "due": "2026-12-09T18:44:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1063,
+          "shop": "Hossain Traders",
+          "owner": "Rupa Das",
+          "phone": "01700000097",
+          "setup": true,
+          "due": "2026-12-08T19:57:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1070,
+          "shop": "Jamdani House",
+          "owner": "Imran Hossain",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-07T10:10:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1077,
+          "shop": "Narsingdi Textile Point",
+          "owner": "Jannat Ferdous",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-06T11:23:00+06:00",
+          "suspended": false
+        }
+      ],
+      [
+        {
+          "id": 1000,
+          "shop": "Ruposhi Fashion House",
+          "owner": "Rahim Uddin",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-17T10:00:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1007,
+          "shop": "Dhaka Dress Point",
+          "owner": "Fatema Begum",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-16T11:13:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1014,
+          "shop": "Noor Collection",
+          "owner": "Karim Hossain",
+          "phone": "01700000026",
+          "setup": true,
+          "due": "2026-12-15T12:26:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1021,
+          "shop": "Shapla Garments",
+          "owner": "Nasrin Akter",
+          "phone": "01700000039",
+          "setup": true,
+          "due": "2026-12-14T13:39:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1028,
+          "shop": "Maa Fashion Gallery",
+          "owner": "Tanvir Hasan",
+          "phone": "01700000042",
+          "setup": true,
+          "due": "2026-12-13T14:52:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1035,
+          "shop": "Anika Boutique",
+          "owner": "Sharmin Sultana",
+          "phone": "01700000055",
+          "setup": true,
+          "due": "2026-12-12T15:05:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1042,
+          "shop": "Green Fashion BD",
+          "owner": "Arif Chowdhury",
+          "phone": "01700000068",
+          "setup": true,
+          "due": "2026-12-11T16:18:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1049,
+          "shop": "Sultan Clothing",
+          "owner": "Mim Akter",
+          "phone": "01700000071",
+          "setup": true,
+          "due": "2026-12-10T17:31:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1056,
+          "shop": "Rongdhonu Fashion",
+          "owner": "Sakib Rahman",
+          "phone": "01700000084",
+          "setup": true,
+          "due": "2026-12-09T18:44:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1063,
+          "shop": "Hossain Traders",
+          "owner": "Rupa Das",
+          "phone": "01700000097",
+          "setup": true,
+          "due": "2026-12-08T19:57:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1070,
+          "shop": "Jamdani House",
+          "owner": "Imran Hossain",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-07T10:10:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1077,
+          "shop": "Narsingdi Textile Point",
+          "owner": "Jannat Ferdous",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-06T11:23:00+06:00",
+          "suspended": false
+        }
+      ],
+      [
+        {
+          "id": 1000,
+          "shop": "Ruposhi Fashion House",
+          "owner": "Rahim Uddin",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-17T10:00:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1007,
+          "shop": "Dhaka Dress Point",
+          "owner": "Fatema Begum",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-16T11:13:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1014,
+          "shop": "Noor Collection",
+          "owner": "Karim Hossain",
+          "phone": "01700000026",
+          "setup": true,
+          "due": "2026-12-15T12:26:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1021,
+          "shop": "Shapla Garments",
+          "owner": "Nasrin Akter",
+          "phone": "01700000039",
+          "setup": true,
+          "due": "2026-12-14T13:39:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1028,
+          "shop": "Maa Fashion Gallery",
+          "owner": "Tanvir Hasan",
+          "phone": "01700000042",
+          "setup": true,
+          "due": "2026-12-13T14:52:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1035,
+          "shop": "Anika Boutique",
+          "owner": "Sharmin Sultana",
+          "phone": "01700000055",
+          "setup": true,
+          "due": "2026-12-12T15:05:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1042,
+          "shop": "Green Fashion BD",
+          "owner": "Arif Chowdhury",
+          "phone": "01700000068",
+          "setup": true,
+          "due": "2026-12-11T16:18:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1049,
+          "shop": "Sultan Clothing",
+          "owner": "Mim Akter",
+          "phone": "01700000071",
+          "setup": true,
+          "due": "2026-12-10T17:31:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1056,
+          "shop": "Rongdhonu Fashion",
+          "owner": "Sakib Rahman",
+          "phone": "01700000084",
+          "setup": true,
+          "due": "2026-12-09T18:44:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1063,
+          "shop": "Hossain Traders",
+          "owner": "Rupa Das",
+          "phone": "01700000097",
+          "setup": true,
+          "due": "2026-12-08T19:57:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1070,
+          "shop": "Jamdani House",
+          "owner": "Imran Hossain",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-07T10:10:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1077,
+          "shop": "Narsingdi Textile Point",
+          "owner": "Jannat Ferdous",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-06T11:23:00+06:00",
+          "suspended": false
+        }
+      ],
+      [
+        {
+          "id": 1000,
+          "shop": "Ruposhi Fashion House",
+          "owner": "Rahim Uddin",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-17T10:00:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1007,
+          "shop": "Dhaka Dress Point",
+          "owner": "Fatema Begum",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-16T11:13:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1014,
+          "shop": "Noor Collection",
+          "owner": "Karim Hossain",
+          "phone": "01700000026",
+          "setup": true,
+          "due": "2026-12-15T12:26:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1021,
+          "shop": "Shapla Garments",
+          "owner": "Nasrin Akter",
+          "phone": "01700000039",
+          "setup": true,
+          "due": "2026-12-14T13:39:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1028,
+          "shop": "Maa Fashion Gallery",
+          "owner": "Tanvir Hasan",
+          "phone": "01700000042",
+          "setup": true,
+          "due": "2026-12-13T14:52:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1035,
+          "shop": "Anika Boutique",
+          "owner": "Sharmin Sultana",
+          "phone": "01700000055",
+          "setup": true,
+          "due": "2026-12-12T15:05:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1042,
+          "shop": "Green Fashion BD",
+          "owner": "Arif Chowdhury",
+          "phone": "01700000068",
+          "setup": true,
+          "due": "2026-12-11T16:18:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1049,
+          "shop": "Sultan Clothing",
+          "owner": "Mim Akter",
+          "phone": "01700000071",
+          "setup": true,
+          "due": "2026-12-10T17:31:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1056,
+          "shop": "Rongdhonu Fashion",
+          "owner": "Sakib Rahman",
+          "phone": "01700000084",
+          "setup": true,
+          "due": "2026-12-09T18:44:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1063,
+          "shop": "Hossain Traders",
+          "owner": "Rupa Das",
+          "phone": "01700000097",
+          "setup": true,
+          "due": "2026-12-08T19:57:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1070,
+          "shop": "Jamdani House",
+          "owner": "Imran Hossain",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-07T10:10:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1077,
+          "shop": "Narsingdi Textile Point",
+          "owner": "Jannat Ferdous",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-06T11:23:00+06:00",
+          "suspended": false
+        }
+      ],
+      [
+        {
+          "id": 1000,
+          "shop": "Ruposhi Fashion House",
+          "owner": "Rahim Uddin",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-17T10:00:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1007,
+          "shop": "Dhaka Dress Point",
+          "owner": "Fatema Begum",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-16T11:13:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1014,
+          "shop": "Noor Collection",
+          "owner": "Karim Hossain",
+          "phone": "01700000026",
+          "setup": true,
+          "due": "2026-12-15T12:26:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1021,
+          "shop": "Shapla Garments",
+          "owner": "Nasrin Akter",
+          "phone": "01700000039",
+          "setup": true,
+          "due": "2026-12-14T13:39:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1028,
+          "shop": "Maa Fashion Gallery",
+          "owner": "Tanvir Hasan",
+          "phone": "01700000042",
+          "setup": true,
+          "due": "2026-12-13T14:52:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1035,
+          "shop": "Anika Boutique",
+          "owner": "Sharmin Sultana",
+          "phone": "01700000055",
+          "setup": true,
+          "due": "2026-12-12T15:05:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1042,
+          "shop": "Green Fashion BD",
+          "owner": "Arif Chowdhury",
+          "phone": "01700000068",
+          "setup": true,
+          "due": "2026-12-11T16:18:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1049,
+          "shop": "Sultan Clothing",
+          "owner": "Mim Akter",
+          "phone": "01700000071",
+          "setup": true,
+          "due": "2026-12-10T17:31:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1056,
+          "shop": "Rongdhonu Fashion",
+          "owner": "Sakib Rahman",
+          "phone": "01700000084",
+          "setup": true,
+          "due": "2026-12-09T18:44:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1063,
+          "shop": "Hossain Traders",
+          "owner": "Rupa Das",
+          "phone": "01700000097",
+          "setup": true,
+          "due": "2026-12-08T19:57:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1070,
+          "shop": "Jamdani House",
+          "owner": "Imran Hossain",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-07T10:10:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1077,
+          "shop": "Narsingdi Textile Point",
+          "owner": "Jannat Ferdous",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-06T11:23:00+06:00",
+          "suspended": false
+        }
+      ],
+      [
+        {
+          "id": 1000,
+          "shop": "Ruposhi Fashion House",
+          "owner": "Rahim Uddin",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-17T10:00:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1007,
+          "shop": "Dhaka Dress Point",
+          "owner": "Fatema Begum",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-16T11:13:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1014,
+          "shop": "Noor Collection",
+          "owner": "Karim Hossain",
+          "phone": "01700000026",
+          "setup": true,
+          "due": "2026-12-15T12:26:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1021,
+          "shop": "Shapla Garments",
+          "owner": "Nasrin Akter",
+          "phone": "01700000039",
+          "setup": true,
+          "due": "2026-12-14T13:39:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1028,
+          "shop": "Maa Fashion Gallery",
+          "owner": "Tanvir Hasan",
+          "phone": "01700000042",
+          "setup": true,
+          "due": "2026-12-13T14:52:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1035,
+          "shop": "Anika Boutique",
+          "owner": "Sharmin Sultana",
+          "phone": "01700000055",
+          "setup": true,
+          "due": "2026-12-12T15:05:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1042,
+          "shop": "Green Fashion BD",
+          "owner": "Arif Chowdhury",
+          "phone": "01700000068",
+          "setup": true,
+          "due": "2026-12-11T16:18:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1049,
+          "shop": "Sultan Clothing",
+          "owner": "Mim Akter",
+          "phone": "01700000071",
+          "setup": true,
+          "due": "2026-12-10T17:31:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1056,
+          "shop": "Rongdhonu Fashion",
+          "owner": "Sakib Rahman",
+          "phone": "01700000084",
+          "setup": true,
+          "due": "2026-12-09T18:44:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1063,
+          "shop": "Hossain Traders",
+          "owner": "Rupa Das",
+          "phone": "01700000097",
+          "setup": true,
+          "due": "2026-12-08T19:57:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1070,
+          "shop": "Jamdani House",
+          "owner": "Imran Hossain",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-07T10:10:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1077,
+          "shop": "Narsingdi Textile Point",
+          "owner": "Jannat Ferdous",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-06T11:23:00+06:00",
+          "suspended": false
+        }
+      ],
+      [
+        {
+          "id": 1000,
+          "shop": "Ruposhi Fashion House",
+          "owner": "Rahim Uddin",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-17T10:00:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1007,
+          "shop": "Dhaka Dress Point",
+          "owner": "Fatema Begum",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-16T11:13:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1014,
+          "shop": "Noor Collection",
+          "owner": "Karim Hossain",
+          "phone": "01700000026",
+          "setup": true,
+          "due": "2026-12-15T12:26:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1021,
+          "shop": "Shapla Garments",
+          "owner": "Nasrin Akter",
+          "phone": "01700000039",
+          "setup": true,
+          "due": "2026-12-14T13:39:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1028,
+          "shop": "Maa Fashion Gallery",
+          "owner": "Tanvir Hasan",
+          "phone": "01700000042",
+          "setup": true,
+          "due": "2026-12-13T14:52:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1035,
+          "shop": "Anika Boutique",
+          "owner": "Sharmin Sultana",
+          "phone": "01700000055",
+          "setup": true,
+          "due": "2026-12-12T15:05:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1042,
+          "shop": "Green Fashion BD",
+          "owner": "Arif Chowdhury",
+          "phone": "01700000068",
+          "setup": true,
+          "due": "2026-12-11T16:18:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1049,
+          "shop": "Sultan Clothing",
+          "owner": "Mim Akter",
+          "phone": "01700000071",
+          "setup": true,
+          "due": "2026-12-10T17:31:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1056,
+          "shop": "Rongdhonu Fashion",
+          "owner": "Sakib Rahman",
+          "phone": "01700000084",
+          "setup": true,
+          "due": "2026-12-09T18:44:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1063,
+          "shop": "Hossain Traders",
+          "owner": "Rupa Das",
+          "phone": "01700000097",
+          "setup": true,
+          "due": "2026-12-08T19:57:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1070,
+          "shop": "Jamdani House",
+          "owner": "Imran Hossain",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-07T10:10:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1077,
+          "shop": "Narsingdi Textile Point",
+          "owner": "Jannat Ferdous",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-06T11:23:00+06:00",
+          "suspended": false
+        }
+      ],
+      [
+        {
+          "id": 1000,
+          "shop": "Ruposhi Fashion House",
+          "owner": "Rahim Uddin",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-17T10:00:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1007,
+          "shop": "Dhaka Dress Point",
+          "owner": "Fatema Begum",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-16T11:13:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1014,
+          "shop": "Noor Collection",
+          "owner": "Karim Hossain",
+          "phone": "01700000026",
+          "setup": true,
+          "due": "2026-12-15T12:26:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1021,
+          "shop": "Shapla Garments",
+          "owner": "Nasrin Akter",
+          "phone": "01700000039",
+          "setup": true,
+          "due": "2026-12-14T13:39:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1028,
+          "shop": "Maa Fashion Gallery",
+          "owner": "Tanvir Hasan",
+          "phone": "01700000042",
+          "setup": true,
+          "due": "2026-12-13T14:52:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1035,
+          "shop": "Anika Boutique",
+          "owner": "Sharmin Sultana",
+          "phone": "01700000055",
+          "setup": true,
+          "due": "2026-12-12T15:05:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1042,
+          "shop": "Green Fashion BD",
+          "owner": "Arif Chowdhury",
+          "phone": "01700000068",
+          "setup": true,
+          "due": "2026-12-11T16:18:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1049,
+          "shop": "Sultan Clothing",
+          "owner": "Mim Akter",
+          "phone": "01700000071",
+          "setup": true,
+          "due": "2026-12-10T17:31:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1056,
+          "shop": "Rongdhonu Fashion",
+          "owner": "Sakib Rahman",
+          "phone": "01700000084",
+          "setup": true,
+          "due": "2026-12-09T18:44:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1063,
+          "shop": "Hossain Traders",
+          "owner": "Rupa Das",
+          "phone": "01700000097",
+          "setup": true,
+          "due": "2026-12-08T19:57:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1070,
+          "shop": "Jamdani House",
+          "owner": "Imran Hossain",
+          "phone": "01700000000",
+          "setup": true,
+          "due": "2026-12-07T10:10:00+06:00",
+          "suspended": false
+        },
+        {
+          "id": 1077,
+          "shop": "Narsingdi Textile Point",
+          "owner": "Jannat Ferdous",
+          "phone": "01700000013",
+          "setup": true,
+          "due": "2026-12-06T11:23:00+06:00",
+          "suspended": false
+        }
+      ]
+    ],
+    "packages": [
+      {
+        "id": 1000,
+        "name": "Startup Lite",
+        "price": 500,
+        "staffLimit": 6
+      },
+      {
+        "id": 1007,
+        "name": "Startup Max",
+        "price": 1499,
+        "staffLimit": 17
+      },
+      {
+        "id": 1014,
+        "name": "Growth",
+        "price": 2999,
+        "staffLimit": 28
+      },
+      {
+        "id": 1021,
+        "name": "Enterprise",
+        "price": 6000,
+        "staffLimit": 39
+      },
+      {
+        "id": 1028,
+        "name": "Startup Lite",
+        "price": 500,
+        "staffLimit": 50
+      },
+      {
+        "id": 1035,
+        "name": "Startup Max",
+        "price": 1499,
+        "staffLimit": 61
+      },
+      {
+        "id": 1042,
+        "name": "Growth",
+        "price": 2999,
+        "staffLimit": 72
+      },
+      {
+        "id": 1049,
+        "name": "Enterprise",
+        "price": 6000,
+        "staffLimit": 83
+      },
+      {
+        "id": 1056,
+        "name": "Startup Lite",
+        "price": 500,
+        "staffLimit": 94
+      },
+      {
+        "id": 1063,
+        "name": "Startup Max",
+        "price": 1499,
+        "staffLimit": 105
+      },
+      {
+        "id": 1070,
+        "name": "Growth",
+        "price": 2999,
+        "staffLimit": 116
+      },
+      {
+        "id": 1077,
+        "name": "Enterprise",
+        "price": 6000,
+        "staffLimit": 127
+      }
+    ]
+  },
+  "Platform/CallCenter/Usage": {
+    "counts": {
+      "pending": 6,
+      "leadsNew": 6
+    },
+    "settings": {
+      "numFee": 60,
+      "install": 18450,
+      "rate": 62.5,
+      "vat": 8,
+      "minRech": 8,
+      "bkash": "01700000011",
+      "nagad": "01700000011",
+      "shared": true,
+      "late": false
+    },
+    "range": 6,
+    "rows": [
+      {
+        "id": 1000,
+        "name": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "name": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "name": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "name": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "name": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "name": "Sharmin Sultana"
+      }
+    ],
+    "stats": {
+      "calls": 14,
+      "used": 6,
+      "notCalled": 8,
+      "avgLate": 6
+    }
+  },
+  "Platform/Claims": {
+    "claims": [
+      {
+        "id": 1000
+      },
+      {
+        "id": 1007
+      },
+      {
+        "id": 1014
+      },
+      {
+        "id": 1021
+      },
+      {
+        "id": 1028
+      },
+      {
+        "id": 1035
+      },
+      {
+        "id": 1042
+      },
+      {
+        "id": 1049
+      },
+      {
+        "id": 1056
+      },
+      {
+        "id": 1063
+      },
+      {
+        "id": 1070
+      },
+      {
+        "id": 1077
+      }
+    ],
+    "counts": {
+      "pending_review": 6,
+      "pending_payment": 6,
+      "approved": 6,
+      "rejected": 6
+    }
+  },
+  "Platform/Dashboard": {
+    "stats": {
+      "sellers": 148,
+      "active": 121,
+      "expired": 19,
+      "income_total": 486250,
+      "income_month": 486250,
+      "expiring_soon": 7,
+      "pending_approvals": 8,
+      "new_today": 6,
+      "orders_total": 1284,
+      "sales_total": 486250,
+      "points_sold": 186400
+    },
+    "sellers": [
+      {
+        "id": 1000,
+        "name": "Ruposhi Fashion House",
+        "public_id": "SNB10000",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "Customer confirmed on call, deliver after 4 PM.",
+        "approved_at": "2026-12-17T10:00:00+06:00",
+        "owner_name": "Rahim Uddin",
+        "phone": "01700000000",
+        "email": "seller1@example.com",
+        "address": "House 12, Road 3, Mirpur 10, Dhaka",
+        "joined": "17 Dec 2026",
+        "package": "Growth",
+        "package_price": 2999,
+        "status": "active",
+        "expires_at": "14 Jan 2027",
+        "days_left": 6,
+        "paid_total": 17994,
+        "token_balance": 1240,
+        "token_pack": "Growth",
+        "token_until": "14 Jan 2027",
+        "orders": 1284,
+        "revenue": 486250,
+        "customers": 842
+      },
+      {
+        "id": 1007,
+        "name": "Dhaka Dress Point",
+        "public_id": "SNB10013",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "approved_at": "2026-12-16T11:13:00+06:00",
+        "owner_name": "Fatema Begum",
+        "phone": "01700000013",
+        "email": "seller2@example.com",
+        "address": "House 13, Road 4, Uttara Sector 7, Chattogram",
+        "joined": "16 Dec 2026",
+        "package": "Startup Max",
+        "package_price": 1499,
+        "status": "active",
+        "expires_at": "28 Dec 2026",
+        "days_left": 17,
+        "paid_total": 16794,
+        "token_balance": 1180,
+        "token_pack": "Startup Max",
+        "token_until": "28 Dec 2026",
+        "orders": 1188,
+        "revenue": 467500,
+        "customers": 785
+      },
+      {
+        "id": 1014,
+        "name": "Noor Collection",
+        "public_id": "SNB10026",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "Size L available ache, order confirm korbo?",
+        "approved_at": "2026-12-15T12:26:00+06:00",
+        "owner_name": "Karim Hossain",
+        "phone": "01700000026",
+        "email": "seller3@example.com",
+        "address": "House 14, Road 5, Dhanmondi 27, Khulna",
+        "joined": "15 Dec 2026",
+        "package": "Enterprise",
+        "package_price": 6000,
+        "status": "active",
+        "expires_at": "02 Feb 2027",
+        "days_left": 28,
+        "paid_total": 15594,
+        "token_balance": 1120,
+        "token_pack": "Enterprise",
+        "token_until": "02 Feb 2027",
+        "orders": 1092,
+        "revenue": 448750,
+        "customers": 728
+      },
+      {
+        "id": 1021,
+        "name": "Shapla Garments",
+        "public_id": "SNB10039",
+        "approval_status": "pending",
+        "previously_rejected": false,
+        "status_note": "Please call before delivery.",
+        "approved_at": "2026-12-14T13:39:00+06:00",
+        "owner_name": "Nasrin Akter",
+        "phone": "01700000039",
+        "email": "seller4@example.com",
+        "address": "House 15, Road 6, Mohammadpur, Rajshahi",
+        "joined": "14 Dec 2026",
+        "package": "Startup Lite",
+        "package_price": 500,
+        "status": "expired",
+        "expires_at": "14 Jan 2027",
+        "days_left": 39,
+        "paid_total": 14394,
+        "token_balance": 1060,
+        "token_pack": "Startup Lite",
+        "token_until": "14 Jan 2027",
+        "orders": 996,
+        "revenue": 430000,
+        "customers": 671
+      },
+      {
+        "id": 1028,
+        "name": "Maa Fashion Gallery",
+        "public_id": "SNB10052",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "Repeat customer, handle with care.",
+        "approved_at": "2026-12-13T14:52:00+06:00",
+        "owner_name": "Tanvir Hasan",
+        "phone": "01700000042",
+        "email": "seller5@example.com",
+        "address": "House 16, Road 7, Badda, Sylhet",
+        "joined": "13 Dec 2026",
+        "package": "Growth",
+        "package_price": 2999,
+        "status": "active",
+        "expires_at": "28 Dec 2026",
+        "days_left": 50,
+        "paid_total": 13194,
+        "token_balance": 1000,
+        "token_pack": "Growth",
+        "token_until": "28 Dec 2026",
+        "orders": 900,
+        "revenue": 411250,
+        "customers": 614
+      },
+      {
+        "id": 1035,
+        "name": "Anika Boutique",
+        "public_id": "SNB10065",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "approved_at": "2026-12-12T15:05:00+06:00",
+        "owner_name": "Sharmin Sultana",
+        "phone": "01700000055",
+        "email": "seller6@example.com",
+        "address": "House 17, Road 8, Agrabad, Barishal",
+        "joined": "12 Dec 2026",
+        "package": "Startup Max",
+        "package_price": 1499,
+        "status": "none",
+        "expires_at": "02 Feb 2027",
+        "days_left": 61,
+        "paid_total": 11994,
+        "token_balance": 940,
+        "token_pack": "Startup Max",
+        "token_until": "02 Feb 2027",
+        "orders": 804,
+        "revenue": 392500,
+        "customers": 557
+      },
+      {
+        "id": 1042,
+        "name": "Green Fashion BD",
+        "public_id": "SNB10078",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "Customer confirmed on call, deliver after 4 PM.",
+        "approved_at": "2026-12-11T16:18:00+06:00",
+        "owner_name": "Arif Chowdhury",
+        "phone": "01700000068",
+        "email": "seller7@example.com",
+        "address": "House 18, Road 9, Sonadanga, Rangpur",
+        "joined": "17 Dec 2026",
+        "package": "Enterprise",
+        "package_price": 6000,
+        "status": "active",
+        "expires_at": "14 Jan 2027",
+        "days_left": 72,
+        "paid_total": 10794,
+        "token_balance": 880,
+        "token_pack": "Enterprise",
+        "token_until": "14 Jan 2027",
+        "orders": 708,
+        "revenue": 373750,
+        "customers": 500
+      },
+      {
+        "id": 1049,
+        "name": "Sultan Clothing",
+        "public_id": "SNB10091",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "approved_at": "2026-12-10T17:31:00+06:00",
+        "owner_name": "Mim Akter",
+        "phone": "01700000071",
+        "email": "seller8@example.com",
+        "address": "House 19, Road 10, Shaheb Bazar, Cumilla",
+        "joined": "16 Dec 2026",
+        "package": "Startup Lite",
+        "package_price": 500,
+        "status": "active",
+        "expires_at": "28 Dec 2026",
+        "days_left": 83,
+        "paid_total": 9594,
+        "token_balance": 820,
+        "token_pack": "Startup Lite",
+        "token_until": "28 Dec 2026",
+        "orders": 612,
+        "revenue": 355000,
+        "customers": 443
+      },
+      {
+        "id": 1056,
+        "name": "Rongdhonu Fashion",
+        "public_id": "SNB10104",
+        "approval_status": "pending",
+        "previously_rejected": false,
+        "status_note": "Size L available ache, order confirm korbo?",
+        "approved_at": "2026-12-09T18:44:00+06:00",
+        "owner_name": "Sakib Rahman",
+        "phone": "01700000084",
+        "email": "seller9@example.com",
+        "address": "House 20, Road 11, Zindabazar, Narayanganj",
+        "joined": "15 Dec 2026",
+        "package": "Growth",
+        "package_price": 2999,
+        "status": "active",
+        "expires_at": "02 Feb 2027",
+        "days_left": 94,
+        "paid_total": 8394,
+        "token_balance": 760,
+        "token_pack": "Growth",
+        "token_until": "02 Feb 2027",
+        "orders": 516,
+        "revenue": 336250,
+        "customers": 386
+      },
+      {
+        "id": 1063,
+        "name": "Hossain Traders",
+        "public_id": "SNB10117",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "Please call before delivery.",
+        "approved_at": "2026-12-08T19:57:00+06:00",
+        "owner_name": "Rupa Das",
+        "phone": "01700000097",
+        "email": "seller10@example.com",
+        "address": "House 21, Road 3, Nathullabad, Gazipur",
+        "joined": "14 Dec 2026",
+        "package": "Startup Max",
+        "package_price": 1499,
+        "status": "expired",
+        "expires_at": "14 Jan 2027",
+        "days_left": 105,
+        "paid_total": 7194,
+        "token_balance": 700,
+        "token_pack": "Startup Max",
+        "token_until": "14 Jan 2027",
+        "orders": 420,
+        "revenue": 317500,
+        "customers": 329
+      },
+      {
+        "id": 1070,
+        "name": "Jamdani House",
+        "public_id": "SNB10130",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "Repeat customer, handle with care.",
+        "approved_at": "2026-12-07T10:10:00+06:00",
+        "owner_name": "Imran Hossain",
+        "phone": "01700000000",
+        "email": "seller11@example.com",
+        "address": "House 22, Road 4, Dhap, Mymensingh",
+        "joined": "13 Dec 2026",
+        "package": "Enterprise",
+        "package_price": 6000,
+        "status": "active",
+        "expires_at": "28 Dec 2026",
+        "days_left": 116,
+        "paid_total": 5994,
+        "token_balance": 640,
+        "token_pack": "Enterprise",
+        "token_until": "28 Dec 2026",
+        "orders": 324,
+        "revenue": 298750,
+        "customers": 272
+      },
+      {
+        "id": 1077,
+        "name": "Narsingdi Textile Point",
+        "public_id": "SNB10143",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "approved_at": "2026-12-06T11:23:00+06:00",
+        "owner_name": "Jannat Ferdous",
+        "phone": "01700000013",
+        "email": "seller12@example.com",
+        "address": "House 23, Road 5, Kandirpar, Bogura",
+        "joined": "12 Dec 2026",
+        "package": "Startup Lite",
+        "package_price": 500,
+        "status": "none",
+        "expires_at": "02 Feb 2027",
+        "days_left": 127,
+        "paid_total": 4794,
+        "token_balance": 580,
+        "token_pack": "Startup Lite",
+        "token_until": "02 Feb 2027",
+        "orders": 228,
+        "revenue": 280000,
+        "customers": 215
+      }
+    ],
+    "recentPayments": [
+      {
+        "id": 1000,
+        "seller": "Rahim Uddin",
+        "amount": 850,
+        "method": "bKash",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1007,
+        "seller": "Fatema Begum",
+        "amount": 1220,
+        "method": "Nagad",
+        "when": "1 hour ago"
+      },
+      {
+        "id": 1014,
+        "seller": "Karim Hossain",
+        "amount": 1590,
+        "method": "Cash on Delivery",
+        "when": "3 hours ago"
+      },
+      {
+        "id": 1021,
+        "seller": "Nasrin Akter",
+        "amount": 1960,
+        "method": "Bank Transfer",
+        "when": "Yesterday"
+      },
+      {
+        "id": 1028,
+        "seller": "Tanvir Hasan",
+        "amount": 2330,
+        "method": "bKash",
+        "when": "2 days ago"
+      },
+      {
+        "id": 1035,
+        "seller": "Sharmin Sultana",
+        "amount": 2700,
+        "method": "Nagad",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1042,
+        "seller": "Arif Chowdhury",
+        "amount": 3070,
+        "method": "Cash on Delivery",
+        "when": "1 hour ago"
+      },
+      {
+        "id": 1049,
+        "seller": "Mim Akter",
+        "amount": 3440,
+        "method": "Bank Transfer",
+        "when": "3 hours ago"
+      },
+      {
+        "id": 1056,
+        "seller": "Sakib Rahman",
+        "amount": 3810,
+        "method": "bKash",
+        "when": "Yesterday"
+      },
+      {
+        "id": 1063,
+        "seller": "Rupa Das",
+        "amount": 980,
+        "method": "Nagad",
+        "when": "2 days ago"
+      },
+      {
+        "id": 1070,
+        "seller": "Imran Hossain",
+        "amount": 1350,
+        "method": "Cash on Delivery",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1077,
+        "seller": "Jannat Ferdous",
+        "amount": 1720,
+        "method": "Bank Transfer",
+        "when": "1 hour ago"
+      }
+    ],
+    "topSellers": [
+      {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "public_id": "SNB10000",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "Customer confirmed on call, deliver after 4 PM.",
+        "approved_at": "2026-12-17T10:00:00+06:00",
+        "owner_name": "Cotton Three Piece - Maroon",
+        "phone": "01700000000",
+        "email": "seller1@example.com",
+        "address": "House 12, Road 3, Mirpur 10, Dhaka",
+        "joined": "17 Dec 2026",
+        "package": "Growth",
+        "package_price": 2999,
+        "status": "active",
+        "expires_at": "14 Jan 2027",
+        "days_left": 6,
+        "paid_total": 17994,
+        "token_balance": 1240,
+        "token_pack": "Growth",
+        "token_until": "14 Jan 2027",
+        "orders": 1284,
+        "revenue": 486250,
+        "customers": 842
+      },
+      {
+        "id": 1007,
+        "name": "Men's Panjabi - White",
+        "public_id": "SNB10013",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "approved_at": "2026-12-16T11:13:00+06:00",
+        "owner_name": "Men's Panjabi - White",
+        "phone": "01700000013",
+        "email": "seller2@example.com",
+        "address": "House 13, Road 4, Uttara Sector 7, Chattogram",
+        "joined": "16 Dec 2026",
+        "package": "Startup Max",
+        "package_price": 1499,
+        "status": "active",
+        "expires_at": "28 Dec 2026",
+        "days_left": 17,
+        "paid_total": 16794,
+        "token_balance": 1180,
+        "token_pack": "Startup Max",
+        "token_until": "28 Dec 2026",
+        "orders": 1188,
+        "revenue": 467500,
+        "customers": 785
+      },
+      {
+        "id": 1014,
+        "name": "Women's Kurti - Floral",
+        "public_id": "SNB10026",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "Size L available ache, order confirm korbo?",
+        "approved_at": "2026-12-15T12:26:00+06:00",
+        "owner_name": "Women's Kurti - Floral",
+        "phone": "01700000026",
+        "email": "seller3@example.com",
+        "address": "House 14, Road 5, Dhanmondi 27, Khulna",
+        "joined": "15 Dec 2026",
+        "package": "Enterprise",
+        "package_price": 6000,
+        "status": "active",
+        "expires_at": "02 Feb 2027",
+        "days_left": 28,
+        "paid_total": 15594,
+        "token_balance": 1120,
+        "token_pack": "Enterprise",
+        "token_until": "02 Feb 2027",
+        "orders": 1092,
+        "revenue": 448750,
+        "customers": 728
+      },
+      {
+        "id": 1021,
+        "name": "Denim Pant - Slim Fit",
+        "public_id": "SNB10039",
+        "approval_status": "pending",
+        "previously_rejected": false,
+        "status_note": "Please call before delivery.",
+        "approved_at": "2026-12-14T13:39:00+06:00",
+        "owner_name": "Denim Pant - Slim Fit",
+        "phone": "01700000039",
+        "email": "seller4@example.com",
+        "address": "House 15, Road 6, Mohammadpur, Rajshahi",
+        "joined": "14 Dec 2026",
+        "package": "Startup Lite",
+        "package_price": 500,
+        "status": "expired",
+        "expires_at": "14 Jan 2027",
+        "days_left": 39,
+        "paid_total": 14394,
+        "token_balance": 1060,
+        "token_pack": "Startup Lite",
+        "token_until": "14 Jan 2027",
+        "orders": 996,
+        "revenue": 430000,
+        "customers": 671
+      },
+      {
+        "id": 1028,
+        "name": "Saree - Jamdani Style",
+        "public_id": "SNB10052",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "Repeat customer, handle with care.",
+        "approved_at": "2026-12-13T14:52:00+06:00",
+        "owner_name": "Saree - Jamdani Style",
+        "phone": "01700000042",
+        "email": "seller5@example.com",
+        "address": "House 16, Road 7, Badda, Sylhet",
+        "joined": "13 Dec 2026",
+        "package": "Growth",
+        "package_price": 2999,
+        "status": "active",
+        "expires_at": "28 Dec 2026",
+        "days_left": 50,
+        "paid_total": 13194,
+        "token_balance": 1000,
+        "token_pack": "Growth",
+        "token_until": "28 Dec 2026",
+        "orders": 900,
+        "revenue": 411250,
+        "customers": 614
+      },
+      {
+        "id": 1035,
+        "name": "Kids T-Shirt Pack of 3",
+        "public_id": "SNB10065",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "approved_at": "2026-12-12T15:05:00+06:00",
+        "owner_name": "Kids T-Shirt Pack of 3",
+        "phone": "01700000055",
+        "email": "seller6@example.com",
+        "address": "House 17, Road 8, Agrabad, Barishal",
+        "joined": "12 Dec 2026",
+        "package": "Startup Max",
+        "package_price": 1499,
+        "status": "none",
+        "expires_at": "02 Feb 2027",
+        "days_left": 61,
+        "paid_total": 11994,
+        "token_balance": 940,
+        "token_pack": "Startup Max",
+        "token_until": "02 Feb 2027",
+        "orders": 804,
+        "revenue": 392500,
+        "customers": 557
+      },
+      {
+        "id": 1042,
+        "name": "Hoodie - Winter Edition",
+        "public_id": "SNB10078",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "Customer confirmed on call, deliver after 4 PM.",
+        "approved_at": "2026-12-11T16:18:00+06:00",
+        "owner_name": "Hoodie - Winter Edition",
+        "phone": "01700000068",
+        "email": "seller7@example.com",
+        "address": "House 18, Road 9, Sonadanga, Rangpur",
+        "joined": "17 Dec 2026",
+        "package": "Enterprise",
+        "package_price": 6000,
+        "status": "active",
+        "expires_at": "14 Jan 2027",
+        "days_left": 72,
+        "paid_total": 10794,
+        "token_balance": 880,
+        "token_pack": "Enterprise",
+        "token_until": "14 Jan 2027",
+        "orders": 708,
+        "revenue": 373750,
+        "customers": 500
+      },
+      {
+        "id": 1049,
+        "name": "Leather Sandal",
+        "public_id": "SNB10091",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "approved_at": "2026-12-10T17:31:00+06:00",
+        "owner_name": "Leather Sandal",
+        "phone": "01700000071",
+        "email": "seller8@example.com",
+        "address": "House 19, Road 10, Shaheb Bazar, Cumilla",
+        "joined": "16 Dec 2026",
+        "package": "Startup Lite",
+        "package_price": 500,
+        "status": "active",
+        "expires_at": "28 Dec 2026",
+        "days_left": 83,
+        "paid_total": 9594,
+        "token_balance": 820,
+        "token_pack": "Startup Lite",
+        "token_until": "28 Dec 2026",
+        "orders": 612,
+        "revenue": 355000,
+        "customers": 443
+      },
+      {
+        "id": 1056,
+        "name": "Premium Polo Shirt",
+        "public_id": "SNB10104",
+        "approval_status": "pending",
+        "previously_rejected": false,
+        "status_note": "Size L available ache, order confirm korbo?",
+        "approved_at": "2026-12-09T18:44:00+06:00",
+        "owner_name": "Premium Polo Shirt",
+        "phone": "01700000084",
+        "email": "seller9@example.com",
+        "address": "House 20, Road 11, Zindabazar, Narayanganj",
+        "joined": "15 Dec 2026",
+        "package": "Growth",
+        "package_price": 2999,
+        "status": "active",
+        "expires_at": "02 Feb 2027",
+        "days_left": 94,
+        "paid_total": 8394,
+        "token_balance": 760,
+        "token_pack": "Growth",
+        "token_until": "02 Feb 2027",
+        "orders": 516,
+        "revenue": 336250,
+        "customers": 386
+      },
+      {
+        "id": 1063,
+        "name": "Abaya - Black",
+        "public_id": "SNB10117",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "Please call before delivery.",
+        "approved_at": "2026-12-08T19:57:00+06:00",
+        "owner_name": "Abaya - Black",
+        "phone": "01700000097",
+        "email": "seller10@example.com",
+        "address": "House 21, Road 3, Nathullabad, Gazipur",
+        "joined": "14 Dec 2026",
+        "package": "Startup Max",
+        "package_price": 1499,
+        "status": "expired",
+        "expires_at": "14 Jan 2027",
+        "days_left": 105,
+        "paid_total": 7194,
+        "token_balance": 700,
+        "token_pack": "Startup Max",
+        "token_until": "14 Jan 2027",
+        "orders": 420,
+        "revenue": 317500,
+        "customers": 329
+      },
+      {
+        "id": 1070,
+        "name": "Linen Shirt - Sky Blue",
+        "public_id": "SNB10130",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "Repeat customer, handle with care.",
+        "approved_at": "2026-12-07T10:10:00+06:00",
+        "owner_name": "Linen Shirt - Sky Blue",
+        "phone": "01700000000",
+        "email": "seller11@example.com",
+        "address": "House 22, Road 4, Dhap, Mymensingh",
+        "joined": "13 Dec 2026",
+        "package": "Enterprise",
+        "package_price": 6000,
+        "status": "active",
+        "expires_at": "28 Dec 2026",
+        "days_left": 116,
+        "paid_total": 5994,
+        "token_balance": 640,
+        "token_pack": "Enterprise",
+        "token_until": "28 Dec 2026",
+        "orders": 324,
+        "revenue": 298750,
+        "customers": 272
+      },
+      {
+        "id": 1077,
+        "name": "Georgette Hijab",
+        "public_id": "SNB10143",
+        "approval_status": "approved",
+        "previously_rejected": false,
+        "status_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "approved_at": "2026-12-06T11:23:00+06:00",
+        "owner_name": "Georgette Hijab",
+        "phone": "01700000013",
+        "email": "seller12@example.com",
+        "address": "House 23, Road 5, Kandirpar, Bogura",
+        "joined": "12 Dec 2026",
+        "package": "Startup Lite",
+        "package_price": 500,
+        "status": "none",
+        "expires_at": "02 Feb 2027",
+        "days_left": 127,
+        "paid_total": 4794,
+        "token_balance": 580,
+        "token_pack": "Startup Lite",
+        "token_until": "02 Feb 2027",
+        "orders": 228,
+        "revenue": 280000,
+        "customers": 215
+      }
+    ],
+    "expiring": [
+      {
+        "id": 1000,
+        "name": "Ruposhi Fashion House",
+        "package": "Growth",
+        "expires_at": "14 Jan 2027",
+        "days_left": 6
+      },
+      {
+        "id": 1007,
+        "name": "Dhaka Dress Point",
+        "package": "Startup Max",
+        "expires_at": "28 Dec 2026",
+        "days_left": 17
+      },
+      {
+        "id": 1014,
+        "name": "Noor Collection",
+        "package": "Enterprise",
+        "expires_at": "02 Feb 2027",
+        "days_left": 28
+      },
+      {
+        "id": 1021,
+        "name": "Shapla Garments",
+        "package": "Startup Lite",
+        "expires_at": "14 Jan 2027",
+        "days_left": 39
+      },
+      {
+        "id": 1028,
+        "name": "Maa Fashion Gallery",
+        "package": "Growth",
+        "expires_at": "28 Dec 2026",
+        "days_left": 50
+      },
+      {
+        "id": 1035,
+        "name": "Anika Boutique",
+        "package": "Startup Max",
+        "expires_at": "02 Feb 2027",
+        "days_left": 61
+      },
+      {
+        "id": 1042,
+        "name": "Green Fashion BD",
+        "package": "Enterprise",
+        "expires_at": "14 Jan 2027",
+        "days_left": 72
+      },
+      {
+        "id": 1049,
+        "name": "Sultan Clothing",
+        "package": "Startup Lite",
+        "expires_at": "28 Dec 2026",
+        "days_left": 83
+      },
+      {
+        "id": 1056,
+        "name": "Rongdhonu Fashion",
+        "package": "Growth",
+        "expires_at": "02 Feb 2027",
+        "days_left": 94
+      },
+      {
+        "id": 1063,
+        "name": "Hossain Traders",
+        "package": "Startup Max",
+        "expires_at": "14 Jan 2027",
+        "days_left": 105
+      },
+      {
+        "id": 1070,
+        "name": "Jamdani House",
+        "package": "Enterprise",
+        "expires_at": "28 Dec 2026",
+        "days_left": 116
+      },
+      {
+        "id": 1077,
+        "name": "Narsingdi Textile Point",
+        "package": "Startup Lite",
+        "expires_at": "02 Feb 2027",
+        "days_left": 127
+      }
+    ],
+    "packages": [
+      {
+        "name": "Startup Lite",
+        "price": 500,
+        "sellers": 6
+      },
+      {
+        "name": "Startup Max",
+        "price": 1499,
+        "sellers": 17
+      },
+      {
+        "name": "Growth",
+        "price": 2999,
+        "sellers": 28
+      },
+      {
+        "name": "Enterprise",
+        "price": 6000,
+        "sellers": 39
+      },
+      {
+        "name": "Startup Lite",
+        "price": 500,
+        "sellers": 50
+      },
+      {
+        "name": "Startup Max",
+        "price": 1499,
+        "sellers": 61
+      },
+      {
+        "name": "Growth",
+        "price": 2999,
+        "sellers": 72
+      },
+      {
+        "name": "Enterprise",
+        "price": 6000,
+        "sellers": 83
+      },
+      {
+        "name": "Startup Lite",
+        "price": 500,
+        "sellers": 94
+      },
+      {
+        "name": "Startup Max",
+        "price": 1499,
+        "sellers": 105
+      },
+      {
+        "name": "Growth",
+        "price": 2999,
+        "sellers": 116
+      },
+      {
+        "name": "Enterprise",
+        "price": 6000,
+        "sellers": 127
+      }
+    ]
+  },
+  "Platform/SellerDetail": {
+    "seller": {
+      "id": 1000,
+      "name": "Ruposhi Fashion House",
+      "public_id": "SNB10000",
+      "approval_status": "approved",
+      "previously_rejected": false,
+      "status_note": "Customer confirmed on call, deliver after 4 PM.",
+      "approved_at": "2026-12-17T10:00:00+06:00",
+      "owner_name": "Rahim Uddin",
+      "phone": "01700000000",
+      "email": "seller1@example.com",
+      "address": "House 12, Road 3, Mirpur 10, Dhaka",
+      "joined": "17 Dec 2026",
+      "package": "Growth",
+      "package_price": 2999,
+      "status": "active",
+      "expires_at": "14 Jan 2027",
+      "days_left": 6,
+      "paid_total": 17994,
+      "token_balance": 1240,
+      "token_pack": "Growth",
+      "token_until": "14 Jan 2027",
+      "orders": 1284,
+      "revenue": 486250,
+      "customers": 842
+    },
+    "purchaseHistory": [
+      {
+        "id": 1000,
+        "label": "04 Dec",
+        "amount": 850,
+        "method": "bKash",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1007,
+        "label": "05 Dec",
+        "amount": 1220,
+        "method": "Nagad",
+        "when": "1 hour ago"
+      },
+      {
+        "id": 1014,
+        "label": "06 Dec",
+        "amount": 1590,
+        "method": "Cash on Delivery",
+        "when": "3 hours ago"
+      },
+      {
+        "id": 1021,
+        "label": "07 Dec",
+        "amount": 1960,
+        "method": "Bank Transfer",
+        "when": "Yesterday"
+      },
+      {
+        "id": 1028,
+        "label": "08 Dec",
+        "amount": 2330,
+        "method": "bKash",
+        "when": "2 days ago"
+      },
+      {
+        "id": 1035,
+        "label": "09 Dec",
+        "amount": 2700,
+        "method": "Nagad",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1042,
+        "label": "10 Dec",
+        "amount": 3070,
+        "method": "Cash on Delivery",
+        "when": "1 hour ago"
+      },
+      {
+        "id": 1049,
+        "label": "11 Dec",
+        "amount": 3440,
+        "method": "Bank Transfer",
+        "when": "3 hours ago"
+      },
+      {
+        "id": 1056,
+        "label": "12 Dec",
+        "amount": 3810,
+        "method": "bKash",
+        "when": "Yesterday"
+      },
+      {
+        "id": 1063,
+        "label": "13 Dec",
+        "amount": 980,
+        "method": "Nagad",
+        "when": "2 days ago"
+      },
+      {
+        "id": 1070,
+        "label": "14 Dec",
+        "amount": 1350,
+        "method": "Cash on Delivery",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1077,
+        "label": "15 Dec",
+        "amount": 1720,
+        "method": "Bank Transfer",
+        "when": "1 hour ago"
+      },
+      {
+        "id": 1084,
+        "label": "16 Dec",
+        "amount": 2090,
+        "method": "bKash",
+        "when": "3 hours ago"
+      },
+      {
+        "id": 1091,
+        "label": "17 Dec",
+        "amount": 2460,
+        "method": "Nagad",
+        "when": "Yesterday"
+      }
+    ],
+    "payments": [
+      {
+        "id": 1000,
+        "amount": 850,
+        "method": "bKash",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1007,
+        "amount": 1220,
+        "method": "Nagad",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "when": "1 hour ago"
+      },
+      {
+        "id": 1014,
+        "amount": 1590,
+        "method": "Cash on Delivery",
+        "note": "Size L available ache, order confirm korbo?",
+        "when": "3 hours ago"
+      },
+      {
+        "id": 1021,
+        "amount": 1960,
+        "method": "Bank Transfer",
+        "note": "Please call before delivery.",
+        "when": "Yesterday"
+      },
+      {
+        "id": 1028,
+        "amount": 2330,
+        "method": "bKash",
+        "note": "Repeat customer, handle with care.",
+        "when": "2 days ago"
+      },
+      {
+        "id": 1035,
+        "amount": 2700,
+        "method": "Nagad",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1042,
+        "amount": 3070,
+        "method": "Cash on Delivery",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "when": "1 hour ago"
+      },
+      {
+        "id": 1049,
+        "amount": 3440,
+        "method": "Bank Transfer",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "when": "3 hours ago"
+      },
+      {
+        "id": 1056,
+        "amount": 3810,
+        "method": "bKash",
+        "note": "Size L available ache, order confirm korbo?",
+        "when": "Yesterday"
+      },
+      {
+        "id": 1063,
+        "amount": 980,
+        "method": "Nagad",
+        "note": "Please call before delivery.",
+        "when": "2 days ago"
+      },
+      {
+        "id": 1070,
+        "amount": 1350,
+        "method": "Cash on Delivery",
+        "note": "Repeat customer, handle with care.",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1077,
+        "amount": 1720,
+        "method": "Bank Transfer",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "when": "1 hour ago"
+      }
+    ],
+    "packages": [
+      {
+        "id": 1000,
+        "name": "Startup Lite",
+        "price": 500,
+        "credits": 850,
+        "validity_type": "order"
+      },
+      {
+        "id": 1007,
+        "name": "Startup Max",
+        "price": 1499,
+        "credits": 1220,
+        "validity_type": "delivery"
+      },
+      {
+        "id": 1014,
+        "name": "Growth",
+        "price": 2999,
+        "credits": 1590,
+        "validity_type": "payment"
+      },
+      {
+        "id": 1021,
+        "name": "Enterprise",
+        "price": 6000,
+        "credits": 1960,
+        "validity_type": "stock"
+      },
+      {
+        "id": 1028,
+        "name": "Startup Lite",
+        "price": 500,
+        "credits": 2330,
+        "validity_type": "order"
+      },
+      {
+        "id": 1035,
+        "name": "Startup Max",
+        "price": 1499,
+        "credits": 2700,
+        "validity_type": "delivery"
+      },
+      {
+        "id": 1042,
+        "name": "Growth",
+        "price": 2999,
+        "credits": 3070,
+        "validity_type": "payment"
+      },
+      {
+        "id": 1049,
+        "name": "Enterprise",
+        "price": 6000,
+        "credits": 3440,
+        "validity_type": "stock"
+      },
+      {
+        "id": 1056,
+        "name": "Startup Lite",
+        "price": 500,
+        "credits": 3810,
+        "validity_type": "order"
+      },
+      {
+        "id": 1063,
+        "name": "Startup Max",
+        "price": 1499,
+        "credits": 980,
+        "validity_type": "delivery"
+      },
+      {
+        "id": 1070,
+        "name": "Growth",
+        "price": 2999,
+        "credits": 1350,
+        "validity_type": "payment"
+      },
+      {
+        "id": 1077,
+        "name": "Enterprise",
+        "price": 6000,
+        "credits": 1720,
+        "validity_type": "stock"
+      }
+    ],
+    "wallet": {
+      "balance": 1240,
+      "pack": "Growth",
+      "cycle_end": "14 Jan 2027",
+      "wallet_expires_at": "2026-12-17T10:00:00+06:00",
+      "first_purchase_at": "2026-12-17T10:00:00+06:00",
+      "refunded_at": "2026-12-17T10:00:00+06:00",
+      "refund_eligible": true
+    },
+    "tokenLedger": [
+      {
+        "id": 1000,
+        "kind": "order",
+        "amount": 850,
+        "balance_after": 1240,
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1007,
+        "kind": "delivery",
+        "amount": 1220,
+        "balance_after": 1180,
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "when": "1 hour ago"
+      },
+      {
+        "id": 1014,
+        "kind": "payment",
+        "amount": 1590,
+        "balance_after": 1120,
+        "note": "Size L available ache, order confirm korbo?",
+        "when": "3 hours ago"
+      },
+      {
+        "id": 1021,
+        "kind": "stock",
+        "amount": 1960,
+        "balance_after": 1060,
+        "note": "Please call before delivery.",
+        "when": "Yesterday"
+      },
+      {
+        "id": 1028,
+        "kind": "order",
+        "amount": 2330,
+        "balance_after": 1000,
+        "note": "Repeat customer, handle with care.",
+        "when": "2 days ago"
+      },
+      {
+        "id": 1035,
+        "kind": "delivery",
+        "amount": 2700,
+        "balance_after": 940,
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1042,
+        "kind": "payment",
+        "amount": 3070,
+        "balance_after": 880,
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "when": "1 hour ago"
+      },
+      {
+        "id": 1049,
+        "kind": "stock",
+        "amount": 3440,
+        "balance_after": 820,
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "when": "3 hours ago"
+      },
+      {
+        "id": 1056,
+        "kind": "order",
+        "amount": 3810,
+        "balance_after": 760,
+        "note": "Size L available ache, order confirm korbo?",
+        "when": "Yesterday"
+      },
+      {
+        "id": 1063,
+        "kind": "delivery",
+        "amount": 980,
+        "balance_after": 700,
+        "note": "Please call before delivery.",
+        "when": "2 days ago"
+      },
+      {
+        "id": 1070,
+        "kind": "payment",
+        "amount": 1350,
+        "balance_after": 640,
+        "note": "Repeat customer, handle with care.",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1077,
+        "kind": "stock",
+        "amount": 1720,
+        "balance_after": 580,
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "when": "1 hour ago"
+      }
+    ],
+    "claims": [
+      {
+        "id": 1000,
+        "business_id": 1003,
+        "shop": "Ruposhi Fashion House",
+        "kind": "order",
+        "call_minutes": 480,
+        "pack_name": "Growth",
+        "pack_credits": 850,
+        "validity_type": "order",
+        "amount_bdt": 850,
+        "onboarding_fee_bdt": 60,
+        "total_bdt": 850,
+        "method": "bKash",
+        "sender_number": "01700000011",
+        "trx_id": 1003,
+        "status": "active",
+        "admin_note": "Customer confirmed on call, deliver after 4 PM.",
+        "current_balance": 486250,
+        "seller_pending": true,
+        "when": "12 minutes ago",
+        "decided_at": "2026-12-17T10:00:00+06:00"
+      },
+      {
+        "id": 1007,
+        "business_id": 1010,
+        "shop": "Dhaka Dress Point",
+        "kind": "delivery",
+        "call_minutes": 457,
+        "pack_name": "Startup Max",
+        "pack_credits": 1220,
+        "validity_type": "delivery",
+        "amount_bdt": 1220,
+        "onboarding_fee_bdt": 80,
+        "total_bdt": 1220,
+        "method": "Nagad",
+        "sender_number": "01700000011",
+        "trx_id": 1010,
+        "status": "active",
+        "admin_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "current_balance": 467500,
+        "seller_pending": true,
+        "when": "1 hour ago",
+        "decided_at": "2026-12-16T11:13:00+06:00"
+      },
+      {
+        "id": 1014,
+        "business_id": 1017,
+        "shop": "Noor Collection",
+        "kind": "payment",
+        "call_minutes": 434,
+        "pack_name": "Enterprise",
+        "pack_credits": 1590,
+        "validity_type": "payment",
+        "amount_bdt": 1590,
+        "onboarding_fee_bdt": 120,
+        "total_bdt": 1590,
+        "method": "Cash on Delivery",
+        "sender_number": "01700000011",
+        "trx_id": 1017,
+        "status": "active",
+        "admin_note": "Size L available ache, order confirm korbo?",
+        "current_balance": 448750,
+        "seller_pending": true,
+        "when": "3 hours ago",
+        "decided_at": "2026-12-15T12:26:00+06:00"
+      },
+      {
+        "id": 1021,
+        "business_id": 1024,
+        "shop": "Shapla Garments",
+        "kind": "stock",
+        "call_minutes": 411,
+        "pack_name": "Startup Lite",
+        "pack_credits": 1960,
+        "validity_type": "stock",
+        "amount_bdt": 1960,
+        "onboarding_fee_bdt": 130,
+        "total_bdt": 1960,
+        "method": "Bank Transfer",
+        "sender_number": "01700000011",
+        "trx_id": 1024,
+        "status": "expired",
+        "admin_note": "Please call before delivery.",
+        "current_balance": 430000,
+        "seller_pending": true,
+        "when": "Yesterday",
+        "decided_at": "2026-12-14T13:39:00+06:00"
+      },
+      {
+        "id": 1028,
+        "business_id": 1031,
+        "shop": "Maa Fashion Gallery",
+        "kind": "order",
+        "call_minutes": 388,
+        "pack_name": "Growth",
+        "pack_credits": 2330,
+        "validity_type": "order",
+        "amount_bdt": 2330,
+        "onboarding_fee_bdt": 150,
+        "total_bdt": 2330,
+        "method": "bKash",
+        "sender_number": "01700000011",
+        "trx_id": 1031,
+        "status": "active",
+        "admin_note": "Repeat customer, handle with care.",
+        "current_balance": 411250,
+        "seller_pending": false,
+        "when": "2 days ago",
+        "decided_at": "2026-12-13T14:52:00+06:00"
+      },
+      {
+        "id": 1035,
+        "business_id": 1038,
+        "shop": "Anika Boutique",
+        "kind": "delivery",
+        "call_minutes": 365,
+        "pack_name": "Startup Max",
+        "pack_credits": 2700,
+        "validity_type": "delivery",
+        "amount_bdt": 2700,
+        "onboarding_fee_bdt": 60,
+        "total_bdt": 2700,
+        "method": "Nagad",
+        "sender_number": "01700000011",
+        "trx_id": 1038,
+        "status": "none",
+        "admin_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "current_balance": 392500,
+        "seller_pending": true,
+        "when": "12 minutes ago",
+        "decided_at": "2026-12-12T15:05:00+06:00"
+      },
+      {
+        "id": 1042,
+        "business_id": 1045,
+        "shop": "Green Fashion BD",
+        "kind": "payment",
+        "call_minutes": 342,
+        "pack_name": "Enterprise",
+        "pack_credits": 3070,
+        "validity_type": "payment",
+        "amount_bdt": 3070,
+        "onboarding_fee_bdt": 80,
+        "total_bdt": 3070,
+        "method": "Cash on Delivery",
+        "sender_number": "01700000011",
+        "trx_id": 1045,
+        "status": "active",
+        "admin_note": "Customer confirmed on call, deliver after 4 PM.",
+        "current_balance": 373750,
+        "seller_pending": true,
+        "when": "1 hour ago",
+        "decided_at": "2026-12-11T16:18:00+06:00"
+      },
+      {
+        "id": 1049,
+        "business_id": 1052,
+        "shop": "Sultan Clothing",
+        "kind": "stock",
+        "call_minutes": 319,
+        "pack_name": "Startup Lite",
+        "pack_credits": 3440,
+        "validity_type": "stock",
+        "amount_bdt": 3440,
+        "onboarding_fee_bdt": 120,
+        "total_bdt": 3440,
+        "method": "Bank Transfer",
+        "sender_number": "01700000011",
+        "trx_id": 1052,
+        "status": "active",
+        "admin_note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "current_balance": 355000,
+        "seller_pending": true,
+        "when": "3 hours ago",
+        "decided_at": "2026-12-10T17:31:00+06:00"
+      },
+      {
+        "id": 1056,
+        "business_id": 1059,
+        "shop": "Rongdhonu Fashion",
+        "kind": "order",
+        "call_minutes": 296,
+        "pack_name": "Growth",
+        "pack_credits": 3810,
+        "validity_type": "order",
+        "amount_bdt": 3810,
+        "onboarding_fee_bdt": 130,
+        "total_bdt": 3810,
+        "method": "bKash",
+        "sender_number": "01700000011",
+        "trx_id": 1059,
+        "status": "active",
+        "admin_note": "Size L available ache, order confirm korbo?",
+        "current_balance": 336250,
+        "seller_pending": true,
+        "when": "Yesterday",
+        "decided_at": "2026-12-09T18:44:00+06:00"
+      },
+      {
+        "id": 1063,
+        "business_id": 1066,
+        "shop": "Hossain Traders",
+        "kind": "delivery",
+        "call_minutes": 273,
+        "pack_name": "Startup Max",
+        "pack_credits": 980,
+        "validity_type": "delivery",
+        "amount_bdt": 980,
+        "onboarding_fee_bdt": 150,
+        "total_bdt": 980,
+        "method": "Nagad",
+        "sender_number": "01700000011",
+        "trx_id": 1066,
+        "status": "expired",
+        "admin_note": "Please call before delivery.",
+        "current_balance": 317500,
+        "seller_pending": false,
+        "when": "2 days ago",
+        "decided_at": "2026-12-08T19:57:00+06:00"
+      },
+      {
+        "id": 1070,
+        "business_id": 1073,
+        "shop": "Jamdani House",
+        "kind": "payment",
+        "call_minutes": 250,
+        "pack_name": "Enterprise",
+        "pack_credits": 1350,
+        "validity_type": "payment",
+        "amount_bdt": 1350,
+        "onboarding_fee_bdt": 60,
+        "total_bdt": 1350,
+        "method": "Cash on Delivery",
+        "sender_number": "01700000011",
+        "trx_id": 1073,
+        "status": "active",
+        "admin_note": "Repeat customer, handle with care.",
+        "current_balance": 298750,
+        "seller_pending": true,
+        "when": "12 minutes ago",
+        "decided_at": "2026-12-07T10:10:00+06:00"
+      },
+      {
+        "id": 1077,
+        "business_id": 1080,
+        "shop": "Narsingdi Textile Point",
+        "kind": "stock",
+        "call_minutes": 227,
+        "pack_name": "Startup Lite",
+        "pack_credits": 1720,
+        "validity_type": "stock",
+        "amount_bdt": 1720,
+        "onboarding_fee_bdt": 80,
+        "total_bdt": 1720,
+        "method": "Bank Transfer",
+        "sender_number": "01700000011",
+        "trx_id": 1080,
+        "status": "none",
+        "admin_note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "current_balance": 280000,
+        "seller_pending": true,
+        "when": "1 hour ago",
+        "decided_at": "2026-12-06T11:23:00+06:00"
+      }
+    ],
+    "customers": [
+      {
+        "id": 1000,
+        "name": "Ruposhi Fashion House",
+        "phone": "01700000000",
+        "address": "House 12, Road 3, Mirpur 10, Dhaka",
+        "orders": 1284,
+        "delivered": 14,
+        "spent": 18450,
+        "last_order": "2026-12-17T10:00:00+06:00"
+      },
+      {
+        "id": 1007,
+        "name": "Dhaka Dress Point",
+        "phone": "01700000013",
+        "address": "House 13, Road 4, Uttara Sector 7, Chattogram",
+        "orders": 1188,
+        "delivered": 27,
+        "spent": 23200,
+        "last_order": "2026-12-16T11:13:00+06:00"
+      },
+      {
+        "id": 1014,
+        "name": "Noor Collection",
+        "phone": "01700000026",
+        "address": "House 14, Road 5, Dhanmondi 27, Khulna",
+        "orders": 1092,
+        "delivered": 40,
+        "spent": 27950,
+        "last_order": "2026-12-15T12:26:00+06:00"
+      },
+      {
+        "id": 1021,
+        "name": "Shapla Garments",
+        "phone": "01700000039",
+        "address": "House 15, Road 6, Mohammadpur, Rajshahi",
+        "orders": 996,
+        "delivered": 53,
+        "spent": 32700,
+        "last_order": "2026-12-14T13:39:00+06:00"
+      },
+      {
+        "id": 1028,
+        "name": "Maa Fashion Gallery",
+        "phone": "01700000042",
+        "address": "House 16, Road 7, Badda, Sylhet",
+        "orders": 900,
+        "delivered": 66,
+        "spent": 37450,
+        "last_order": "2026-12-13T14:52:00+06:00"
+      },
+      {
+        "id": 1035,
+        "name": "Anika Boutique",
+        "phone": "01700000055",
+        "address": "House 17, Road 8, Agrabad, Barishal",
+        "orders": 804,
+        "delivered": 79,
+        "spent": 42200,
+        "last_order": "2026-12-12T15:05:00+06:00"
+      },
+      {
+        "id": 1042,
+        "name": "Green Fashion BD",
+        "phone": "01700000068",
+        "address": "House 18, Road 9, Sonadanga, Rangpur",
+        "orders": 708,
+        "delivered": 92,
+        "spent": 46950,
+        "last_order": "2026-12-11T16:18:00+06:00"
+      },
+      {
+        "id": 1049,
+        "name": "Sultan Clothing",
+        "phone": "01700000071",
+        "address": "House 19, Road 10, Shaheb Bazar, Cumilla",
+        "orders": 612,
+        "delivered": 105,
+        "spent": 51700,
+        "last_order": "2026-12-10T17:31:00+06:00"
+      },
+      {
+        "id": 1056,
+        "name": "Rongdhonu Fashion",
+        "phone": "01700000084",
+        "address": "House 20, Road 11, Zindabazar, Narayanganj",
+        "orders": 516,
+        "delivered": 118,
+        "spent": 56450,
+        "last_order": "2026-12-09T18:44:00+06:00"
+      },
+      {
+        "id": 1063,
+        "name": "Hossain Traders",
+        "phone": "01700000097",
+        "address": "House 21, Road 3, Nathullabad, Gazipur",
+        "orders": 420,
+        "delivered": 131,
+        "spent": 18450,
+        "last_order": "2026-12-08T19:57:00+06:00"
+      },
+      {
+        "id": 1070,
+        "name": "Jamdani House",
+        "phone": "01700000000",
+        "address": "House 22, Road 4, Dhap, Mymensingh",
+        "orders": 324,
+        "delivered": 144,
+        "spent": 23200,
+        "last_order": "2026-12-07T10:10:00+06:00"
+      },
+      {
+        "id": 1077,
+        "name": "Narsingdi Textile Point",
+        "phone": "01700000013",
+        "address": "House 23, Road 5, Kandirpar, Bogura",
+        "orders": 228,
+        "delivered": 157,
+        "spent": 27950,
+        "last_order": "2026-12-06T11:23:00+06:00"
+      }
+    ]
+  },
+  "Platform/Sellers": {
+    "sellers": [
+      {
+        "id": 1000,
+        "name": "Ruposhi Fashion House",
+        "joined": "17 Dec 2026",
+        "owner_name": "Rahim Uddin",
+        "phone": "01700000000",
+        "token_pack": "Growth",
+        "token_until": "14 Jan 2027",
+        "token_balance": 1240,
+        "paid_total": 17994,
+        "orders": 1284,
+        "revenue": 486250,
+        "customers": 842
+      },
+      {
+        "id": 1007,
+        "name": "Dhaka Dress Point",
+        "joined": "16 Dec 2026",
+        "owner_name": "Fatema Begum",
+        "phone": "01700000013",
+        "token_pack": "Startup Max",
+        "token_until": "28 Dec 2026",
+        "token_balance": 1180,
+        "paid_total": 16794,
+        "orders": 1188,
+        "revenue": 467500,
+        "customers": 785
+      },
+      {
+        "id": 1014,
+        "name": "Noor Collection",
+        "joined": "15 Dec 2026",
+        "owner_name": "Karim Hossain",
+        "phone": "01700000026",
+        "token_pack": "Enterprise",
+        "token_until": "02 Feb 2027",
+        "token_balance": 1120,
+        "paid_total": 15594,
+        "orders": 1092,
+        "revenue": 448750,
+        "customers": 728
+      },
+      {
+        "id": 1021,
+        "name": "Shapla Garments",
+        "joined": "14 Dec 2026",
+        "owner_name": "Nasrin Akter",
+        "phone": "01700000039",
+        "token_pack": "Startup Lite",
+        "token_until": "14 Jan 2027",
+        "token_balance": 1060,
+        "paid_total": 14394,
+        "orders": 996,
+        "revenue": 430000,
+        "customers": 671
+      },
+      {
+        "id": 1028,
+        "name": "Maa Fashion Gallery",
+        "joined": "13 Dec 2026",
+        "owner_name": "Tanvir Hasan",
+        "phone": "01700000042",
+        "token_pack": "Growth",
+        "token_until": "28 Dec 2026",
+        "token_balance": 1000,
+        "paid_total": 13194,
+        "orders": 900,
+        "revenue": 411250,
+        "customers": 614
+      },
+      {
+        "id": 1035,
+        "name": "Anika Boutique",
+        "joined": "12 Dec 2026",
+        "owner_name": "Sharmin Sultana",
+        "phone": "01700000055",
+        "token_pack": "Startup Max",
+        "token_until": "02 Feb 2027",
+        "token_balance": 940,
+        "paid_total": 11994,
+        "orders": 804,
+        "revenue": 392500,
+        "customers": 557
+      },
+      {
+        "id": 1042,
+        "name": "Green Fashion BD",
+        "joined": "17 Dec 2026",
+        "owner_name": "Arif Chowdhury",
+        "phone": "01700000068",
+        "token_pack": "Enterprise",
+        "token_until": "14 Jan 2027",
+        "token_balance": 880,
+        "paid_total": 10794,
+        "orders": 708,
+        "revenue": 373750,
+        "customers": 500
+      },
+      {
+        "id": 1049,
+        "name": "Sultan Clothing",
+        "joined": "16 Dec 2026",
+        "owner_name": "Mim Akter",
+        "phone": "01700000071",
+        "token_pack": "Startup Lite",
+        "token_until": "28 Dec 2026",
+        "token_balance": 820,
+        "paid_total": 9594,
+        "orders": 612,
+        "revenue": 355000,
+        "customers": 443
+      },
+      {
+        "id": 1056,
+        "name": "Rongdhonu Fashion",
+        "joined": "15 Dec 2026",
+        "owner_name": "Sakib Rahman",
+        "phone": "01700000084",
+        "token_pack": "Growth",
+        "token_until": "02 Feb 2027",
+        "token_balance": 760,
+        "paid_total": 8394,
+        "orders": 516,
+        "revenue": 336250,
+        "customers": 386
+      },
+      {
+        "id": 1063,
+        "name": "Hossain Traders",
+        "joined": "14 Dec 2026",
+        "owner_name": "Rupa Das",
+        "phone": "01700000097",
+        "token_pack": "Startup Max",
+        "token_until": "14 Jan 2027",
+        "token_balance": 700,
+        "paid_total": 7194,
+        "orders": 420,
+        "revenue": 317500,
+        "customers": 329
+      },
+      {
+        "id": 1070,
+        "name": "Jamdani House",
+        "joined": "13 Dec 2026",
+        "owner_name": "Imran Hossain",
+        "phone": "01700000000",
+        "token_pack": "Enterprise",
+        "token_until": "28 Dec 2026",
+        "token_balance": 640,
+        "paid_total": 5994,
+        "orders": 324,
+        "revenue": 298750,
+        "customers": 272
+      },
+      {
+        "id": 1077,
+        "name": "Narsingdi Textile Point",
+        "joined": "12 Dec 2026",
+        "owner_name": "Jannat Ferdous",
+        "phone": "01700000013",
+        "token_pack": "Startup Lite",
+        "token_until": "02 Feb 2027",
+        "token_balance": 580,
+        "paid_total": 4794,
+        "orders": 228,
+        "revenue": 280000,
+        "customers": 215
+      }
+    ],
+    "q": "",
+    "pendingApprovals": 6
+  },
+  "Platform/Storefronts": {
+    "storefronts": [
+      {
+        "id": 1000,
+        "shop": "Ruposhi Fashion House",
+        "subdomain": "ruposhi-fashion",
+        "subdomainUrl": "ruposhi-fashion",
+        "customDomain": "ruposhi-fashion.example.com",
+        "domainStatus": "ruposhi-fashion.example.com",
+        "status": "active",
+        "orders": 6,
+        "openReports": 6,
+        "adminNote": "Customer confirmed on call, deliver after 4 PM."
+      },
+      {
+        "id": 1007,
+        "shop": "Dhaka Dress Point",
+        "subdomain": "noor-collection",
+        "subdomainUrl": "noor-collection",
+        "customDomain": "ruposhi-fashion.example.com",
+        "domainStatus": "ruposhi-fashion.example.com",
+        "status": "active",
+        "orders": 17,
+        "openReports": 17,
+        "adminNote": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?"
+      },
+      {
+        "id": 1014,
+        "shop": "Noor Collection",
+        "subdomain": "shapla-garments",
+        "subdomainUrl": "shapla-garments",
+        "customDomain": "ruposhi-fashion.example.com",
+        "domainStatus": "ruposhi-fashion.example.com",
+        "status": "active",
+        "orders": 28,
+        "openReports": 28,
+        "adminNote": "Size L available ache, order confirm korbo?"
+      },
+      {
+        "id": 1021,
+        "shop": "Shapla Garments",
+        "subdomain": "ruposhi-fashion",
+        "subdomainUrl": "ruposhi-fashion",
+        "customDomain": "ruposhi-fashion.example.com",
+        "domainStatus": "ruposhi-fashion.example.com",
+        "status": "expired",
+        "orders": 39,
+        "openReports": 39,
+        "adminNote": "Please call before delivery."
+      },
+      {
+        "id": 1028,
+        "shop": "Maa Fashion Gallery",
+        "subdomain": "noor-collection",
+        "subdomainUrl": "noor-collection",
+        "customDomain": "ruposhi-fashion.example.com",
+        "domainStatus": "ruposhi-fashion.example.com",
+        "status": "active",
+        "orders": 50,
+        "openReports": 50,
+        "adminNote": "Repeat customer, handle with care."
+      },
+      {
+        "id": 1035,
+        "shop": "Anika Boutique",
+        "subdomain": "shapla-garments",
+        "subdomainUrl": "shapla-garments",
+        "customDomain": "ruposhi-fashion.example.com",
+        "domainStatus": "ruposhi-fashion.example.com",
+        "status": "none",
+        "orders": 61,
+        "openReports": 61,
+        "adminNote": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?"
+      },
+      {
+        "id": 1042,
+        "shop": "Green Fashion BD",
+        "subdomain": "ruposhi-fashion",
+        "subdomainUrl": "ruposhi-fashion",
+        "customDomain": "ruposhi-fashion.example.com",
+        "domainStatus": "ruposhi-fashion.example.com",
+        "status": "active",
+        "orders": 72,
+        "openReports": 72,
+        "adminNote": "Customer confirmed on call, deliver after 4 PM."
+      },
+      {
+        "id": 1049,
+        "shop": "Sultan Clothing",
+        "subdomain": "noor-collection",
+        "subdomainUrl": "noor-collection",
+        "customDomain": "ruposhi-fashion.example.com",
+        "domainStatus": "ruposhi-fashion.example.com",
+        "status": "active",
+        "orders": 83,
+        "openReports": 83,
+        "adminNote": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?"
+      },
+      {
+        "id": 1056,
+        "shop": "Rongdhonu Fashion",
+        "subdomain": "shapla-garments",
+        "subdomainUrl": "shapla-garments",
+        "customDomain": "ruposhi-fashion.example.com",
+        "domainStatus": "ruposhi-fashion.example.com",
+        "status": "active",
+        "orders": 94,
+        "openReports": 94,
+        "adminNote": "Size L available ache, order confirm korbo?"
+      },
+      {
+        "id": 1063,
+        "shop": "Hossain Traders",
+        "subdomain": "ruposhi-fashion",
+        "subdomainUrl": "ruposhi-fashion",
+        "customDomain": "ruposhi-fashion.example.com",
+        "domainStatus": "ruposhi-fashion.example.com",
+        "status": "expired",
+        "orders": 105,
+        "openReports": 105,
+        "adminNote": "Please call before delivery."
+      },
+      {
+        "id": 1070,
+        "shop": "Jamdani House",
+        "subdomain": "noor-collection",
+        "subdomainUrl": "noor-collection",
+        "customDomain": "ruposhi-fashion.example.com",
+        "domainStatus": "ruposhi-fashion.example.com",
+        "status": "active",
+        "orders": 116,
+        "openReports": 116,
+        "adminNote": "Repeat customer, handle with care."
+      },
+      {
+        "id": 1077,
+        "shop": "Narsingdi Textile Point",
+        "subdomain": "shapla-garments",
+        "subdomainUrl": "shapla-garments",
+        "customDomain": "ruposhi-fashion.example.com",
+        "domainStatus": "ruposhi-fashion.example.com",
+        "status": "none",
+        "orders": 127,
+        "openReports": 127,
+        "adminNote": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?"
+      }
+    ],
+    "reports": [
+      {
+        "id": 1000,
+        "shop": "Ruposhi Fashion House",
+        "subdomain": "ruposhi-fashion",
+        "reason": "Customer did not answer",
+        "contact": "Rahim Uddin",
+        "pageUrl": "https://example.com/sample",
+        "status": "active",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1007,
+        "shop": "Dhaka Dress Point",
+        "subdomain": "noor-collection",
+        "reason": "Wrong address",
+        "contact": "Fatema Begum",
+        "pageUrl": "https://example.com/sample",
+        "status": "active",
+        "when": "1 hour ago"
+      },
+      {
+        "id": 1014,
+        "shop": "Noor Collection",
+        "subdomain": "shapla-garments",
+        "reason": "Customer changed mind",
+        "contact": "Karim Hossain",
+        "pageUrl": "https://example.com/sample",
+        "status": "active",
+        "when": "3 hours ago"
+      },
+      {
+        "id": 1021,
+        "shop": "Shapla Garments",
+        "subdomain": "ruposhi-fashion",
+        "reason": "Price issue",
+        "contact": "Nasrin Akter",
+        "pageUrl": "https://example.com/sample",
+        "status": "expired",
+        "when": "Yesterday"
+      },
+      {
+        "id": 1028,
+        "shop": "Maa Fashion Gallery",
+        "subdomain": "noor-collection",
+        "reason": "Customer did not answer",
+        "contact": "Tanvir Hasan",
+        "pageUrl": "https://example.com/sample",
+        "status": "active",
+        "when": "2 days ago"
+      },
+      {
+        "id": 1035,
+        "shop": "Anika Boutique",
+        "subdomain": "shapla-garments",
+        "reason": "Wrong address",
+        "contact": "Sharmin Sultana",
+        "pageUrl": "https://example.com/sample",
+        "status": "none",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1042,
+        "shop": "Green Fashion BD",
+        "subdomain": "ruposhi-fashion",
+        "reason": "Customer changed mind",
+        "contact": "Arif Chowdhury",
+        "pageUrl": "https://example.com/sample",
+        "status": "active",
+        "when": "1 hour ago"
+      },
+      {
+        "id": 1049,
+        "shop": "Sultan Clothing",
+        "subdomain": "noor-collection",
+        "reason": "Price issue",
+        "contact": "Mim Akter",
+        "pageUrl": "https://example.com/sample",
+        "status": "active",
+        "when": "3 hours ago"
+      },
+      {
+        "id": 1056,
+        "shop": "Rongdhonu Fashion",
+        "subdomain": "shapla-garments",
+        "reason": "Customer did not answer",
+        "contact": "Sakib Rahman",
+        "pageUrl": "https://example.com/sample",
+        "status": "active",
+        "when": "Yesterday"
+      },
+      {
+        "id": 1063,
+        "shop": "Hossain Traders",
+        "subdomain": "ruposhi-fashion",
+        "reason": "Wrong address",
+        "contact": "Rupa Das",
+        "pageUrl": "https://example.com/sample",
+        "status": "expired",
+        "when": "2 days ago"
+      },
+      {
+        "id": 1070,
+        "shop": "Jamdani House",
+        "subdomain": "noor-collection",
+        "reason": "Customer changed mind",
+        "contact": "Imran Hossain",
+        "pageUrl": "https://example.com/sample",
+        "status": "active",
+        "when": "12 minutes ago"
+      },
+      {
+        "id": 1077,
+        "shop": "Narsingdi Textile Point",
+        "subdomain": "shapla-garments",
+        "reason": "Price issue",
+        "contact": "Jannat Ferdous",
+        "pageUrl": "https://example.com/sample",
+        "status": "none",
+        "when": "1 hour ago"
+      }
+    ],
+    "activeDomains": "ruposhi-fashion.example.com",
+    "domainCap": "ruposhi-fashion.example.com",
+    "domainWarnAt": "ruposhi-fashion.example.com"
+  }
+}

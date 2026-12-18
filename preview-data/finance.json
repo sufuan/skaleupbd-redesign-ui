@@ -1,0 +1,1559 @@
+{
+  "Finance/Accounts": {
+    "accounts": [
+      {
+        "id": 1000,
+        "name": "Cash in Hand",
+        "type": "income",
+        "active": true,
+        "balance": 486250,
+        "today_in": 6,
+        "today_out": 6
+      },
+      {
+        "id": 1007,
+        "name": "bKash Merchant",
+        "type": "expense",
+        "active": true,
+        "balance": 467500,
+        "today_in": 17,
+        "today_out": 17
+      },
+      {
+        "id": 1014,
+        "name": "Nagad",
+        "type": "income",
+        "active": true,
+        "balance": 448750,
+        "today_in": 28,
+        "today_out": 28
+      },
+      {
+        "id": 1021,
+        "name": "DBBL Bank - Mirpur",
+        "type": "expense",
+        "active": true,
+        "balance": 430000,
+        "today_in": 39,
+        "today_out": 39
+      },
+      {
+        "id": 1028,
+        "name": "COD Receivable",
+        "type": "income",
+        "active": false,
+        "balance": 411250,
+        "today_in": 50,
+        "today_out": 50
+      },
+      {
+        "id": 1035,
+        "name": "Petty Cash",
+        "type": "expense",
+        "active": true,
+        "balance": 392500,
+        "today_in": 61,
+        "today_out": 61
+      },
+      {
+        "id": 1042,
+        "name": "Cash in Hand",
+        "type": "income",
+        "active": true,
+        "balance": 373750,
+        "today_in": 72,
+        "today_out": 72
+      },
+      {
+        "id": 1049,
+        "name": "bKash Merchant",
+        "type": "expense",
+        "active": true,
+        "balance": 355000,
+        "today_in": 83,
+        "today_out": 83
+      },
+      {
+        "id": 1056,
+        "name": "Nagad",
+        "type": "income",
+        "active": true,
+        "balance": 336250,
+        "today_in": 94,
+        "today_out": 94
+      },
+      {
+        "id": 1063,
+        "name": "DBBL Bank - Mirpur",
+        "type": "expense",
+        "active": false,
+        "balance": 317500,
+        "today_in": 105,
+        "today_out": 105
+      },
+      {
+        "id": 1070,
+        "name": "COD Receivable",
+        "type": "income",
+        "active": true,
+        "balance": 298750,
+        "today_in": 116,
+        "today_out": 116
+      },
+      {
+        "id": 1077,
+        "name": "Petty Cash",
+        "type": "expense",
+        "active": true,
+        "balance": 280000,
+        "today_in": 127,
+        "today_out": 127
+      }
+    ],
+    "canSee": true,
+    "categories": [
+      {
+        "id": 1000,
+        "name": "Cash in Hand",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1007,
+        "name": "bKash Merchant",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1014,
+        "name": "Nagad",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1021,
+        "name": "DBBL Bank - Mirpur",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1028,
+        "name": "COD Receivable",
+        "kind": "income",
+        "is_system": false
+      },
+      {
+        "id": 1035,
+        "name": "Petty Cash",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1042,
+        "name": "Cash in Hand",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1049,
+        "name": "bKash Merchant",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1056,
+        "name": "Nagad",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1063,
+        "name": "DBBL Bank - Mirpur",
+        "kind": "expense",
+        "is_system": false
+      },
+      {
+        "id": 1070,
+        "name": "COD Receivable",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1077,
+        "name": "Petty Cash",
+        "kind": "expense",
+        "is_system": true
+      }
+    ]
+  },
+  "Finance/CashFlow": {
+    "tab": "all",
+    "days": [
+      {
+        "label": "04 Dec",
+        "in": 18450,
+        "out": 18450,
+        "net": 18450
+      },
+      {
+        "label": "05 Dec",
+        "in": 23200,
+        "out": 23200,
+        "net": 23200
+      },
+      {
+        "label": "06 Dec",
+        "in": 27950,
+        "out": 27950,
+        "net": 27950
+      },
+      {
+        "label": "07 Dec",
+        "in": 32700,
+        "out": 32700,
+        "net": 32700
+      },
+      {
+        "label": "08 Dec",
+        "in": 37450,
+        "out": 37450,
+        "net": 37450
+      },
+      {
+        "label": "09 Dec",
+        "in": 42200,
+        "out": 42200,
+        "net": 42200
+      },
+      {
+        "label": "10 Dec",
+        "in": 46950,
+        "out": 46950,
+        "net": 46950
+      },
+      {
+        "label": "11 Dec",
+        "in": 51700,
+        "out": 51700,
+        "net": 51700
+      },
+      {
+        "label": "12 Dec",
+        "in": 56450,
+        "out": 56450,
+        "net": 56450
+      },
+      {
+        "label": "13 Dec",
+        "in": 18450,
+        "out": 18450,
+        "net": 18450
+      },
+      {
+        "label": "14 Dec",
+        "in": 23200,
+        "out": 23200,
+        "net": 23200
+      },
+      {
+        "label": "15 Dec",
+        "in": 27950,
+        "out": 27950,
+        "net": 27950
+      },
+      {
+        "label": "16 Dec",
+        "in": 32700,
+        "out": 32700,
+        "net": 32700
+      },
+      {
+        "label": "17 Dec",
+        "in": 37450,
+        "out": 37450,
+        "net": 37450
+      }
+    ],
+    "list": [
+      {
+        "id": 1000,
+        "voided": false,
+        "date": "2026-12-17",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "is_reversal": true,
+        "source": "Facebook",
+        "account": 6,
+        "category": "Women's Fashion",
+        "direction": "in",
+        "amount": 850,
+        "running": 18450,
+        "by": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "voided": false,
+        "date": "2026-12-16",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "is_reversal": true,
+        "source": "Website",
+        "account": 17,
+        "category": "Men's Fashion",
+        "direction": "out",
+        "amount": 1220,
+        "running": 23200,
+        "by": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "voided": false,
+        "date": "2026-12-15",
+        "note": "Size L available ache, order confirm korbo?",
+        "is_reversal": true,
+        "source": "WhatsApp",
+        "account": 28,
+        "category": "Kids",
+        "direction": "in",
+        "amount": 1590,
+        "running": 27950,
+        "by": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "voided": false,
+        "date": "2026-12-14",
+        "note": "Please call before delivery.",
+        "is_reversal": true,
+        "source": "Manual",
+        "account": 39,
+        "category": "Footwear",
+        "direction": "out",
+        "amount": 1960,
+        "running": 32700,
+        "by": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "voided": false,
+        "date": "2026-12-13",
+        "note": "Repeat customer, handle with care.",
+        "is_reversal": false,
+        "source": "Facebook",
+        "account": 50,
+        "category": "Accessories",
+        "direction": "in",
+        "amount": 2330,
+        "running": 37450,
+        "by": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "voided": false,
+        "date": "2026-12-12",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "is_reversal": true,
+        "source": "Website",
+        "account": 61,
+        "category": "Women's Fashion",
+        "direction": "out",
+        "amount": 2700,
+        "running": 42200,
+        "by": "Sharmin Sultana"
+      },
+      {
+        "id": 1042,
+        "voided": false,
+        "date": "2026-12-11",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "is_reversal": true,
+        "source": "POS",
+        "account": 72,
+        "category": "Men's Fashion",
+        "direction": "in",
+        "amount": 3070,
+        "running": 46950,
+        "by": "Arif Chowdhury"
+      },
+      {
+        "id": 1049,
+        "voided": false,
+        "date": "2026-12-10",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "is_reversal": true,
+        "source": "Messenger",
+        "account": 83,
+        "category": "Kids",
+        "direction": "out",
+        "amount": 3440,
+        "running": 51700,
+        "by": "Mim Akter"
+      },
+      {
+        "id": 1056,
+        "voided": false,
+        "date": "2026-12-09",
+        "note": "Size L available ache, order confirm korbo?",
+        "is_reversal": true,
+        "source": "Facebook",
+        "account": 94,
+        "category": "Footwear",
+        "direction": "in",
+        "amount": 3810,
+        "running": 56450,
+        "by": "Sakib Rahman"
+      },
+      {
+        "id": 1063,
+        "voided": false,
+        "date": "2026-12-08",
+        "note": "Please call before delivery.",
+        "is_reversal": false,
+        "source": "Website",
+        "account": 105,
+        "category": "Accessories",
+        "direction": "out",
+        "amount": 980,
+        "running": 18450,
+        "by": "Rupa Das"
+      },
+      {
+        "id": 1070,
+        "voided": false,
+        "date": "2026-12-07",
+        "note": "Repeat customer, handle with care.",
+        "is_reversal": true,
+        "source": "WhatsApp",
+        "account": 116,
+        "category": "Women's Fashion",
+        "direction": "in",
+        "amount": 1350,
+        "running": 23200,
+        "by": "Imran Hossain"
+      },
+      {
+        "id": 1077,
+        "voided": false,
+        "date": "2026-12-06",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "is_reversal": true,
+        "source": "Manual",
+        "account": 127,
+        "category": "Men's Fashion",
+        "direction": "out",
+        "amount": 1720,
+        "running": 27950,
+        "by": "Jannat Ferdous"
+      },
+      {
+        "id": 1084,
+        "voided": false,
+        "date": "2026-12-05",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "is_reversal": true,
+        "source": "Facebook",
+        "account": 138,
+        "category": "Kids",
+        "direction": "in",
+        "amount": 2090,
+        "running": 32700,
+        "by": "Mahmudul Hasan"
+      },
+      {
+        "id": 1091,
+        "voided": false,
+        "date": "2026-12-04",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "is_reversal": true,
+        "source": "Website",
+        "account": 149,
+        "category": "Footwear",
+        "direction": "out",
+        "amount": 2460,
+        "running": 37450,
+        "by": "Sumaiya Islam"
+      }
+    ],
+    "filters": {
+      "account": "",
+      "category": "",
+      "direction": "",
+      "source": ""
+    },
+    "accounts": [
+      {
+        "id": 1000,
+        "name": "Cash in Hand",
+        "type": "income",
+        "opening": 18450,
+        "active": true,
+        "balance": 486250
+      },
+      {
+        "id": 1007,
+        "name": "bKash Merchant",
+        "type": "expense",
+        "opening": 23200,
+        "active": true,
+        "balance": 467500
+      },
+      {
+        "id": 1014,
+        "name": "Nagad",
+        "type": "income",
+        "opening": 27950,
+        "active": true,
+        "balance": 448750
+      },
+      {
+        "id": 1021,
+        "name": "DBBL Bank - Mirpur",
+        "type": "expense",
+        "opening": 32700,
+        "active": true,
+        "balance": 430000
+      },
+      {
+        "id": 1028,
+        "name": "COD Receivable",
+        "type": "income",
+        "opening": 37450,
+        "active": false,
+        "balance": 411250
+      },
+      {
+        "id": 1035,
+        "name": "Petty Cash",
+        "type": "expense",
+        "opening": 42200,
+        "active": true,
+        "balance": 392500
+      },
+      {
+        "id": 1042,
+        "name": "Cash in Hand",
+        "type": "income",
+        "opening": 46950,
+        "active": true,
+        "balance": 373750
+      },
+      {
+        "id": 1049,
+        "name": "bKash Merchant",
+        "type": "expense",
+        "opening": 51700,
+        "active": true,
+        "balance": 355000
+      },
+      {
+        "id": 1056,
+        "name": "Nagad",
+        "type": "income",
+        "opening": 56450,
+        "active": true,
+        "balance": 336250
+      },
+      {
+        "id": 1063,
+        "name": "DBBL Bank - Mirpur",
+        "type": "expense",
+        "opening": 18450,
+        "active": false,
+        "balance": 317500
+      },
+      {
+        "id": 1070,
+        "name": "COD Receivable",
+        "type": "income",
+        "opening": 23200,
+        "active": true,
+        "balance": 298750
+      },
+      {
+        "id": 1077,
+        "name": "Petty Cash",
+        "type": "expense",
+        "opening": 27950,
+        "active": true,
+        "balance": 280000
+      }
+    ],
+    "categories": [
+      {
+        "id": 1000,
+        "name": "Product Purchase",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1007,
+        "name": "Delivery Charge",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1014,
+        "name": "Ad Spend",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1021,
+        "name": "Rent",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1028,
+        "name": "Packaging",
+        "kind": "income",
+        "is_system": false
+      },
+      {
+        "id": 1035,
+        "name": "SMS",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1042,
+        "name": "Salary",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1049,
+        "name": "Other Income",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1056,
+        "name": "Product Purchase",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1063,
+        "name": "Delivery Charge",
+        "kind": "expense",
+        "is_system": false
+      },
+      {
+        "id": 1070,
+        "name": "Ad Spend",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1077,
+        "name": "Rent",
+        "kind": "expense",
+        "is_system": true
+      }
+    ],
+    "closedThrough": "17 Dec 2026",
+    "canSee": true
+  },
+  "Finance/Dashboard": {
+    "setupDone": true,
+    "canSee": true,
+    "period": "month",
+    "accounts": [
+      {
+        "id": 1000,
+        "name": "Cash in Hand",
+        "type": "income",
+        "opening": 18450,
+        "active": true,
+        "balance": 486250
+      },
+      {
+        "id": 1007,
+        "name": "bKash Merchant",
+        "type": "expense",
+        "opening": 23200,
+        "active": true,
+        "balance": 467500
+      },
+      {
+        "id": 1014,
+        "name": "Nagad",
+        "type": "income",
+        "opening": 27950,
+        "active": true,
+        "balance": 448750
+      },
+      {
+        "id": 1021,
+        "name": "DBBL Bank - Mirpur",
+        "type": "expense",
+        "opening": 32700,
+        "active": true,
+        "balance": 430000
+      },
+      {
+        "id": 1028,
+        "name": "COD Receivable",
+        "type": "income",
+        "opening": 37450,
+        "active": false,
+        "balance": 411250
+      },
+      {
+        "id": 1035,
+        "name": "Petty Cash",
+        "type": "expense",
+        "opening": 42200,
+        "active": true,
+        "balance": 392500
+      },
+      {
+        "id": 1042,
+        "name": "Cash in Hand",
+        "type": "income",
+        "opening": 46950,
+        "active": true,
+        "balance": 373750
+      },
+      {
+        "id": 1049,
+        "name": "bKash Merchant",
+        "type": "expense",
+        "opening": 51700,
+        "active": true,
+        "balance": 355000
+      },
+      {
+        "id": 1056,
+        "name": "Nagad",
+        "type": "income",
+        "opening": 56450,
+        "active": true,
+        "balance": 336250
+      },
+      {
+        "id": 1063,
+        "name": "DBBL Bank - Mirpur",
+        "type": "expense",
+        "opening": 18450,
+        "active": false,
+        "balance": 317500
+      },
+      {
+        "id": 1070,
+        "name": "COD Receivable",
+        "type": "income",
+        "opening": 23200,
+        "active": true,
+        "balance": 298750
+      },
+      {
+        "id": 1077,
+        "name": "Petty Cash",
+        "type": "expense",
+        "opening": 27950,
+        "active": true,
+        "balance": 280000
+      }
+    ],
+    "categories": [
+      {
+        "id": 1000,
+        "name": "Product Purchase",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1007,
+        "name": "Delivery Charge",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1014,
+        "name": "Ad Spend",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1021,
+        "name": "Rent",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1028,
+        "name": "Packaging",
+        "kind": "income",
+        "is_system": false
+      },
+      {
+        "id": 1035,
+        "name": "SMS",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1042,
+        "name": "Salary",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1049,
+        "name": "Other Income",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1056,
+        "name": "Product Purchase",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1063,
+        "name": "Delivery Charge",
+        "kind": "expense",
+        "is_system": false
+      },
+      {
+        "id": 1070,
+        "name": "Ad Spend",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1077,
+        "name": "Rent",
+        "kind": "expense",
+        "is_system": true
+      }
+    ],
+    "dailyClosingOn": true,
+    "closedThrough": "17 Dec 2026",
+    "recent": [
+      {
+        "id": 1000,
+        "date": "2026-12-17",
+        "date_full": "2026-12-17T10:00:00+06:00",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "type": "income",
+        "direction": "in",
+        "amount": 850,
+        "account": 6,
+        "account_id": 1003,
+        "category": "Women's Fashion",
+        "category_id": 1003,
+        "source": "Facebook",
+        "note_raw": "Customer confirmed on call, deliver after 4 PM.",
+        "voided": true,
+        "is_reversal": true,
+        "by": "Rahim Uddin"
+      },
+      {
+        "id": 1007,
+        "date": "2026-12-16",
+        "date_full": "2026-12-16T11:13:00+06:00",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "type": "expense",
+        "direction": "out",
+        "amount": 1220,
+        "account": 17,
+        "account_id": 1010,
+        "category": "Men's Fashion",
+        "category_id": 1010,
+        "source": "Website",
+        "note_raw": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "voided": true,
+        "is_reversal": true,
+        "by": "Fatema Begum"
+      },
+      {
+        "id": 1014,
+        "date": "2026-12-15",
+        "date_full": "2026-12-15T12:26:00+06:00",
+        "note": "Size L available ache, order confirm korbo?",
+        "type": "income",
+        "direction": "in",
+        "amount": 1590,
+        "account": 28,
+        "account_id": 1017,
+        "category": "Kids",
+        "category_id": 1017,
+        "source": "WhatsApp",
+        "note_raw": "Size L available ache, order confirm korbo?",
+        "voided": true,
+        "is_reversal": true,
+        "by": "Karim Hossain"
+      },
+      {
+        "id": 1021,
+        "date": "2026-12-14",
+        "date_full": "2026-12-14T13:39:00+06:00",
+        "note": "Please call before delivery.",
+        "type": "expense",
+        "direction": "out",
+        "amount": 1960,
+        "account": 39,
+        "account_id": 1024,
+        "category": "Footwear",
+        "category_id": 1024,
+        "source": "Manual",
+        "note_raw": "Please call before delivery.",
+        "voided": true,
+        "is_reversal": true,
+        "by": "Nasrin Akter"
+      },
+      {
+        "id": 1028,
+        "date": "2026-12-13",
+        "date_full": "2026-12-13T14:52:00+06:00",
+        "note": "Repeat customer, handle with care.",
+        "type": "income",
+        "direction": "in",
+        "amount": 2330,
+        "account": 50,
+        "account_id": 1031,
+        "category": "Accessories",
+        "category_id": 1031,
+        "source": "Facebook",
+        "note_raw": "Repeat customer, handle with care.",
+        "voided": false,
+        "is_reversal": false,
+        "by": "Tanvir Hasan"
+      },
+      {
+        "id": 1035,
+        "date": "2026-12-12",
+        "date_full": "2026-12-12T15:05:00+06:00",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "type": "expense",
+        "direction": "out",
+        "amount": 2700,
+        "account": 61,
+        "account_id": 1038,
+        "category": "Women's Fashion",
+        "category_id": 1038,
+        "source": "Website",
+        "note_raw": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "voided": true,
+        "is_reversal": true,
+        "by": "Sharmin Sultana"
+      },
+      {
+        "id": 1042,
+        "date": "2026-12-11",
+        "date_full": "2026-12-11T16:18:00+06:00",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "type": "income",
+        "direction": "in",
+        "amount": 3070,
+        "account": 72,
+        "account_id": 1045,
+        "category": "Men's Fashion",
+        "category_id": 1045,
+        "source": "POS",
+        "note_raw": "Customer confirmed on call, deliver after 4 PM.",
+        "voided": true,
+        "is_reversal": true,
+        "by": "Arif Chowdhury"
+      },
+      {
+        "id": 1049,
+        "date": "2026-12-10",
+        "date_full": "2026-12-10T17:31:00+06:00",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "type": "expense",
+        "direction": "out",
+        "amount": 3440,
+        "account": 83,
+        "account_id": 1052,
+        "category": "Kids",
+        "category_id": 1052,
+        "source": "Messenger",
+        "note_raw": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "voided": true,
+        "is_reversal": true,
+        "by": "Mim Akter"
+      },
+      {
+        "id": 1056,
+        "date": "2026-12-09",
+        "date_full": "2026-12-09T18:44:00+06:00",
+        "note": "Size L available ache, order confirm korbo?",
+        "type": "income",
+        "direction": "in",
+        "amount": 3810,
+        "account": 94,
+        "account_id": 1059,
+        "category": "Footwear",
+        "category_id": 1059,
+        "source": "Facebook",
+        "note_raw": "Size L available ache, order confirm korbo?",
+        "voided": true,
+        "is_reversal": true,
+        "by": "Sakib Rahman"
+      },
+      {
+        "id": 1063,
+        "date": "2026-12-08",
+        "date_full": "2026-12-08T19:57:00+06:00",
+        "note": "Please call before delivery.",
+        "type": "expense",
+        "direction": "out",
+        "amount": 980,
+        "account": 105,
+        "account_id": 1066,
+        "category": "Accessories",
+        "category_id": 1066,
+        "source": "Website",
+        "note_raw": "Please call before delivery.",
+        "voided": false,
+        "is_reversal": false,
+        "by": "Rupa Das"
+      },
+      {
+        "id": 1070,
+        "date": "2026-12-07",
+        "date_full": "2026-12-07T10:10:00+06:00",
+        "note": "Repeat customer, handle with care.",
+        "type": "income",
+        "direction": "in",
+        "amount": 1350,
+        "account": 116,
+        "account_id": 1073,
+        "category": "Women's Fashion",
+        "category_id": 1073,
+        "source": "WhatsApp",
+        "note_raw": "Repeat customer, handle with care.",
+        "voided": true,
+        "is_reversal": true,
+        "by": "Imran Hossain"
+      },
+      {
+        "id": 1077,
+        "date": "2026-12-06",
+        "date_full": "2026-12-06T11:23:00+06:00",
+        "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "type": "expense",
+        "direction": "out",
+        "amount": 1720,
+        "account": 127,
+        "account_id": 1080,
+        "category": "Men's Fashion",
+        "category_id": 1080,
+        "source": "Manual",
+        "note_raw": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "voided": true,
+        "is_reversal": true,
+        "by": "Jannat Ferdous"
+      },
+      {
+        "id": 1084,
+        "date": "2026-12-05",
+        "date_full": "2026-12-05T12:36:00+06:00",
+        "note": "Customer confirmed on call, deliver after 4 PM.",
+        "type": "income",
+        "direction": "in",
+        "amount": 2090,
+        "account": 138,
+        "account_id": 1087,
+        "category": "Kids",
+        "category_id": 1087,
+        "source": "Facebook",
+        "note_raw": "Customer confirmed on call, deliver after 4 PM.",
+        "voided": true,
+        "is_reversal": true,
+        "by": "Mahmudul Hasan"
+      },
+      {
+        "id": 1091,
+        "date": "2026-12-04",
+        "date_full": "2026-12-04T13:49:00+06:00",
+        "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "type": "expense",
+        "direction": "out",
+        "amount": 2460,
+        "account": 149,
+        "account_id": 1094,
+        "category": "Footwear",
+        "category_id": 1094,
+        "source": "Website",
+        "note_raw": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "voided": true,
+        "is_reversal": true,
+        "by": "Sumaiya Islam"
+      }
+    ],
+    "figures": {
+      "profit": 486250,
+      "expense": 850,
+      "revenue": 486250,
+      "otherIncome": 486250,
+      "rtoLoss": 850,
+      "productCost": 850,
+      "courierCharges": "Pathao"
+    },
+    "bridge": {
+      "still": 18450,
+      "estimate": 18450,
+      "sales": 486250,
+      "charges": 60,
+      "received": 14
+    },
+    "dues": {
+      "total": 850,
+      "count": 6
+    },
+    "totalCash": 850,
+    "inventoryValue": 850,
+    "supplierDue": "Baburhat Textile",
+    "stalePayouts": {
+      "count": 6,
+      "amount": 850
+    },
+    "cashAccount": {
+      "name": "Cash in Hand",
+      "balance": 486250,
+      "id": 1000
+    },
+    "closingToday": {
+      "difference": 18450
+    }
+  },
+  "Finance/IncomeExpense": {
+    "tab": "all",
+    "categoryFilter": {
+      "name": "Product Purchase"
+    },
+    "byCategory": [
+      {
+        "name": "Product Purchase",
+        "income": 486250,
+        "expense": 850
+      },
+      {
+        "name": "Delivery Charge",
+        "income": 467500,
+        "expense": 1220
+      },
+      {
+        "name": "Ad Spend",
+        "income": 448750,
+        "expense": 1590
+      },
+      {
+        "name": "Rent",
+        "income": 430000,
+        "expense": 1960
+      },
+      {
+        "name": "Packaging",
+        "income": 411250,
+        "expense": 2330
+      },
+      {
+        "name": "SMS",
+        "income": 392500,
+        "expense": 2700
+      },
+      {
+        "name": "Salary",
+        "income": 373750,
+        "expense": 3070
+      },
+      {
+        "name": "Other Income",
+        "income": 355000,
+        "expense": 3440
+      },
+      {
+        "name": "Product Purchase",
+        "income": 336250,
+        "expense": 3810
+      },
+      {
+        "name": "Delivery Charge",
+        "income": 317500,
+        "expense": 980
+      },
+      {
+        "name": "Ad Spend",
+        "income": 298750,
+        "expense": 1350
+      },
+      {
+        "name": "Rent",
+        "income": 280000,
+        "expense": 1720
+      }
+    ],
+    "list": {
+      "current_page": 1,
+      "data": [
+        {
+          "id": 1000,
+          "voided": false,
+          "date": "2026-12-17",
+          "note": "Customer confirmed on call, deliver after 4 PM.",
+          "source": "Facebook",
+          "category": "Women's Fashion",
+          "account": 6,
+          "direction": "in",
+          "amount": 850,
+          "is_reversal": true
+        },
+        {
+          "id": 1007,
+          "voided": false,
+          "date": "2026-12-16",
+          "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "source": "Website",
+          "category": "Men's Fashion",
+          "account": 17,
+          "direction": "out",
+          "amount": 1220,
+          "is_reversal": true
+        },
+        {
+          "id": 1014,
+          "voided": false,
+          "date": "2026-12-15",
+          "note": "Size L available ache, order confirm korbo?",
+          "source": "WhatsApp",
+          "category": "Kids",
+          "account": 28,
+          "direction": "in",
+          "amount": 1590,
+          "is_reversal": true
+        },
+        {
+          "id": 1021,
+          "voided": false,
+          "date": "2026-12-14",
+          "note": "Please call before delivery.",
+          "source": "Manual",
+          "category": "Footwear",
+          "account": 39,
+          "direction": "out",
+          "amount": 1960,
+          "is_reversal": true
+        },
+        {
+          "id": 1028,
+          "voided": false,
+          "date": "2026-12-13",
+          "note": "Repeat customer, handle with care.",
+          "source": "Facebook",
+          "category": "Accessories",
+          "account": 50,
+          "direction": "in",
+          "amount": 2330,
+          "is_reversal": false
+        },
+        {
+          "id": 1035,
+          "voided": false,
+          "date": "2026-12-12",
+          "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "source": "Website",
+          "category": "Women's Fashion",
+          "account": 61,
+          "direction": "out",
+          "amount": 2700,
+          "is_reversal": true
+        },
+        {
+          "id": 1042,
+          "voided": false,
+          "date": "2026-12-11",
+          "note": "Customer confirmed on call, deliver after 4 PM.",
+          "source": "POS",
+          "category": "Men's Fashion",
+          "account": 72,
+          "direction": "in",
+          "amount": 3070,
+          "is_reversal": true
+        },
+        {
+          "id": 1049,
+          "voided": false,
+          "date": "2026-12-10",
+          "note": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+          "source": "Messenger",
+          "category": "Kids",
+          "account": 83,
+          "direction": "out",
+          "amount": 3440,
+          "is_reversal": true
+        },
+        {
+          "id": 1056,
+          "voided": false,
+          "date": "2026-12-09",
+          "note": "Size L available ache, order confirm korbo?",
+          "source": "Facebook",
+          "category": "Footwear",
+          "account": 94,
+          "direction": "in",
+          "amount": 3810,
+          "is_reversal": true
+        },
+        {
+          "id": 1063,
+          "voided": false,
+          "date": "2026-12-08",
+          "note": "Please call before delivery.",
+          "source": "Website",
+          "category": "Accessories",
+          "account": 105,
+          "direction": "out",
+          "amount": 980,
+          "is_reversal": false
+        },
+        {
+          "id": 1070,
+          "voided": false,
+          "date": "2026-12-07",
+          "note": "Repeat customer, handle with care.",
+          "source": "WhatsApp",
+          "category": "Women's Fashion",
+          "account": 116,
+          "direction": "in",
+          "amount": 1350,
+          "is_reversal": true
+        },
+        {
+          "id": 1077,
+          "voided": false,
+          "date": "2026-12-06",
+          "note": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "source": "Manual",
+          "category": "Men's Fashion",
+          "account": 127,
+          "direction": "out",
+          "amount": 1720,
+          "is_reversal": true
+        }
+      ],
+      "first_page_url": "https://example.com/?page=1",
+      "from": 1,
+      "last_page": 9,
+      "last_page_url": "https://example.com/?page=9",
+      "links": [
+        {
+          "url": null,
+          "label": "&laquo; Previous",
+          "active": false
+        },
+        {
+          "url": "https://example.com/?page=1",
+          "label": "1",
+          "active": true
+        },
+        {
+          "url": "https://example.com/?page=2",
+          "label": "2",
+          "active": false
+        },
+        {
+          "url": "https://example.com/?page=3",
+          "label": "3",
+          "active": false
+        },
+        {
+          "url": "https://example.com/?page=2",
+          "label": "Next &raquo;",
+          "active": false
+        }
+      ],
+      "next_page_url": "https://example.com/?page=2",
+      "path": "https://example.com",
+      "per_page": 20,
+      "prev_page_url": null,
+      "to": 12,
+      "total": 174
+    },
+    "listTotal": 850,
+    "listPage": {
+      "current_page": 1,
+      "last_page": 6,
+      "total": 850
+    },
+    "totalIncome": 486250,
+    "totalExpense": 850,
+    "accounts": [
+      {
+        "id": 1000,
+        "name": "Cash in Hand",
+        "type": "income",
+        "opening": 18450,
+        "active": true,
+        "balance": 486250
+      },
+      {
+        "id": 1007,
+        "name": "bKash Merchant",
+        "type": "expense",
+        "opening": 23200,
+        "active": true,
+        "balance": 467500
+      },
+      {
+        "id": 1014,
+        "name": "Nagad",
+        "type": "income",
+        "opening": 27950,
+        "active": true,
+        "balance": 448750
+      },
+      {
+        "id": 1021,
+        "name": "DBBL Bank - Mirpur",
+        "type": "expense",
+        "opening": 32700,
+        "active": true,
+        "balance": 430000
+      },
+      {
+        "id": 1028,
+        "name": "COD Receivable",
+        "type": "income",
+        "opening": 37450,
+        "active": false,
+        "balance": 411250
+      },
+      {
+        "id": 1035,
+        "name": "Petty Cash",
+        "type": "expense",
+        "opening": 42200,
+        "active": true,
+        "balance": 392500
+      },
+      {
+        "id": 1042,
+        "name": "Cash in Hand",
+        "type": "income",
+        "opening": 46950,
+        "active": true,
+        "balance": 373750
+      },
+      {
+        "id": 1049,
+        "name": "bKash Merchant",
+        "type": "expense",
+        "opening": 51700,
+        "active": true,
+        "balance": 355000
+      },
+      {
+        "id": 1056,
+        "name": "Nagad",
+        "type": "income",
+        "opening": 56450,
+        "active": true,
+        "balance": 336250
+      },
+      {
+        "id": 1063,
+        "name": "DBBL Bank - Mirpur",
+        "type": "expense",
+        "opening": 18450,
+        "active": false,
+        "balance": 317500
+      },
+      {
+        "id": 1070,
+        "name": "COD Receivable",
+        "type": "income",
+        "opening": 23200,
+        "active": true,
+        "balance": 298750
+      },
+      {
+        "id": 1077,
+        "name": "Petty Cash",
+        "type": "expense",
+        "opening": 27950,
+        "active": true,
+        "balance": 280000
+      }
+    ],
+    "categories": [
+      {
+        "id": 1000,
+        "name": "Product Purchase",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1007,
+        "name": "Delivery Charge",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1014,
+        "name": "Ad Spend",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1021,
+        "name": "Rent",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1028,
+        "name": "Packaging",
+        "kind": "income",
+        "is_system": false
+      },
+      {
+        "id": 1035,
+        "name": "SMS",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1042,
+        "name": "Salary",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1049,
+        "name": "Other Income",
+        "kind": "expense",
+        "is_system": true
+      },
+      {
+        "id": 1056,
+        "name": "Product Purchase",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1063,
+        "name": "Delivery Charge",
+        "kind": "expense",
+        "is_system": false
+      },
+      {
+        "id": 1070,
+        "name": "Ad Spend",
+        "kind": "income",
+        "is_system": true
+      },
+      {
+        "id": 1077,
+        "name": "Rent",
+        "kind": "expense",
+        "is_system": true
+      }
+    ],
+    "canSee": true
+  }
+}

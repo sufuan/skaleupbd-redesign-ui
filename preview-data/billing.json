@@ -1,0 +1,322 @@
+{
+  "Billing/Index": {
+    "balance": 1240,
+    "pointsPerOrder": 1,
+    "threshold": 100,
+    "blocked": false,
+    "low": false,
+    "pendingApproval": false,
+    "pack": {
+      "name": "Growth",
+      "feature_labels": [
+        "Orders",
+        "Inventory",
+        "Courier booking",
+        "Finance",
+        "Reports",
+        "Messages & AI reply",
+        "Call Center"
+      ],
+      "validity_type": "monthly",
+      "cycle_start": "17 Dec 2026",
+      "cycle_end": "14 Jan 2027",
+      "wallet_expires_at": "2026-12-17T10:00:00+06:00"
+    },
+    "packs": [
+      {
+        "id": 1001,
+        "name": "Startup Lite",
+        "price_bdt": 500,
+        "credits": 500,
+        "validity_type": "monthly",
+        "rate": 1.0,
+        "feature_labels": [
+          "Orders",
+          "Inventory",
+          "Courier booking",
+          "Finance",
+          "Reports"
+        ]
+      },
+      {
+        "id": 1002,
+        "name": "Startup Max",
+        "price_bdt": 1000,
+        "credits": 1200,
+        "validity_type": "monthly",
+        "rate": 0.83,
+        "feature_labels": [
+          "Orders",
+          "Inventory",
+          "Courier booking",
+          "Finance",
+          "Reports",
+          "Messages & AI reply"
+        ]
+      },
+      {
+        "id": 1003,
+        "name": "Growth",
+        "price_bdt": 2500,
+        "credits": 3500,
+        "validity_type": "monthly",
+        "rate": 0.71,
+        "feature_labels": [
+          "Orders",
+          "Inventory",
+          "Courier booking",
+          "Finance",
+          "Reports",
+          "Messages & AI reply",
+          "Call Center",
+          "Ads & profit"
+        ]
+      },
+      {
+        "id": 1004,
+        "name": "Enterprise",
+        "price_bdt": 6000,
+        "credits": 10000,
+        "validity_type": "monthly",
+        "rate": 0.6,
+        "feature_labels": [
+          "Orders",
+          "Inventory",
+          "Courier booking",
+          "Finance",
+          "Reports",
+          "Messages & AI reply",
+          "Call Center",
+          "Ads & profit",
+          "HRM & payroll",
+          "Priority support"
+        ]
+      },
+      {
+        "id": 1005,
+        "name": "Yearly Wallet",
+        "price_bdt": 12000,
+        "credits": 18000,
+        "validity_type": "yearly_wallet",
+        "rate": 0.67,
+        "feature_labels": [
+          "Orders",
+          "Inventory",
+          "Courier booking",
+          "Finance",
+          "Reports",
+          "Messages & AI reply",
+          "Call Center"
+        ]
+      }
+    ],
+    "onboardingFee": 1000,
+    "firstPurchase": true,
+    "paymentInstructions": "Send Money to the bKash or Nagad number below, then write the Transaction ID (TrxID) in your payment request. The Scalenow Bd team checks and approves it by hand, usually within a few hours.",
+    "platformPayment": [
+      {
+        "method": "bKash",
+        "label": "bKash Personal - Send Money",
+        "number": "01700000011"
+      },
+      {
+        "method": "Nagad",
+        "label": "Nagad Personal - Send Money",
+        "number": "01800000022"
+      }
+    ],
+    "openClaim": {
+      "id": 1000,
+      "pack_id": 1003,
+      "pack_name": "Growth",
+      "pack_credits": 3500,
+      "validity_type": "monthly",
+      "amount_bdt": 2500,
+      "onboarding_fee_bdt": 0,
+      "total_bdt": 2500,
+      "status": "pending",
+      "method": "bKash",
+      "sender_number": "01700000011",
+      "trx_id": "CLM8X2K9PQR",
+      "admin_note": null,
+      "when": "12 minutes ago",
+      "decided_at": null
+    },
+    "pastClaims": [
+      {
+        "status": "approved",
+        "id": 1000,
+        "pack_name": "Growth",
+        "total_bdt": 2500,
+        "onboarding_fee_bdt": 0,
+        "amount_bdt": 2500,
+        "when": "12 minutes ago"
+      },
+      {
+        "status": "approved",
+        "id": 1007,
+        "pack_name": "Growth",
+        "total_bdt": 2500,
+        "onboarding_fee_bdt": 0,
+        "amount_bdt": 2500,
+        "when": "1 hour ago"
+      },
+      {
+        "status": "approved",
+        "id": 1014,
+        "pack_name": "Growth",
+        "total_bdt": 2500,
+        "onboarding_fee_bdt": 0,
+        "amount_bdt": 2500,
+        "when": "3 hours ago"
+      },
+      {
+        "status": "approved",
+        "id": 1021,
+        "pack_name": "Growth",
+        "total_bdt": 2500,
+        "onboarding_fee_bdt": 0,
+        "amount_bdt": 2500,
+        "when": "Yesterday"
+      }
+    ],
+    "pastClaimsTotal": 4,
+    "preselectedPackId": null,
+    "ledger": {
+      "data": [
+        {
+          "id": 1000,
+          "when": "12 minutes ago",
+          "kind": "order",
+          "invoice": "INV-26000",
+          "note": "Order INV-26000 entered",
+          "amount": -1,
+          "balance_after": 1240
+        },
+        {
+          "id": 1007,
+          "when": "1 hour ago",
+          "kind": "order",
+          "invoice": "INV-25987",
+          "note": "Order INV-25987 entered",
+          "amount": -1,
+          "balance_after": 1241
+        },
+        {
+          "id": 1014,
+          "when": "3 hours ago",
+          "kind": "topup",
+          "invoice": null,
+          "note": "Growth pack approved by Scalenow Bd team",
+          "amount": 1000,
+          "balance_after": 1242
+        },
+        {
+          "id": 1021,
+          "when": "Yesterday",
+          "kind": "order",
+          "invoice": "INV-25951",
+          "note": "Order INV-25951 entered",
+          "amount": -1,
+          "balance_after": 242
+        },
+        {
+          "id": 1028,
+          "when": "2 days ago",
+          "kind": "order",
+          "invoice": "INV-25940",
+          "note": "Order INV-25940 entered",
+          "amount": -1,
+          "balance_after": 243
+        },
+        {
+          "id": 1035,
+          "when": "12 minutes ago",
+          "kind": "order",
+          "invoice": "INV-25912",
+          "note": "Order INV-25912 entered",
+          "amount": -1,
+          "balance_after": 244
+        },
+        {
+          "id": 1042,
+          "when": "1 hour ago",
+          "kind": "adjustment",
+          "invoice": null,
+          "note": "Points added by the Scalenow Bd team",
+          "amount": 50,
+          "balance_after": 245
+        },
+        {
+          "id": 1049,
+          "when": "3 hours ago",
+          "kind": "order",
+          "invoice": "INV-25876",
+          "note": "Order INV-25876 entered",
+          "amount": -1,
+          "balance_after": 195
+        },
+        {
+          "id": 1056,
+          "when": "Yesterday",
+          "kind": "order",
+          "invoice": "INV-25860",
+          "note": "Order INV-25860 entered",
+          "amount": -1,
+          "balance_after": 196
+        },
+        {
+          "id": 1063,
+          "when": "2 days ago",
+          "kind": "order",
+          "invoice": "INV-25831",
+          "note": "Order INV-25831 entered",
+          "amount": -1,
+          "balance_after": 197
+        },
+        {
+          "id": 1070,
+          "when": "12 minutes ago",
+          "kind": "order",
+          "invoice": "INV-25802",
+          "note": "Order INV-25802 entered",
+          "amount": -1,
+          "balance_after": 198
+        },
+        {
+          "id": 1077,
+          "when": "1 hour ago",
+          "kind": "order",
+          "invoice": "INV-25788",
+          "note": "Order INV-25788 entered",
+          "amount": -1,
+          "balance_after": 199
+        }
+      ],
+      "current_page": 1,
+      "last_page": 6,
+      "total": 174,
+      "per_page": 12
+    }
+  },
+  "Billing/PaySimulation": {
+    "claim": {
+      "id": 1000,
+      "pack_id": 1003,
+      "pack_name": "Growth",
+      "pack_credits": 850,
+      "validity_type": "order",
+      "amount_bdt": 850,
+      "onboarding_fee_bdt": 60,
+      "total_bdt": 850,
+      "status": "Approved",
+      "method": "bKash",
+      "sender_number": "01700000011",
+      "trx_id": 1003,
+      "admin_note": "Customer confirmed on call, deliver after 4 PM.",
+      "when": "12 minutes ago",
+      "decided_at": "2026-12-17T10:00:00+06:00"
+    },
+    "shopName": "Ruposhi Fashion House"
+  }
+}

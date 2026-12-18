@@ -1,0 +1,871 @@
+{
+  "Messages/AiActivity": {
+    "metrics": {
+      "auto_sent": 6,
+      "drafts": 6,
+      "flagged": 6,
+      "handed": 6,
+      "auto_rate": 58.4,
+      "talker_share": 45,
+      "avg_latency_s": 6
+    },
+    "stats": {
+      "ai_replies_today": 6,
+      "sent_by_ai": 8,
+      "drafts_waiting": 6,
+      "handed": 6
+    },
+    "draftQueue": [
+      {
+        "kind": "order",
+        "id": 1000,
+        "customer": "Rahim Uddin",
+        "channel": "facebook",
+        "status": "Pending",
+        "customer_text": "Customer confirmed on call, deliver after 4 PM.",
+        "summary_kind": "order",
+        "body": "Customer confirmed on call, deliver after 4 PM.",
+        "rule": "Pending order follow-up",
+        "conversation_id": 1003
+      },
+      {
+        "kind": "delivery",
+        "id": 1007,
+        "customer": "Fatema Begum",
+        "channel": "instagram",
+        "status": "Processing",
+        "customer_text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "summary_kind": "delivery",
+        "body": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "rule": "No answer retry",
+        "conversation_id": 1010
+      },
+      {
+        "kind": "payment",
+        "id": 1014,
+        "customer": "Karim Hossain",
+        "channel": "whatsapp",
+        "status": "Shipped",
+        "customer_text": "Size L available ache, order confirm korbo?",
+        "summary_kind": "payment",
+        "body": "Size L available ache, order confirm korbo?",
+        "rule": "Return check",
+        "conversation_id": 1017
+      },
+      {
+        "kind": "stock",
+        "id": 1021,
+        "customer": "Nasrin Akter",
+        "channel": "facebook",
+        "status": "Delivered",
+        "customer_text": "Please call before delivery.",
+        "summary_kind": "stock",
+        "body": "Please call before delivery.",
+        "rule": "Low stock alert",
+        "conversation_id": 1024
+      },
+      {
+        "kind": "order",
+        "id": 1028,
+        "customer": "Tanvir Hasan",
+        "channel": "instagram",
+        "status": "Delivered",
+        "customer_text": "Repeat customer, handle with care.",
+        "summary_kind": "order",
+        "body": "Repeat customer, handle with care.",
+        "rule": "Pending order follow-up",
+        "conversation_id": 1031
+      },
+      {
+        "kind": "delivery",
+        "id": 1035,
+        "customer": "Sharmin Sultana",
+        "channel": "whatsapp",
+        "status": "Processing",
+        "customer_text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "summary_kind": "delivery",
+        "body": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "rule": "No answer retry",
+        "conversation_id": 1038
+      },
+      {
+        "kind": "payment",
+        "id": 1042,
+        "customer": "Arif Chowdhury",
+        "channel": "facebook",
+        "status": "Shipped",
+        "customer_text": "Customer confirmed on call, deliver after 4 PM.",
+        "summary_kind": "payment",
+        "body": "Customer confirmed on call, deliver after 4 PM.",
+        "rule": "Return check",
+        "conversation_id": 1045
+      },
+      {
+        "kind": "stock",
+        "id": 1049,
+        "customer": "Mim Akter",
+        "channel": "instagram",
+        "status": "Pending",
+        "customer_text": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "summary_kind": "stock",
+        "body": "আসসালামু আলাইকুম, এই থ্রি-পিসটার দাম কত?",
+        "rule": "Low stock alert",
+        "conversation_id": 1052
+      },
+      {
+        "kind": "order",
+        "id": 1056,
+        "customer": "Sakib Rahman",
+        "channel": "whatsapp",
+        "status": "Delivered",
+        "customer_text": "Size L available ache, order confirm korbo?",
+        "summary_kind": "order",
+        "body": "Size L available ache, order confirm korbo?",
+        "rule": "Pending order follow-up",
+        "conversation_id": 1059
+      },
+      {
+        "kind": "delivery",
+        "id": 1063,
+        "customer": "Rupa Das",
+        "channel": "facebook",
+        "status": "Returned",
+        "customer_text": "Please call before delivery.",
+        "summary_kind": "delivery",
+        "body": "Please call before delivery.",
+        "rule": "No answer retry",
+        "conversation_id": 1066
+      },
+      {
+        "kind": "payment",
+        "id": 1070,
+        "customer": "Imran Hossain",
+        "channel": "instagram",
+        "status": "Cancelled",
+        "customer_text": "Repeat customer, handle with care.",
+        "summary_kind": "payment",
+        "body": "Repeat customer, handle with care.",
+        "rule": "Return check",
+        "conversation_id": 1073
+      },
+      {
+        "kind": "stock",
+        "id": 1077,
+        "customer": "Jannat Ferdous",
+        "channel": "whatsapp",
+        "status": "Delivered",
+        "customer_text": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "summary_kind": "stock",
+        "body": "ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+        "rule": "Low stock alert",
+        "conversation_id": 1080
+      }
+    ],
+    "handed": [
+      {
+        "id": 1000,
+        "customer": "Rahim Uddin",
+        "channel": "facebook",
+        "reason": "Customer did not answer",
+        "last": 9
+      },
+      {
+        "id": 1007,
+        "customer": "Fatema Begum",
+        "channel": "instagram",
+        "reason": "Wrong address",
+        "last": 9
+      },
+      {
+        "id": 1014,
+        "customer": "Karim Hossain",
+        "channel": "whatsapp",
+        "reason": "Customer changed mind",
+        "last": 9
+      },
+      {
+        "id": 1021,
+        "customer": "Nasrin Akter",
+        "channel": "facebook",
+        "reason": "Price issue",
+        "last": 9
+      },
+      {
+        "id": 1028,
+        "customer": "Tanvir Hasan",
+        "channel": "instagram",
+        "reason": "Customer did not answer",
+        "last": 9
+      },
+      {
+        "id": 1035,
+        "customer": "Sharmin Sultana",
+        "channel": "whatsapp",
+        "reason": "Wrong address",
+        "last": 9
+      },
+      {
+        "id": 1042,
+        "customer": "Arif Chowdhury",
+        "channel": "facebook",
+        "reason": "Customer changed mind",
+        "last": 9
+      },
+      {
+        "id": 1049,
+        "customer": "Mim Akter",
+        "channel": "instagram",
+        "reason": "Price issue",
+        "last": 9
+      },
+      {
+        "id": 1056,
+        "customer": "Sakib Rahman",
+        "channel": "whatsapp",
+        "reason": "Customer did not answer",
+        "last": 9
+      },
+      {
+        "id": 1063,
+        "customer": "Rupa Das",
+        "channel": "facebook",
+        "reason": "Wrong address",
+        "last": 9
+      },
+      {
+        "id": 1070,
+        "customer": "Imran Hossain",
+        "channel": "instagram",
+        "reason": "Customer changed mind",
+        "last": 9
+      },
+      {
+        "id": 1077,
+        "customer": "Jannat Ferdous",
+        "channel": "whatsapp",
+        "reason": "Price issue",
+        "last": 9
+      }
+    ],
+    "ruleStats": [
+      {
+        "name": "Rahim Uddin",
+        "count": 6,
+        "last": 9
+      },
+      {
+        "name": "Fatema Begum",
+        "count": 17,
+        "last": 9
+      },
+      {
+        "name": "Karim Hossain",
+        "count": 28,
+        "last": 9
+      },
+      {
+        "name": "Nasrin Akter",
+        "count": 39,
+        "last": 9
+      },
+      {
+        "name": "Tanvir Hasan",
+        "count": 50,
+        "last": 9
+      },
+      {
+        "name": "Sharmin Sultana",
+        "count": 61,
+        "last": 9
+      },
+      {
+        "name": "Arif Chowdhury",
+        "count": 72,
+        "last": 9
+      },
+      {
+        "name": "Mim Akter",
+        "count": 83,
+        "last": 9
+      },
+      {
+        "name": "Sakib Rahman",
+        "count": 94,
+        "last": 9
+      },
+      {
+        "name": "Rupa Das",
+        "count": 105,
+        "last": 9
+      },
+      {
+        "name": "Imran Hossain",
+        "count": 116,
+        "last": 9
+      },
+      {
+        "name": "Jannat Ferdous",
+        "count": 127,
+        "last": 9
+      }
+    ],
+    "feed": [
+      {
+        "action": "approved",
+        "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "when": "12 minutes ago"
+      },
+      {
+        "action": "updated",
+        "detail": "Customer asked for delivery after 4 PM.",
+        "when": "1 hour ago"
+      },
+      {
+        "action": "called",
+        "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "when": "3 hours ago"
+      },
+      {
+        "action": "sent",
+        "detail": "Repeat customer - 6 orders, 5 delivered.",
+        "when": "Yesterday"
+      },
+      {
+        "action": "approved",
+        "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "when": "2 days ago"
+      },
+      {
+        "action": "updated",
+        "detail": "Customer asked for delivery after 4 PM.",
+        "when": "12 minutes ago"
+      },
+      {
+        "action": "called",
+        "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "when": "1 hour ago"
+      },
+      {
+        "action": "sent",
+        "detail": "Repeat customer - 6 orders, 5 delivered.",
+        "when": "3 hours ago"
+      },
+      {
+        "action": "approved",
+        "detail": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "when": "Yesterday"
+      },
+      {
+        "action": "updated",
+        "detail": "Customer asked for delivery after 4 PM.",
+        "when": "2 days ago"
+      },
+      {
+        "action": "called",
+        "detail": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "when": "12 minutes ago"
+      },
+      {
+        "action": "sent",
+        "detail": "Repeat customer - 6 orders, 5 delivered.",
+        "when": "1 hour ago"
+      }
+    ]
+  },
+  "Messages/Comments": {
+    "shop_name": "Ruposhi Fashion House",
+    "comments": [
+      {
+        "id": 1000,
+        "channel": "facebook",
+        "status": "awaiting",
+        "post_label": "Cotton Three Piece - Maroon (Winter offer)",
+        "author_name": "Fatema Begum",
+        "time": "12 minutes ago",
+        "body": "আপু দাম কত? L সাইজ আছে?",
+        "replies": [
+          {
+            "id": 5001,
+            "status": "draft",
+            "body": "আসসালামু আলাইকুম আপু, দাম ইনবক্সে পাঠিয়ে দিচ্ছি। L সাইজ আছে।",
+            "rule": "Price question on comment"
+          }
+        ],
+        "private_reply_body": null,
+        "private_reply_at": null,
+        "hidden_by_ai": false,
+        "liked": false
+      },
+      {
+        "id": 1007,
+        "channel": "facebook",
+        "status": "awaiting",
+        "post_label": "Cotton Three Piece - Maroon (Winter offer)",
+        "author_name": "Nasrin Akter",
+        "time": "38 minutes ago",
+        "body": "ঢাকার বাইরে ডেলিভারি চার্জ কত?",
+        "replies": [],
+        "private_reply_body": null,
+        "private_reply_at": null,
+        "hidden_by_ai": false,
+        "liked": false
+      },
+      {
+        "id": 1014,
+        "channel": "instagram",
+        "status": "replied",
+        "post_label": "Jamdani Saree live video",
+        "author_name": "Sharmin Sultana",
+        "time": "1 hour ago",
+        "body": "নীল কালারটা হবে?",
+        "replies": [
+          {
+            "id": 5012,
+            "status": "sent",
+            "body": "জি আপু, আছে। অর্ডার করতে ইনবক্সে নাম, মোবাইল আর ঠিকানা দিন।",
+            "rule": "Stock answer"
+          }
+        ],
+        "private_reply_body": null,
+        "private_reply_at": null,
+        "hidden_by_ai": false,
+        "liked": false
+      },
+      {
+        "id": 1021,
+        "channel": "facebook",
+        "status": "private_sent",
+        "post_label": "Men's Panjabi Eid collection",
+        "author_name": "Karim Hossain",
+        "time": "2 hours ago",
+        "body": "XL size price please",
+        "replies": [],
+        "private_reply_body": "আসসালামু আলাইকুম, পাঞ্জাবি XL ১,২২০ টাকা।",
+        "private_reply_at": "2026-12-17T13:20:00+06:00",
+        "hidden_by_ai": false,
+        "liked": false
+      },
+      {
+        "id": 1028,
+        "channel": "facebook",
+        "status": "awaiting",
+        "post_label": "Kids T-Shirt Pack of 3",
+        "author_name": "Ayesha Siddiqua",
+        "time": "3 hours ago",
+        "body": "বাচ্চার বয়স ৬ বছর, কোন সাইজ লাগবে?",
+        "replies": [],
+        "private_reply_body": null,
+        "private_reply_at": null,
+        "hidden_by_ai": false,
+        "liked": false
+      },
+      {
+        "id": 1035,
+        "channel": "instagram",
+        "status": "done",
+        "post_label": "Men's Panjabi Eid collection",
+        "author_name": "Tanvir Hasan",
+        "time": "5 hours ago",
+        "body": "Nice collection",
+        "replies": [],
+        "private_reply_body": null,
+        "private_reply_at": null,
+        "hidden_by_ai": false,
+        "liked": true
+      },
+      {
+        "id": 1042,
+        "channel": "facebook",
+        "status": "replied",
+        "post_label": "Cotton Three Piece - Maroon (Winter offer)",
+        "author_name": "Mitu Rani",
+        "time": "Yesterday",
+        "body": "আমি নিয়েছি, কাপড়টা খুব ভালো",
+        "replies": [
+          {
+            "id": 5016,
+            "status": "sent",
+            "body": "জি আপু, আছে। অর্ডার করতে ইনবক্সে নাম, মোবাইল আর ঠিকানা দিন।",
+            "rule": "Stock answer"
+          }
+        ],
+        "private_reply_body": null,
+        "private_reply_at": null,
+        "hidden_by_ai": false,
+        "liked": false
+      },
+      {
+        "id": 1049,
+        "channel": "facebook",
+        "status": "hidden",
+        "post_label": "Jamdani Saree live video",
+        "author_name": "Rafiqul Islam",
+        "time": "Yesterday",
+        "body": "Spam link comment",
+        "replies": [],
+        "private_reply_body": null,
+        "private_reply_at": null,
+        "hidden_by_ai": true,
+        "liked": false
+      }
+    ],
+    "counts": {
+      "today": 26,
+      "awaiting": 3,
+      "ai_handled": 14
+    },
+    "posts": [
+      "Cotton Three Piece - Maroon (Winter offer)",
+      "Jamdani Saree live video",
+      "Men's Panjabi Eid collection",
+      "Kids T-Shirt Pack of 3"
+    ]
+  },
+  "Messages/Inbox": {
+    "conversations": [
+      {
+        "channel": "facebook",
+        "customer_name": "Rahim Uddin",
+        "phone": "01700000000",
+        "snippet": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "id": 1000,
+        "time": "12 minutes ago",
+        "has_draft": true,
+        "ai_replied": false,
+        "needs_human": false,
+        "unread": 2
+      },
+      {
+        "channel": "instagram",
+        "customer_name": "Fatema Begum",
+        "phone": "01700000013",
+        "snippet": "Customer asked for delivery after 4 PM.",
+        "id": 1007,
+        "time": "1 hour ago",
+        "has_draft": true,
+        "ai_replied": false,
+        "needs_human": false,
+        "unread": 1
+      },
+      {
+        "channel": "whatsapp",
+        "customer_name": "Karim Hossain",
+        "phone": "01700000026",
+        "snippet": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "id": 1014,
+        "time": "3 hours ago",
+        "has_draft": true,
+        "ai_replied": false,
+        "needs_human": false,
+        "unread": 3
+      },
+      {
+        "channel": "facebook",
+        "customer_name": "Nasrin Akter",
+        "phone": "01700000039",
+        "snippet": "Repeat customer - 6 orders, 5 delivered.",
+        "id": 1021,
+        "time": "Yesterday",
+        "has_draft": true,
+        "ai_replied": false,
+        "needs_human": false,
+        "unread": 0
+      },
+      {
+        "channel": "instagram",
+        "customer_name": "Tanvir Hasan",
+        "phone": "01700000042",
+        "snippet": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "id": 1028,
+        "time": "2 days ago",
+        "has_draft": false,
+        "ai_replied": false,
+        "needs_human": false,
+        "unread": 1
+      },
+      {
+        "channel": "whatsapp",
+        "customer_name": "Sharmin Sultana",
+        "phone": "01700000055",
+        "snippet": "Customer asked for delivery after 4 PM.",
+        "id": 1035,
+        "time": "12 minutes ago",
+        "has_draft": true,
+        "ai_replied": false,
+        "needs_human": false,
+        "unread": 0
+      },
+      {
+        "channel": "facebook",
+        "customer_name": "Arif Chowdhury",
+        "phone": "01700000068",
+        "snippet": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "id": 1042,
+        "time": "1 hour ago",
+        "has_draft": true,
+        "ai_replied": false,
+        "needs_human": false,
+        "unread": 2
+      },
+      {
+        "channel": "instagram",
+        "customer_name": "Mim Akter",
+        "phone": "01700000071",
+        "snippet": "Repeat customer - 6 orders, 5 delivered.",
+        "id": 1049,
+        "time": "3 hours ago",
+        "has_draft": true,
+        "ai_replied": false,
+        "needs_human": false,
+        "unread": 1
+      },
+      {
+        "channel": "whatsapp",
+        "customer_name": "Sakib Rahman",
+        "phone": "01700000084",
+        "snippet": "আপু, মেরুন কালারটা আছে? L সাইজ লাগবে।",
+        "id": 1056,
+        "time": "Yesterday",
+        "has_draft": true,
+        "ai_replied": false,
+        "needs_human": false,
+        "unread": 3
+      },
+      {
+        "channel": "facebook",
+        "customer_name": "Rupa Das",
+        "phone": "01700000097",
+        "snippet": "Customer asked for delivery after 4 PM.",
+        "id": 1063,
+        "time": "2 days ago",
+        "has_draft": false,
+        "ai_replied": false,
+        "needs_human": false,
+        "unread": 0
+      },
+      {
+        "channel": "instagram",
+        "customer_name": "Imran Hossain",
+        "phone": "01700000000",
+        "snippet": "ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা।",
+        "id": 1070,
+        "time": "12 minutes ago",
+        "has_draft": true,
+        "ai_replied": false,
+        "needs_human": false,
+        "unread": 1
+      },
+      {
+        "channel": "whatsapp",
+        "customer_name": "Jannat Ferdous",
+        "phone": "01700000013",
+        "snippet": "Repeat customer - 6 orders, 5 delivered.",
+        "id": 1077,
+        "time": "1 hour ago",
+        "has_draft": true,
+        "ai_replied": false,
+        "needs_human": false,
+        "unread": 0
+      }
+    ],
+    "listTruncated": false,
+    "selected": {
+      "channel": "facebook",
+      "customer_name": "Rahim Uddin",
+      "customer_phone": "01700000000",
+      "customer_address": "House 12, Road 3, Mirpur 10, Dhaka",
+      "product": {
+        "id": 1000,
+        "name": "Cotton Three Piece - Maroon",
+        "price": 1250,
+        "stock": 24
+      },
+      "id": 1000,
+      "window_open": true,
+      "ai_paused": false,
+      "thread_truncated": false,
+      "messages": [
+        {
+          "id": 1000,
+          "direction": "in",
+          "attachment_type": null,
+          "attachment_path": null,
+          "body": "আসসালামু আলাইকুম, মেরুন থ্রি-পিসটার দাম কত?",
+          "transcript": null,
+          "send_status": "sent",
+          "sender": "customer",
+          "rule": null
+        },
+        {
+          "id": 1007,
+          "direction": "out",
+          "attachment_type": null,
+          "attachment_path": null,
+          "body": "ওয়ালাইকুম আসসালাম আপু, ১,২৫০ টাকা। L সাইজ আছে।",
+          "transcript": null,
+          "send_status": "sent",
+          "sender": "ai",
+          "rule": "Negotiation ladder"
+        },
+        {
+          "id": 1014,
+          "direction": "in",
+          "attachment_type": null,
+          "attachment_path": null,
+          "body": "একটু কম রাখা যাবে? ১,০০০ হলে নিতাম",
+          "transcript": null,
+          "send_status": "sent",
+          "sender": "customer",
+          "rule": null
+        },
+        {
+          "id": 1021,
+          "direction": "out",
+          "attachment_type": null,
+          "attachment_path": null,
+          "body": "আপু ১,১৮০ টাকায় দিতে পারবো, কাপড়ের কোয়ালিটি খুব ভালো।",
+          "transcript": null,
+          "send_status": "sent",
+          "sender": "ai",
+          "rule": "Negotiation ladder"
+        },
+        {
+          "id": 1028,
+          "direction": "in",
+          "attachment_type": null,
+          "attachment_path": null,
+          "body": "১,১২০ হলে কনফার্ম করি",
+          "transcript": null,
+          "send_status": "sent",
+          "sender": "customer",
+          "rule": null
+        },
+        {
+          "id": 1035,
+          "direction": "in",
+          "attachment_type": null,
+          "attachment_path": null,
+          "body": "আর ঢাকার ভিতরে ডেলিভারি চার্জ কত?",
+          "transcript": null,
+          "send_status": "sent",
+          "sender": "customer",
+          "rule": null
+        }
+      ],
+      "drafts": [
+        {
+          "id": 7001,
+          "kind": "reply",
+          "status": "draft",
+          "time": "5 minutes ago",
+          "no_rule": false,
+          "rule": "Delivery charge answer",
+          "ladder_step": 2,
+          "body": "আপু, ঢাকার ভিতরে ডেলিভারি চার্জ ৬০ টাকা। থ্রি-পিস ১,১২০ + ৬০ = মোট ১,১৮০ টাকা। অর্ডার কনফার্ম করতে নাম, মোবাইল আর ঠিকানা দিন।"
+        }
+      ],
+      "stats": {
+        "orders": 6,
+        "success": 83,
+        "ltv": 18450
+      },
+      "ladder": [
+        1250,
+        1180,
+        1120,
+        1050
+      ],
+      "neg_offer": 1120,
+      "orders": [
+        {
+          "invoice": "INV-26000",
+          "status": "Pending",
+          "total": 850
+        },
+        {
+          "invoice": "INV-26017",
+          "status": "Processing",
+          "total": 1220
+        },
+        {
+          "invoice": "INV-26034",
+          "status": "Shipped",
+          "total": 1590
+        }
+      ],
+      "avatar": null
+    },
+    "report": {
+      "conversations": 148,
+      "ai_replies": 96,
+      "ai_approved": 81,
+      "drafts_waiting": 7,
+      "orders_from_chat": 42,
+      "orders_revenue": 68400,
+      "rule_stats": [
+        {
+          "name": "Rahim Uddin",
+          "count": 6,
+          "last": 9
+        },
+        {
+          "name": "Fatema Begum",
+          "count": 17,
+          "last": 9
+        },
+        {
+          "name": "Karim Hossain",
+          "count": 28,
+          "last": 9
+        },
+        {
+          "name": "Nasrin Akter",
+          "count": 39,
+          "last": 9
+        },
+        {
+          "name": "Tanvir Hasan",
+          "count": 50,
+          "last": 9
+        },
+        {
+          "name": "Sharmin Sultana",
+          "count": 61,
+          "last": 9
+        },
+        {
+          "name": "Arif Chowdhury",
+          "count": 72,
+          "last": 9
+        },
+        {
+          "name": "Mim Akter",
+          "count": 83,
+          "last": 9
+        },
+        {
+          "name": "Sakib Rahman",
+          "count": 94,
+          "last": 9
+        },
+        {
+          "name": "Rupa Das",
+          "count": 105,
+          "last": 9
+        },
+        {
+          "name": "Imran Hossain",
+          "count": 116,
+          "last": 9
+        },
+        {
+          "name": "Jannat Ferdous",
+          "count": 127,
+          "last": 9
+        }
+      ]
+    },
+    "aiMode": "draft",
+    "aiPanic": false
+  }
+}
